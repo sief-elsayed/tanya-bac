@@ -278,7 +278,7 @@ function renderSubjects() {
   var html = '';
   html += '<div class="hero"><h1>' + esc((DATA.meta && DATA.meta.title) || 'تانية بكالوريا') + '</h1>';
   html += '<p class="track">' + esc((DATA.meta && DATA.meta.track) || '') + '</p>';
-  html += '<p class="sub">أهم أفكار كل درس، وأسئلة التقييمات الأسبوعية من كتاب الوزارة، وتصحيح فوري.</p></div>';
+  html += '<p class="sub">أهم أفكار كل درس، وأسئلة تدريب بشرح، وتصحيح فوري.</p></div>';
 
   html += '<div id="installSlot"></div>';
 
@@ -530,7 +530,7 @@ function renderLesson(sid, lid) {
     }
     html += '</div>';
   } else {
-    html += '<div class="card"><h2>التقييم الأسبوعي</h2><div class="empty"><div class="big">لسه مفيش أسئلة للدرس ده</div>الأسئلة بتتضاف من كتاب الأداءات والتقييمات الوزاري، ومش هنحط أسئلة من عندنا.</div></div>';
+    html += '<div class="card"><h2>التقييم الأسبوعي</h2><div class="empty"><div class="big">لسه مفيش أسئلة للدرس ده</div>لسه مفيش أسئلة للدرس ده، وهتتضاف أول ما تبقى جاهزة.</div></div>';
   }
   if (lesson.video && lesson.video.url) {
     var vt = lesson.video.title || 'فيديو الدرس';
