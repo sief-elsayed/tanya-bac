@@ -1,4 +1,4 @@
-var CACHE = 'bac-shell-v4';
+var CACHE = 'bac-shell-v5';
 var ASSETS = [
   './',
   './index.html',
@@ -28,32 +28,32 @@ self.addEventListener('activate', function (e) {
   );
 });
 
+function fromCache(req) {
+  return caches.match(req, { ignoreSearch: true }).then(function (hit) {
+    if (hit) return hit;
+    if (req.mode === 'navigate') {
+      return caches.match('./index.html').then(function (h) { return h || caches.match('./'); });
+    }
+    return null;
+  }).then(function (hit) {
+    return hit || Response.error();
+  });
+}
+
 self.addEventListener('fetch', function (e) {
   var req = e.request;
   if (req.method !== 'GET') return;
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  if (req.mode === 'navigate') {
-    e.respondWith(
-      fetch(req).then(function (res) {
-        var copy = res.clone();
-        caches.open(CACHE).then(function (c) { c.put('./index.html', copy); });
-        return res;
-      }).catch(function () {
-        return caches.match('./index.html').then(function (hit) { return hit || caches.match('./'); });
-      })
-    );
-    return;
-  }
-
   e.respondWith(
     fetch(req).then(function (res) {
       if (res && res.ok) {
         var copy = res.clone();
         caches.open(CACHE).then(function (c) { c.put(req, copy); });
+        return res;
       }
-      return res;
-    }).catch(function () { return caches.match(req); })
+      return fromCache(req).then(function (hit) { return hit || res; });
+    }).catch(function () { return fromCache(req); })
   );
 });
