@@ -416,8 +416,12 @@ function renderLessons(sid, secId) {
       var secRecA = sectionRec(sub.id, sec.id).attempt;
       var secShim = secRecA ? { qs: secRecA.items.map(itemKey), picks: secRecA.picks } : null;
       html += '<div class="card"><h2>تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(sec) || 'القسم') + '</h2>';
-      html += '<p class="meta">' + metaLine([ar(pool.length) + ' سؤال في البول', 'حلّيت ' + ar(sectionAnsweredCount(sub, sec)) + ' منهم']) + '</p>';
-      html += '<p class="note" style="font-size:13px">أسئلة مختلطة من كل دروس القسم، بتتغير وتتخلط في كل محاولة، وبيجيب اللي لسه ما حلّتوش الأول.</p>';
+      var secName = sectionTitle(sec) || sub.name;
+      var pickN = attemptTarget(pool.length);
+      var secDone = sectionAnsweredCount(sub, sec);
+      html += '<p class="meta">' + metaLine([ar(pool.length) + ' سؤال من كل دروس ' + secName]) + '</p>';
+      html += '<p class="note" style="font-size:13px">بنختار منهم ' + ar(pickN) + ' كل مرة بترتيب مختلف، وبيجيب اللي لسه ما حلّتوش الأول.' +
+        (secDone ? ' حلّيت ' + ar(secDone) + ' منهم لحد دلوقتي.' : '') + '</p>';
       if (secShim && !attemptFinished(secShim)) {
         html += '<div class="btnrow"><a class="btn" href="' + secBase + '/c/q/' + ar(secRecA.pos) + '">كمّل التدريب</a></div>';
       } else {
