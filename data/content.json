@@ -3,7 +3,7 @@
   "title": "تانية بكالوريا",
   "track": "مسار الهندسة وعلوم الحاسب — نظام البكالوريا المصرية ٢٠٢٦/٢٠٢٧",
   "updated": "2026-12-15",
-  "note": "أسئلة التاريخ منقولة من كتاب الأداءات والتقييمات الوزاري، ومكتوب تحت كل سؤال صفحته؛ والإجابات والشرح من إعداد التطبيق لأن الوزارة مش بتنشر مفتاح إجابة. أسئلة البرمجة تدريب من إعدادنا على المنهج.",
+  "note": "أسئلة التاريخ منقولة من كتاب الأداءات والتقييمات الوزاري، ومكتوب تحت كل سؤال صفحته؛ والإجابات والشرح من إعداد التطبيق لأن الوزارة مش بتنشر مفتاح إجابة. أسئلة برمجة وعربي وإنجليزي تدريب من إعدادنا على المنهج.",
   "sources": [
    "كتاب التاريخ الوطني — البكالوريا المصرية، الصف الثاني، الجزء الأول (وزارة التربية والتعليم، ٢٠٢٦)",
    "كتاب الأداءات والتقييمات — التاريخ الوطني، الصف الثاني، الجزء الأول (وزارة التربية والتعليم، ٢٠٢٦)"
@@ -1564,19 +1564,1484 @@
       }
      ]
     }
-   ]
+   ],
+   "term": 1
   },
   {
    "id": "arabic",
    "name": "اللغة العربية",
-   "note": "مادة إجبارية على كل المسارات — المحتوى لسه مش جاهز.",
-   "lessons": []
+   "term": 1,
+   "kind": "practice",
+   "lessons": [
+    {
+     "id": "a1",
+     "title": "العلم بين القانون والضمير",
+     "ideas": [
+      "ينظر الكاتب إلى موضوع العلم من زاوية أخلاقية قانونية، ويثبت أن العلم لا يتحقق أثره الإيجابي دون ضوابط أخلاقية.",
+      "من أهداف الدرس: تحديد زاوية الرؤية، وتمييز نوع الخطاب، وتحديد الفكرة الرئيسة، وتحديد وسائل الإقناع التي استخدمها الكاتب.",
+      "من مهارات الدرس اللغوية: توظيف الأسماء الخمسة، وتمييز التاء المربوطة من الهاء، وتمييز الأسلوب الخبري من الإنشائي.",
+      "السؤال المحوري للدرس: ما القيمة الحقيقية للعلم؟"
+     ],
+     "questions": [
+      {
+       "q": "«إن أخاك ......... طموح». امأل الفراغ بالصورة الصحيحة:",
+       "options": [
+        "لذو",
+        "لذي",
+        "لذا",
+        "لذوي"
+       ],
+       "answer": 0,
+       "explain": "(ذو) من الأسماء الخمسة، وتُرفع بالواو، فهي خبر (إن) مرفوع وعلامة رفعه الواو.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "«إذا كنتم ذوي رأي فكونوا ذوي عزيمة». إعراب كلمة (ذوي) في العبارة:",
+       "options": [
+        "اسم كان مرفوع وعلامة رفعه الواو",
+        "خبر كان منصوب وعلامة نصبه الياء",
+        "اسم كان منصوب وعلامة نصبه الياء",
+        "خبر كان مرفوع وعلامة رفعه الواو"
+       ],
+       "answer": 1,
+       "explain": "(كان) ترفع الاسم وتنصب الخبر، و(ذوي) خبر كان منصوب، وعلامة نصبه الياء لأنه من الأسماء الخمسة.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "حدد نوع الخطاب في نص يعتمد على الحجة والدليل لإقناع القارئ بموقف الكاتب:",
+       "options": [
+        "السردي",
+        "الأدبي",
+        "الحجاجي",
+        "العلمي"
+       ],
+       "answer": 2,
+       "explain": "الخطاب الذي يقوم على تقديم الحجة والدليل لإقناع المتلقي بموقف معين هو الخطاب الحجاجي، وهو نوع خطاب نص الدرس.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ],
+     "unit": "الوحدة الأولى"
+    },
+    {
+     "id": "a2",
+     "title": "الخلق جوهر الفضيلة",
+     "ideas": [
+      "يعرّف الكاتب الخلق ويكشف عن زاوية رؤيته له، ثم يبني فكرته في تدرج من التعريف إلى الصورة إلى التقرير.",
+      "من أهداف الدرس: تحديد الفكرة الرئيسة تحديداً دقيقاً، وتمييز المعاني المباشرة من المعاني الضمنية، وتحليل تدرج الفقرة الأدبية.",
+      "من مهارات الدرس: تحليل الصورة الخيالية، وكتابة رؤية نقدية قصيرة منظمة البنية."
+     ],
+     "questions": [
+      {
+       "q": "المعنى الذي يُفهم من النص دون أن يُصرَّح به بلفظه يسمى:",
+       "options": [
+        "المعنى المباشر",
+        "المعنى الضمني",
+        "المعنى المعجمي",
+        "المعنى الحرفي"
+       ],
+       "answer": 1,
+       "explain": "المعنى الضمني هو ما يُفهم من النص دون التصريح به، ويُقابل المعنى المباشر الذي يدل عليه اللفظ صراحة.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "تدرج الفقرة الأدبية في نص يعرّف الخلق ثم يصوّره ثم يقرر حكمه يسير على النحو التالي:",
+       "options": [
+        "التقرير ثم التعريف ثم الصورة",
+        "الصورة ثم التقرير ثم التعريف",
+        "التعريف ثم الصورة ثم التقرير",
+        "التعريف ثم التقرير ثم الصورة"
+       ],
+       "answer": 2,
+       "explain": "من أهداف الدرس تحليل تدرج الفقرة الأدبية من التعريف إلى الصورة إلى التقرير.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ],
+     "unit": "الوحدة الأولى"
+    },
+    {
+     "id": "a3",
+     "title": "العلم نور (نص شعري)",
+     "ideas": [
+      "من أهداف الدرس: تحديد الفكرة الرئيسة للقصيدة مبيّناً مسارها من البداية إلى النهاية، واستنتاج معاني الكلمات من السياق.",
+      "تحليل الصورة الشعرية وأثرها في بناء المعنى، وتفسير تدرج التجربة الشعورية في بناء النص.",
+      "ملاحظة أثر الإيقاع والتوازن في دعم الفكرة، وتمييز التعبير المباشر من التصوير الفني."
+     ],
+     "questions": [
+      {
+       "q": "الصورة الشعرية التي تُنسب فيها صفة إنسانية إلى شيء غير إنساني تسمى:",
+       "options": [
+        "التشبيه",
+        "الاستعارة",
+        "الكناية",
+        "المجاز المرسل"
+       ],
+       "answer": 1,
+       "explain": "الاستعارة تقوم على تشبيه حُذف أحد طرفيه، ومن صورها نسبة صفة إنسانية إلى غير الإنسان.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "أثر الإيقاع والتوازن في القصيدة أنهما:",
+       "options": [
+        "يضعفان المعنى",
+        "يدعمان الفكرة ويجعلانها أوضح تأثيراً",
+        "يغيّران موضوع القصيدة",
+        "يلغيان الصورة الشعرية"
+       ],
+       "answer": 1,
+       "explain": "من أهداف الدرس ملاحظة أثر الإيقاع والتوازن في دعم الفكرة.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ],
+     "unit": "الوحدة الأولى"
+    },
+    {
+     "id": "a4",
+     "title": "التقنية وصناعة الرأي العام",
+     "ideas": [
+      "يفسّر الدرس آلية صناعة الرأي العام في البيئة الرقمية، ويوضح العلاقة بين التأثير التقني ودور المتلقي.",
+      "من أهداف الدرس: تحديد الفكرة الرئيسة بدقة، وتحديد وسائل الإقناع المستخدمة في النص.",
+      "من مهارات الدرس اللغوية: توظيف الممنوع من الصرف توظيفاً صحيحاً."
+     ],
+     "questions": [
+      {
+       "q": "الكلمة الممنوعة من الصرف في ما يلي هي:",
+       "options": [
+        "كتاب",
+        "فاطمة",
+        "مدرسة",
+        "قلم"
+       ],
+       "answer": 1,
+       "explain": "فاطمة علم مؤنث، والعلم المؤنث ممنوع من الصرف، يُجر بالفتحة ولا يُنوَّن.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "وسائل الإقناع في النص هي الأدوات التي يستخدمها الكاتب لـ:",
+       "options": [
+        "سرد الأحداث",
+        "تأييد رأيه وإقناع القارئ به",
+        "وصف الشخصيات",
+        "تلخيص الفكرة"
+       ],
+       "answer": 1,
+       "explain": "وسائل الإقناع هي ما يعتمد عليه الكاتب من حجج وأدلة وأمثلة لتأييد رأيه وإقناع المتلقي.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ],
+     "unit": "الوحدة الثانية"
+    },
+    {
+     "id": "a5",
+     "title": "بين الذوق والعقل",
+     "ideas": [
+      "ينظر الكاتب إلى الموضوع من زاوية تربوية جمالية هدفها الارتقاء بذوق الإنسان وبناء القيم وإصلاح المجتمع.",
+      "السؤال المحوري للدرس: هل يكفي أن يكون العقل وحده هو الموجّه للإنسان والمجتمع، أم أن للذوق أثراً أعمق في التأثير في الناس وصناعة الرقي الإنساني؟"
+     ],
+     "questions": [
+      {
+       "q": "ينظر الكاتب في هذا الدرس إلى موضوعه من زاوية:",
+       "options": [
+        "اقتصادية",
+        "تربوية جمالية",
+        "عسكرية",
+        "تاريخية"
+       ],
+       "answer": 1,
+       "explain": "الدرس يعرض زاوية رؤية تربوية جمالية هدفها الارتقاء بالذوق وبناء القيم وإصلاح المجتمع.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "السؤال المحوري الذي يدور حوله الدرس هو:",
+       "options": [
+        "كيف تُدار الأموال؟",
+        "هل يكفي العقل وحده موجّهاً للإنسان أم أن للذوق أثراً أعمق؟",
+        "ما مراحل التاريخ الإسلامي؟",
+        "كيف تُبنى الجيوش؟"
+       ],
+       "answer": 1,
+       "explain": "السؤال المحوري في الدرس هو العلاقة بين العقل والذوق في توجيه الإنسان والمجتمع.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ],
+     "unit": "الوحدة الثانية"
+    },
+    {
+     "id": "a6",
+     "title": "أثر الكلمة وحفظ اللسان (نص شعري)",
+     "ideas": [
+      "من أهداف الدرس: بيان الفكرة التي يريد الشاعر تأكيدها، وتحديد التجربة الشعورية في القصيدة تحديداً واضحاً.",
+      "تحليل العلاقة بين الصور الشعرية والمعنى، وتفسير بعض الصور الواردة في الأبيات.",
+      "من مهارات الدرس: تمييز الأسلوب الخبري من الأسلوب الإنشائي، وملاحظة أثر المقابلة بين الصور المختلفة."
+     ],
+     "questions": [
+      {
+       "q": "«العلم يبني بيوتاً لا عماد لها». نوع الأسلوب في هذا الشطر:",
+       "options": [
+        "إنشائي أمر",
+        "إنشائي تمنٍّ",
+        "خبري",
+        "إنشائي استفهام"
+       ],
+       "answer": 2,
+       "explain": "الشطر يخبر عن حقيقة، فهو أسلوب خبري، بخلاف الأمر والتمني والاستفهام التي تكون إنشائية.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "«ألا ليت الشباب يعود يوماً». نوع الأسلوب في هذا الشطر:",
+       "options": [
+        "خبري",
+        "إنشائي تمنٍّ",
+        "إنشائي أمر",
+        "إنشائي نهي"
+       ],
+       "answer": 1,
+       "explain": "(ليت) من أدوات التمني، فالأسلوب إنشائي تمنٍّ.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "المقابلة في الشعر تعني:",
+       "options": [
+        "تكرار الكلمة نفسها",
+        "الجمع بين معنيين متقابلين لإبراز المعنى",
+        "حذف جزء من الجملة",
+        "تقديم كلمة على أخرى"
+       ],
+       "answer": 1,
+       "explain": "المقابلة جمع بين معنيين متضادين أو متقابلين في البيت لإبراز المعنى وتقويته.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ],
+     "unit": "الوحدة الثانية"
+    },
+    {
+     "id": "a7",
+     "title": "حقوق الإنسان بين العالمية والخصوصية",
+     "ideas": [
+      "ينظر الكاتب إلى الموضوع من زاوية فكرية تحليلية، من خلال رصد الجدل الفكري حول العلاقة بين العالمية والخصوصية في سياق حقوق الإنسان.",
+      "السؤال المحوري للدرس: هل يمكن تطبيق معايير حقوق الإنسان بصورة موحّدة على جميع دول العالم؟",
+      "من مهارات الدرس: تحديد المعنى الدقيق للكلمات في سياقها، مثل كلمة (ذريعة) وكلمة (الشامل)."
+     ],
+     "questions": [
+      {
+       "q": "«ولا تصبح الخصوصية ذريعةً لإنكار الحق». المقصود بكلمة (ذريعة) في سياقها:",
+       "options": [
+        "عائقاً مادياً",
+        "حجةً أو وسيلة تبرير",
+        "نتيجة حتمية",
+        "قانوناً صارماً"
+       ],
+       "answer": 1,
+       "explain": "الذريعة هي الحجة أو الوسيلة التي يُتبرَّر بها موقف ما، وهو معناها في هذا السياق.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "«تضع المعايير العالمية الإطار العام الشامل الذي يصون الكرامة». المقصود بكلمة (الشامل):",
+       "options": [
+        "المختصر والموجز",
+        "المستثنى والخاص",
+        "المحيط بجميع الجوانب",
+        "المؤجل والمنتظر"
+       ],
+       "answer": 2,
+       "explain": "الشامل هو المحيط بجميع الجوانب، وهو المعنى الدقيق للكلمة في هذا السياق.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ],
+     "unit": "الوحدة الثالثة"
+    },
+    {
+     "id": "a8",
+     "title": "الحرية الفكرية",
+     "ideas": [
+      "من أهداف الدرس: تفسير زاوية الرؤية التي يعرض بها الكاتب مفهوم الحرية، وتحديد الفكرة الرئيسة بدقة.",
+      "تحليل التدرج الفكري الذي بنى به الكاتب فكرته، وتمييز حرية التفكير البنّاءة من الفوضى الفكرية.",
+      "مناقشة العلاقة بين الحرية الفكرية والمسئولية، ومن مهارات الدرس اللغوية: النعت الجملة."
+     ],
+     "questions": [
+      {
+       "q": "«يسير المجتمع بخطى ثابتة نحو بناء مستقبل ملؤه الأمل». النعت في الجملة السابقة هو:",
+       "options": [
+        "بخطى ثابتة",
+        "نحو بناء",
+        "ملؤه الأمل",
+        "ثابتة"
+       ],
+       "answer": 2,
+       "explain": "(ملؤه الأمل) جملة في محل جر نعت لـ(مستقبل)، وهي النعت الجملة في التركيب.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "التمييز بين حرية التفكير البنّاءة والفوضى الفكرية يعني:",
+       "options": [
+        "أن كل رأي مقبول بلا ضابط",
+        "أن الحرية تقوم على التفكير المنظم والمسئولية لا على الإطلاق بلا ضابط",
+        "أن الحرية ممنوعة",
+        "أن الفوضى صورة من صور الحرية"
+       ],
+       "answer": 1,
+       "explain": "من أهداف الدرس تمييز حرية التفكير البنّاءة من الفوضى الفكرية، وربط الحرية بالمسئولية.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "الكلمة المكتوبة كتابة إملائية صحيحة هي:",
+       "options": [
+        "مسئولية",
+        "مسؤولية",
+        "مسوؤلية",
+        "موسؤولية"
+       ],
+       "answer": 1,
+       "explain": "ترسم الهمزة المتوسطة على الواو في (مسؤولية) لأنها مضمومة وما قبلها ساكن واو.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ],
+     "unit": "الوحدة الثالثة"
+    },
+    {
+     "id": "a9",
+     "title": "يا أخي الإنسان (نص شعري)",
+     "ideas": [
+      "من أهداف الدرس: تحديد التجربة الشعورية التي تعبر عنها القصيدة، وتفسير الفكرة الأساسية التي يدافع عنها الشاعر.",
+      "تحليل صورة شعرية مبيّناً أثرها في توضيح الفكرة، وتتبع تطور المعنى في الأبيات من نقد التعالي إلى الدعوة للمحبة.",
+      "ملاحظة أثر المقابلة بين الصور المختلفة في بناء المعنى."
+     ],
+     "questions": [
+      {
+       "q": "تتبع تطور المعنى في القصيدة من نقد التعالي إلى الدعوة إلى المحبة يعتمد على:",
+       "options": [
+        "تكرار الفكرة نفسها دون تطور",
+        "المقابلة بين الصور المختلفة",
+        "حذف الفكرة الأساسية",
+        "الخروج عن موضوع القصيدة"
+       ],
+       "answer": 1,
+       "explain": "من أهداف الدرس ملاحظة أثر المقابلة بين الصور المختلفة في تتبع تطور المعنى.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "التجربة الشعورية في القصيدة هي:",
+       "options": [
+        "أحداث تاريخية يسردها الشاعر",
+        "انفعال الشاعر وتأثره بالموضوع الذي يعبر عنه",
+        "وصف جغرافي دقيق",
+        "قواعد نحوية يشرحها الشاعر"
+       ],
+       "answer": 1,
+       "explain": "التجربة الشعورية هي ما يعبر عنه الشاعر من انفعال وتأثر بالموضوع، وهي من أول أهداف الدرس.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ],
+     "unit": "الوحدة الثالثة"
+    }
+   ],
+   "note": "منهج اللغة العربية للترم الأول — ٩ دروس."
   },
   {
    "id": "english",
-   "name": "اللغة الإنجليزية (الأولى)",
-   "note": "مادة إجبارية على كل المسارات — المحتوى لسه مش جاهز.",
-   "lessons": []
+   "name": "اللغة الإنجليزية (لغة أولى)",
+   "term": 1,
+   "kind": "practice",
+   "lessons": [
+    {
+     "id": "e1",
+     "title": "Unit 1 - Lesson 1: Social Media and Self-Image",
+     "ideas": [
+      "A curated account shows only carefully selected achievements and removes ordinary moments.",
+      "Judging your ordinary day against influencers' best moments is social comparison.",
+      "Neutral language avoids absolutes such as always, only and everyone, and uses hedges such as may and some.",
+      "A rhetorical question is a persuasive technique: a question asked for effect, not for an answer.",
+      "Other persuasive techniques in the unit: intensifiers and absolute words."
+     ],
+     "questions": [
+      {
+       "q": "A lifestyle account shows only carefully selected achievements and removes ordinary moments. The account is best described as ............",
+       "options": [
+        "balanced",
+        "curated",
+        "private",
+        "unrelated"
+       ],
+       "answer": 1,
+       "explain": "Curated means carefully selected and arranged, which matches an account that shows only chosen highlights.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Hind begins to judge her ordinary school day against influencers' holiday photographs. This is an example of ............",
+       "options": [
+        "social comparison",
+        "mindful consumption",
+        "structural support",
+        "personal agency"
+       ],
+       "answer": 0,
+       "explain": "Comparing your own ordinary life with the selected best moments of others is social comparison.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which sentence is the most neutral?",
+       "options": [
+        "Anyone who rests is lazy.",
+        "This routine is absolutely perfect for everyone.",
+        "Some students may find an early routine helpful.",
+        "Only unsuccessful people miss a workout."
+       ],
+       "answer": 2,
+       "explain": "The neutral sentence uses a hedge (may) and a limited quantity (some) instead of absolutes.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which persuasive technique is used in \"Can any teenager realistically maintain this routine every day?\"",
+       "options": [
+        "An intensifier",
+        "A rhetorical question",
+        "An absolute word",
+        "A relative clause"
+       ],
+       "answer": 1,
+       "explain": "The sentence is a question asked for effect rather than for an answer, which is a rhetorical question.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "title": "Unit 1 - Lesson 2: Exploring Modern Lifestyles",
+     "ideas": [
+      "A sedentary routine involves very little movement, and regular exercise is recommended to counter its effects.",
+      "Mindful consumption means being aware of the food, media, products and information we take in.",
+      "Well-being means a state of being healthy, comfortable and happy.",
+      "Grammar focus of the lesson: relative clauses and participle clauses describing habits and people."
+     ],
+     "questions": [
+      {
+       "q": "Doctors recommend regular exercise to counter the effects of a/an .......... routine.",
+       "options": [
+        "active",
+        "energetic",
+        "sedentary",
+        "mindful"
+       ],
+       "answer": 2,
+       "explain": "A sedentary routine is one with very little physical movement, and exercise counters its effects.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Mindful consumption includes being aware of ............",
+       "options": [
+        "only the amount of food on a plate",
+        "food, media, products, and information we take in",
+        "only the number of hours spent studying",
+        "competitive sports results"
+       ],
+       "answer": 1,
+       "explain": "Mindful consumption covers everything we take in, not food alone.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Maintaining physical health and mental balance is essential for achieving overall well-being. Based on the context, what does \"well-being\" mean?",
+       "options": [
+        "The ability to succeed in difficult tasks",
+        "A state of being healthy, comfortable, and happy",
+        "The habit of following a strict daily routine",
+        "A feeling of excitement caused by achievement"
+       ],
+       "answer": 1,
+       "explain": "Well-being is a state of being healthy, comfortable and happy.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e3",
+     "title": "Unit 1 - Lesson 3: Whose Responsibility Is It?",
+     "ideas": [
+      "Agency is the ability to make your own decisions and take action.",
+      "Self-efficacy is confidence in your ability to succeed and achieve your goals.",
+      "Structural barriers are obstacles in the environment, such as unsafe neighbourhoods or expensive facilities.",
+      "A nudge is a gentle push that encourages better choices without removing freedom.",
+      "Resilience is the ability to recover and adapt after difficulties."
+     ],
+     "questions": [
+      {
+       "q": "\"Actions can improve health, even if change takes time.\" This belief best shows ............",
+       "options": [
+        "self-efficacy",
+        "social comparison",
+        "highlight-reel effect",
+        "sedentary behavior"
+       ],
+       "answer": 0,
+       "explain": "Believing that your own actions can produce results is self-efficacy.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which situation is a structural barrier?",
+       "options": [
+        "A student chooses not to bring sneakers.",
+        "A neighborhood has no safe pavement or affordable sports facility.",
+        "A teenager prefers reading to football.",
+        "A family reminds a child to sleep earlier."
+       ],
+       "answer": 1,
+       "explain": "A structural barrier is an obstacle in the environment, not a personal choice or preference.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which example is a nudge?",
+       "options": [
+        "Banning every drink except water.",
+        "Placing free water stations beside school entrances.",
+        "Punishing students who buy snacks.",
+        "Removing all choice from the cafeteria."
+       ],
+       "answer": 1,
+       "explain": "A nudge encourages a better choice without removing freedom, unlike a ban or a punishment.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e4",
+     "title": "Unit 1 - Lesson 4: Understanding Mental Health",
+     "ideas": [
+      "A very small or unrepresentative sample weakens a claim based on a school survey.",
+      "Access to counselling matters because students need a realistic opportunity to seek guidance when problems arise.",
+      "Sedentary means inactive: a lifestyle with little physical movement.",
+      "A nutritionist is a health expert who gives advice on diet and nutrition.",
+      "The lesson practises modal verbs of possibility and recommendation."
+     ],
+     "questions": [
+      {
+       "q": "Which factor is most likely to weaken a claim based on a school survey?",
+       "options": [
+        "A clearly described sample",
+        "A very small or unrepresentative sample",
+        "A question about stress",
+        "A table showing percentages"
+       ],
+       "answer": 1,
+       "explain": "A small or unrepresentative sample makes the results unreliable, so the claim is weaker.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Why might access to counselling affect mental health outcomes?",
+       "options": [
+        "Support is useful only for top-performing students.",
+        "Students cannot manage stress in any other way.",
+        "Students need a realistic opportunity to seek guidance when problems arise.",
+        "Counselling removes all academic demands."
+       ],
+       "answer": 2,
+       "explain": "What matters is a realistic opportunity to get help when a problem appears.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "A sedentary lifestyle with little physical movement can harm health. The word \"sedentary\" means \"............\".",
+       "options": [
+        "energetic",
+        "active",
+        "inactive",
+        "mindful"
+       ],
+       "answer": 2,
+       "explain": "Sedentary means involving little physical activity, that is, inactive.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e5",
+     "title": "Unit 2 - Lesson 1: Leisure Time",
+     "ideas": [
+      "Setting screen-time boundaries means deciding on rules such as no phone during meals or before bed.",
+      "A game that creates a very strong need to continue playing is addictive.",
+      "Neutral sentences use hedges (may) and limited quantity (some) rather than absolutes (always, every, only).",
+      "A rhetorical question asks for effect, not for an answer.",
+      "Mindful means attentive and aware of what you are doing."
+     ],
+     "questions": [
+      {
+       "q": "Leila has decided not to use a phone during meals or before bed. These rules are screen-time ............",
+       "options": [
+        "rehearsals",
+        "boundaries",
+        "comparisons",
+        "achievements"
+       ],
+       "answer": 1,
+       "explain": "Boundaries are limits a person sets on an activity, here screen time.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "A game that creates a very strong need to continue playing may be described as ............",
+       "options": [
+        "addictive",
+        "mindful",
+        "fulfilling",
+        "authentic"
+       ],
+       "answer": 0,
+       "explain": "Addictive describes something that creates a strong need to keep doing it.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which sentence is the most neutral?",
+       "options": [
+        "Screens always destroy teenagers' social lives.",
+        "Every young person must completely avoid gaming for good.",
+        "A teenager may benefit from setting regular screen breaks.",
+        "Only irresponsible students spend time online chatting carelessly."
+       ],
+       "answer": 2,
+       "explain": "The neutral sentence uses may and a limited subject instead of absolute claims.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e6",
+     "title": "Unit 2 - Lesson 2: Creative Arts as Leisure Activities",
+     "ideas": [
+      "Being completely absorbed in an activity means giving it all your attention.",
+      "A rehearsal is a practice session held before a public performance.",
+      "Authentic means genuine and true to its original character or source.",
+      "Cognitive flexibility is the ability to adjust ideas and approaches when circumstances change.",
+      "Grammar focus: verbs followed by gerunds, as in enjoy creating."
+     ],
+     "questions": [
+      {
+       "q": "Ali has become completely absorbed in chess. This means Ali ............",
+       "options": [
+        "is ignoring chess to focus on tennis",
+        "is giving all his attention to chess",
+        "is forced to play chess",
+        "rarely plays chess"
+       ],
+       "answer": 1,
+       "explain": "Absorbed means fully engaged, giving all your attention to the activity.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "A practice session held before a public performance is called a ............",
+       "options": [
+        "rehearsal",
+        "boundary",
+        "pedal stroke",
+        "comparison"
+       ],
+       "answer": 0,
+       "explain": "A rehearsal is the practice held before a public performance.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "The restaurant is known for its authentic Egyptian dishes, prepared from recipes that have been used by the same family for generations. Which meaning best matches \"authentic\" as used here?",
+       "options": [
+        "genuine and true to its original character or source",
+        "modern and changed to suit current popular tastes",
+        "unusual and difficult for most people to recognize",
+        "valuable mainly because it is expensive or difficult to find"
+       ],
+       "answer": 0,
+       "explain": "Authentic here means genuine and faithful to its original source, which fits recipes kept in one family.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e7",
+     "title": "Unit 2 - Lesson 3: Sport and Physical Activity as Leisure",
+     "ideas": [
+      "Access means the opportunity or right to use something.",
+      "Flow is the state of losing track of time while doing something challenging that you feel capable of.",
+      "Regular physical activity supports both physical health and mental balance.",
+      "The lesson practises word formation from the same family (significance, participation, compete)."
+     ],
+     "questions": [
+      {
+       "q": "\"Many people now have access to computers and the internet.\" What does \"access\" mean in this context?",
+       "options": [
+        "the opportunity or right to use something",
+        "the responsibility for taking care of something",
+        "the ability to repair or improve something",
+        "the ownership or possession of something"
+       ],
+       "answer": 0,
+       "explain": "Access means having the opportunity or right to use something, not owning it.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "A teenager loses track of time while painting, feels challenged but capable, and wants to continue. This state is best described as ............",
+       "options": [
+        "flow",
+        "withdrawal",
+        "bias",
+        "sedentary behavior"
+       ],
+       "answer": 0,
+       "explain": "Flow is losing track of time in an activity that is challenging yet within your ability.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "A teenager who spends most of the day sitting and does very little exercise is described as ............",
+       "options": [
+        "inactive",
+        "flexible",
+        "fulfilling",
+        "competitive"
+       ],
+       "answer": 0,
+       "explain": "Sitting most of the day with very little exercise is an inactive lifestyle.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e8",
+     "title": "Unit 2 - Lesson 4: Not Exactly a Relaxing Day",
+     "ideas": [
+      "In the phrase \"as the morning wore on\", wore on means passed gradually.",
+      "A pedal stroke is a single push of a bicycle pedal.",
+      "A diary entry about a difficult day suits personal reflection on feelings and events.",
+      "An analytical essay states a position and supports it with reasons and evidence."
+     ],
+     "questions": [
+      {
+       "q": "In the phrase \"as the morning wore on\", the words \"wore on\" mean ............",
+       "options": [
+        "became more enjoyable",
+        "passed gradually",
+        "ended suddenly",
+        "shone brightly"
+       ],
+       "answer": 1,
+       "explain": "Wore on means time passed gradually, often slowly or wearily.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "With each pedal stroke, Hady pushed the bicycle farther up the hill. A \"pedal stroke\" means ............",
+       "options": [
+        "a sudden turn of the bicycle",
+        "a quick use of the bicycle",
+        "a complete journey made on a bicycle",
+        "a single push of a bicycle pedal"
+       ],
+       "answer": 3,
+       "explain": "A stroke here is one complete push of the pedal.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which feature is most appropriate in a diary entry about a difficult leisure day?",
+       "options": [
+        "A personal reflection on what happened and how you felt",
+        "A list of sources and references",
+        "Instructions written in the imperative",
+        "Only factual information without feelings"
+       ],
+       "answer": 0,
+       "explain": "A diary entry records personal experience and reflection, including feelings.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e9",
+     "title": "Unit 3 - Lesson 1: Sites of Memory",
+     "ideas": [
+      "A site of memory is a place that carries historical significance and collective memory.",
+      "Massive means very large; its antonym is tiny.",
+      "Prepositional phrases of time: in, on, during, for - each used with the right kind of time expression.",
+      "The lesson practises describing historical places accurately and objectively."
+     ],
+     "questions": [
+      {
+       "q": "A historical place that preserves collective memory and carries meaning for a community is called a ............",
+       "options": [
+        "digital archive",
+        "site of memory",
+        "viral claim",
+        "news report"
+       ],
+       "answer": 1,
+       "explain": "A site of memory is a place that preserves collective memory and historical meaning.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "The columns in the Hypostyle Hall are massive. What is the antonym of \"massive\"?",
+       "options": [
+        "enormous",
+        "tiny",
+        "impressive",
+        "ancient"
+       ],
+       "answer": 1,
+       "explain": "Massive means very large, so its opposite is tiny.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which sentence uses a prepositional phrase of time correctly?",
+       "options": [
+        "Karnak Temple changed at the New Kingdom.",
+        "Karnak Temple changed on the New Kingdom.",
+        "Karnak Temple changed during the New Kingdom.",
+        "Karnak Temple changed along the New Kingdom."
+       ],
+       "answer": 2,
+       "explain": "During is used with a period of time such as an era; at and on do not fit a historical period here.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e10",
+     "title": "Unit 3 - Lesson 2: The Museum as a Storyteller",
+     "ideas": [
+      "A curator is a person responsible for selecting and presenting a collection.",
+      "Objects arranged in the order in which events happened are displayed in chronological order.",
+      "Multilingual describes something available in several different languages.",
+      "On the other hand introduces an opposite perspective; in my opinion, in conclusion and for example have other functions."
+     ],
+     "questions": [
+      {
+       "q": "A person responsible for selecting and presenting objects in a museum collection is a ............",
+       "options": [
+        "representative",
+        "curator",
+        "journalist",
+        "visitor"
+       ],
+       "answer": 1,
+       "explain": "The curator selects and presents the collection.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Objects arranged according to the order in which events happened are displayed in ............ order.",
+       "options": [
+        "selective",
+        "chronological",
+        "remarkable",
+        "accessible"
+       ],
+       "answer": 1,
+       "explain": "Chronological order follows the order in which events happened.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which word describes something that is available in several different languages?",
+       "options": [
+        "multilingual",
+        "colossal",
+        "interactive",
+        "breathtaking"
+       ],
+       "answer": 0,
+       "explain": "Multilingual means available in several languages.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which expression is most suitable for introducing an opposite perspective?",
+       "options": [
+        "In my opinion,",
+        "On the other hand,",
+        "In conclusion,",
+        "For example,"
+       ],
+       "answer": 1,
+       "explain": "On the other hand introduces a contrasting or opposite viewpoint.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e11",
+     "title": "Unit 3 - Lesson 3: The Viral Past",
+     "ideas": [
+      "A viral claim is a statement that spreads quickly online, often before being verified.",
+      "Significant means great or important enough to be noticed.",
+      "Trivial means not serious or important.",
+      "A claim is a statement that something is true, which still needs evidence."
+     ],
+     "questions": [
+      {
+       "q": "Statements that spread rapidly online before being verified are best described as ............",
+       "options": [
+        "verified and scientifically checked facts",
+        "viral claims",
+        "formal job applications",
+        "official museum records"
+       ],
+       "answer": 1,
+       "explain": "A viral claim spreads quickly online, often before verification.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "The new exhibition was a significant addition to the museum. What does \"significant\" mean here?",
+       "options": [
+        "small and unimportant",
+        "secret and hidden from view",
+        "great or important enough to be noticed",
+        "temporary and lasting for a short time"
+       ],
+       "answer": 2,
+       "explain": "Significant means important enough to be noticed.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "The word \"trivial\" in \"The dispute was a trivial matter\" means ............",
+       "options": [
+        "the dispute was crucial",
+        "the dispute was serious",
+        "the dispute was not serious or important",
+        "the dispute was influential"
+       ],
+       "answer": 2,
+       "explain": "Trivial means of little importance, that is, not serious.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e12",
+     "title": "Unit 3 - Lesson 4: Social Media and Historical Events",
+     "ideas": [
+      "Submerged means covered or hidden under water.",
+      "Documentation is the evidence provided by records, photographs, maps and notes.",
+      "An excavation is the work of digging up buried remains.",
+      "Accurate and remarkable describe reliable, notable findings."
+     ],
+     "questions": [
+      {
+       "q": "Heavy rainfall caused the lower stones to be submerged. \"Submerged\" means ............",
+       "options": [
+        "covered or hidden under water",
+        "parked safely on high ground",
+        "washed and polished until bright",
+        "towed away by local authorities"
+       ],
+       "answer": 0,
+       "explain": "Submerged means covered or hidden under water.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Photographs, maps, and notes provide ............ of discoveries.",
+       "options": [
+        "accuracy",
+        "documentation",
+        "excavation",
+        "tradition"
+       ],
+       "answer": 1,
+       "explain": "Such records are documentation, the evidence of a discovery.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Workers started a/an ............ after buried stones were found near the site.",
+       "options": [
+        "documentation",
+        "accuracy",
+        "tradition",
+        "excavation"
+       ],
+       "answer": 3,
+       "explain": "An excavation is the digging work that follows the discovery of buried remains.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e13",
+     "title": "Unit 4 - Lesson 1: Food Waste",
+     "ideas": [
+      "Leftover food is food that remains after a meal and is often thrown away.",
+      "Significantly means in an important or noticeable way.",
+      "Fronting places a phrase at the start of a sentence to emphasise it, as in \"As a result of poor storage, bread goes bad quickly\".",
+      "Generosity is being kind and willing to give time or things to others."
+     ],
+     "questions": [
+      {
+       "q": "Food that remains after a meal and is often thrown away is called ............",
+       "options": [
+        "storage",
+        "leftover food",
+        "brand loyalty",
+        "digital data"
+       ],
+       "answer": 1,
+       "explain": "Leftover food is what remains after a meal.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "In the formal report, \"significantly\" most nearly means ............",
+       "options": [
+        "in an important or noticeable way",
+        "without any change",
+        "in a confusing way",
+        "only for a short time"
+       ],
+       "answer": 0,
+       "explain": "Significantly means to an important or noticeable degree.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which sentence uses fronting correctly to emphasize a cause?",
+       "options": [
+        "Bread goes bad quickly as a result of poor storage.",
+        "As a result of poor storage, bread goes bad quickly.",
+        "As a result poor storage, bread goes bad quickly.",
+        "Bread as a result of poor storage goes bad quickly."
+       ],
+       "answer": 1,
+       "explain": "Fronting moves the cause phrase to the beginning of the sentence, followed by a comma.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Ahmed's generosity was clear when he gave up several free afternoons to help. Generosity means ............",
+       "options": [
+        "being patient when a task is slow",
+        "being willing to follow instructions",
+        "being kind and willing to give to others",
+        "being confident when making decisions"
+       ],
+       "answer": 2,
+       "explain": "Generosity is the quality of being kind and willing to give.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e14",
+     "title": "Unit 4 - Lesson 2: Beyond the Brand",
+     "ideas": [
+      "Brand loyalty is repeatedly buying the same brand because of a connection with it.",
+      "\"A brand is more than a logo\" means a brand connects products with feelings, values and trust.",
+      "The lesson practises explaining meaning in context and identifying the writer's point."
+     ],
+     "questions": [
+      {
+       "q": "A customer repeatedly buys the same brand because its logo is connected with happy memories. This is ............",
+       "options": [
+        "brand loyalty",
+        "excavation",
+        "documentation",
+        "conservation"
+       ],
+       "answer": 0,
+       "explain": "Repeated buying of the same brand because of an emotional connection is brand loyalty.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "\"A brand is more than a logo.\" This means it ............",
+       "options": [
+        "guarantees that every product is perfect",
+        "connects products with feelings, values and trust",
+        "always makes a product cheaper",
+        "prevents consumers from comparing prices"
+       ],
+       "answer": 1,
+       "explain": "The statement means a brand carries feelings, values and trust beyond a visual mark.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e15",
+     "title": "Unit 4 - Lesson 3: Digital Consumption",
+     "ideas": [
+      "To scroll is to move through content on a screen, often for a long time.",
+      "An app is a program used on a phone or device for a specific purpose.",
+      "A balanced review states both strengths and limitations before reaching a conclusion.",
+      "The lesson practises vocabulary of notifications, concentration and access."
+     ],
+     "questions": [
+      {
+       "q": "Don't ............ for hours before sleeping. It may affect your rest.",
+       "options": [
+        "access",
+        "notify",
+        "concentrate",
+        "scroll"
+       ],
+       "answer": 3,
+       "explain": "Scroll means moving through on-screen content for a long time, which fits the sentence.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "I use a fitness ............ to count my steps every day.",
+       "options": [
+        "notification",
+        "concentration",
+        "app",
+        "access"
+       ],
+       "answer": 2,
+       "explain": "An app is the program that performs the counting.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which conclusion is most suitable for a balanced review?",
+       "options": [
+        "Although it's useful, it has some limitations that affect daily use.",
+        "It is perfect in every way and has no weaknesses.",
+        "It is completely useless and should be deleted.",
+        "Everyone must install it immediately."
+       ],
+       "answer": 0,
+       "explain": "A balanced review acknowledges both the usefulness and the limitations.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e16",
+     "title": "Unit 4 - Lesson 4: Black Friday and Sales Culture",
+     "ideas": [
+      "The present perfect is formed with has or have plus the past participle: He has written a report.",
+      "Singular subjects take has; plural subjects take have.",
+      "Urgency and loss aversion are persuasive techniques used in sales messages.",
+      "The lesson practises identifying persuasive language and writing accurate sentences."
+     ],
+     "questions": [
+      {
+       "q": "Which sentence is grammatically correct?",
+       "options": [
+        "He has write a report for the class.",
+        "He have written a report for the class.",
+        "He has written a report for the class.",
+        "He has writing a report for the class."
+       ],
+       "answer": 2,
+       "explain": "The present perfect is has or have plus the past participle, so: He has written.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which sentence is grammatically correct?",
+       "options": [
+        "The local library have reopened this week.",
+        "The local library has reopened this week.",
+        "The local library has reopen this week.",
+        "The local library have reopening this week."
+       ],
+       "answer": 1,
+       "explain": "A singular subject (the library) takes has plus the past participle reopened.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "\"Only two left - sale ends in three minutes!\" mainly attempts to create ............",
+       "options": [
+        "accuracy and patience",
+        "urgency and loss aversion",
+        "chronological order",
+        "conservation awareness"
+       ],
+       "answer": 1,
+       "explain": "The wording presses the reader with time pressure and the fear of missing out.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e17",
+     "title": "Unit 5 - Lesson 1: The Climate Crisis",
+     "ideas": [
+      "Biodiversity is the variety of plant and animal life in an area.",
+      "Consensus is a general agreement among a group of people.",
+      "Due to is followed by a noun phrase, while because and since are followed by a clause.",
+      "Greenhouse gases trap heat, which drives the climate crisis."
+     ],
+     "questions": [
+      {
+       "q": "The variety of plant and animal life in an area is called ...........",
+       "options": [
+        "intensity",
+        "biodiversity",
+        "fraction",
+        "consensus"
+       ],
+       "answer": 1,
+       "explain": "Biodiversity is the variety of plant and animal life in a given area.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "A general agreement among a group of people is a ............",
+       "options": [
+        "consensus",
+        "hurricane",
+        "fraction",
+        "bleaching"
+       ],
+       "answer": 0,
+       "explain": "Consensus means general agreement within a group.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which connector is followed by a noun phrase?",
+       "options": [
+        "because",
+        "since",
+        "due to",
+        "therefore"
+       ],
+       "answer": 2,
+       "explain": "Due to is followed by a noun phrase; because and since introduce a clause.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e18",
+     "title": "Unit 5 - Lesson 2: Renewable Energy - Powering a Sustainable Future",
+     "ideas": [
+      "Wind turbines harness the kinetic energy of wind.",
+      "Geothermal energy uses the Earth's heat.",
+      "Renewable sources such as solar, wind, hydro and geothermal replace fossil fuels, coal and natural gas.",
+      "Should gives a recommendation; might shows a weak possibility."
+     ],
+     "questions": [
+      {
+       "q": "Wind turbines harness the ............ energy of wind.",
+       "options": [
+        "kinetic",
+        "chemical",
+        "nuclear",
+        "stored"
+       ],
+       "answer": 0,
+       "explain": "The moving air carries kinetic energy, which the turbines convert.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which source uses the Earth's heat?",
+       "options": [
+        "hydro",
+        "solar",
+        "geothermal",
+        "wind"
+       ],
+       "answer": 2,
+       "explain": "Geothermal energy comes from the heat of the Earth.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which modal best gives a recommendation?",
+       "options": [
+        "should",
+        "might",
+        "could",
+        "can"
+       ],
+       "answer": 0,
+       "explain": "Should is used to give advice or a recommendation.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which modal completes the sentence to show a weak possibility? \"It ............ rain later, but the sky is clear now.\"",
+       "options": [
+        "might",
+        "must",
+        "should",
+        "ought to"
+       ],
+       "answer": 0,
+       "explain": "Might expresses a weak possibility, unlike must or should.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e19",
+     "title": "Unit 5 - Lesson 3: Greening Projects in Egypt",
+     "ideas": [
+      "An initiative is a plan or programme introduced to achieve a specific goal.",
+      "Recycling is converting waste materials into new, reusable products.",
+      "Sustainability is the ability to meet present needs without harming future generations.",
+      "Adverbs of frequency such as regularly answer the question how often.",
+      "Degree adverbs such as significantly answer the question to what extent."
+     ],
+     "questions": [
+      {
+       "q": "A plan or programme introduced to achieve a specific goal is an ............",
+       "options": [
+        "initiative",
+        "emission",
+        "frequency",
+        "argument"
+       ],
+       "answer": 0,
+       "explain": "An initiative is a plan or programme launched to achieve a goal.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Converting waste materials into new, reusable products is ...........",
+       "options": [
+        "recycling",
+        "bleaching",
+        "consumption",
+        "extraction"
+       ],
+       "answer": 0,
+       "explain": "Recycling turns waste into new reusable products.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "The ability to meet present needs without harming future generations is ............",
+       "options": [
+        "sustainability",
+        "urgency",
+        "intensity",
+        "loyalty"
+       ],
+       "answer": 0,
+       "explain": "Sustainability is meeting present needs without compromising future generations.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "\"Regularly\" mainly shows ............",
+       "options": [
+        "frequency",
+        "cause",
+        "contrast",
+        "result"
+       ],
+       "answer": 0,
+       "explain": "Regularly answers how often, so it shows frequency.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    },
+    {
+     "id": "e20",
+     "title": "Unit 5 - Lesson 4: Individual and Collective Actions",
+     "ideas": [
+      "Participation is taking part in an activity or effort.",
+      "Eco-activism means organised action to protect the environment, such as running a community recycling campaign.",
+      "Young environmental leaders create change through innovation and community action.",
+      "The lesson links individual habits with collective responsibility."
+     ],
+     "questions": [
+      {
+       "q": "Taking part in an activity or effort with others is ............",
+       "options": [
+        "determination",
+        "communication",
+        "innovation",
+        "participation"
+       ],
+       "answer": 3,
+       "explain": "Participation is taking part in an activity or effort.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Which action best represents eco-activism?",
+       "options": [
+        "organizing a community recycling campaign",
+        "ignoring local waste problems",
+        "increasing unnecessary consumption",
+        "avoiding all teamwork"
+       ],
+       "answer": 0,
+       "explain": "Eco-activism is organised action to protect the environment, such as a community recycling campaign.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      },
+      {
+       "q": "Young environmental leaders can create change through ............",
+       "options": [
+        "innovation and community action",
+        "silence and isolation",
+        "waste and overconsumption",
+        "avoiding evidence"
+       ],
+       "answer": 0,
+       "explain": "The lesson presents innovation combined with community action as the route to change.",
+       "origin": "practice",
+       "source": "تدريب من عندنا على منهج المادة"
+      }
+     ]
+    }
+   ],
+   "note": "منهج اللغة الإنجليزية للترم الأول — ٢٠ درس."
   }
  ]
 }

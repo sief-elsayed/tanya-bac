@@ -72,6 +72,7 @@ function setTop(show, title, sub) {
   topbar.hidden = false;
   topTitle.textContent = title || '';
   topSub.textContent = sub || '';
+  topTitle.dir = 'auto'; topSub.dir = 'auto';
 }
 backBtn.addEventListener('click', function () { history.back(); });
 
@@ -117,7 +118,7 @@ function renderSubjects() {
     var pct = st.totalQ ? Math.round(st.answered / st.totalQ * 100) : 0;
     html += '<a class="card subject" href="#/s/' + esc(sub.id) + '">';
     html += '<div class="glyph">' + esc(sub.name.slice(0, 1)) + '</div>';
-    html += '<div class="body"><div class="name">' + esc(sub.name) + '</div>';
+    html += '<div class="body"><div class="name" dir="auto">' + esc(sub.name) + '</div>';
     if (sub.kind === 'practice') html += '<div style="margin:2px 0 4px"><span class="chip">تدريب من إعدادنا</span></div>';
     html += '<div class="meta">' + esc(meta) + '</div>';
     if (st.totalQ) html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
@@ -181,7 +182,7 @@ function renderLessons(sid) {
     }
     html += '<a class="card lesson" href="#/s/' + esc(sub.id) + '/l/' + esc(l.id) + '">';
     html += '<div class="num">' + ar(i + 1) + '</div>';
-    html += '<div class="body"><div class="title">' + esc(l.title) + '</div>';
+    html += '<div class="body"><div class="title" dir="auto">' + esc(l.title) + '</div>';
     html += '<div class="meta">' + chips + '</div></div></a>';
   });
   if (sub.next) {
@@ -205,7 +206,7 @@ function renderLesson(sid, lid) {
   html += '<div class="card"><h2>أهم الأفكار</h2>';
   if (ideas.length) {
     html += '<ol class="ideas">';
-    ideas.forEach(function (t) { html += '<li>' + esc(t) + '</li>'; });
+    ideas.forEach(function (t) { html += '<li dir="auto">' + esc(t) + '</li>'; });
     html += '</ol>';
   } else {
     html += '<div class="empty"><div class="big">أفكار الدرس لسه متنزلتش</div>هنحطها هنا لما تتراجع على كتاب الوزارة.</div>';
@@ -249,7 +250,7 @@ function renderQuestion(sid, lid, idx) {
     ? '<span class="chip">تدريب من عندنا</span>'
     : '<span class="chip gold">سؤال وزاري</span>';
   html += '<div class="qhead"><span>' + originChip + '</span><span>' + ar(idx + 1) + '/' + ar(qs.length) + '</span></div>';
-  html += '<p class="qtext">' + esc(q.q) + '</p><ul class="opts">';
+  html += '<p class="qtext" dir="auto">' + esc(q.q) + '</p><ul class="opts">';
   (q.options || []).forEach(function (opt, i) {
     var cls = 'opt';
     if (hasChosen) {
@@ -258,7 +259,7 @@ function renderQuestion(sid, lid, idx) {
       else cls += ' dim';
     }
     html += '<li><button class="' + cls + '" type="button" data-i="' + i + '"' + (hasChosen ? ' disabled' : '') + '>' +
-            '<span class="letter">' + esc(LETTERS[i] || (i + 1)) + '</span><span>' + esc(opt) + '</span></button></li>';
+            '<span class="letter">' + esc(LETTERS[i] || (i + 1)) + '</span><span dir="auto">' + esc(opt) + '</span></button></li>';
   });
   html += '</ul>';
 
@@ -270,7 +271,7 @@ function renderQuestion(sid, lid, idx) {
     } else {
       html += '<div class="verdict">مفيش إجابة رسمية منشورة للسؤال ده</div>';
     }
-    if (q.explain) html += '<p>' + esc(q.explain) + '</p>';
+    if (q.explain) html += '<p dir="auto">' + esc(q.explain) + '</p>';
     if (q.source) html += '<div class="src">' + esc(q.source) + '</div>';
     html += '</div>';
     var next = idx + 1 < qs.length ? ('#/s/' + sid + '/l/' + lid + '/q/' + (idx + 1)) : ('#/s/' + sid + '/l/' + lid + '/r');
@@ -313,7 +314,7 @@ function renderResult(sid, lid) {
     var ok = done && typeof q.answer === 'number' && q.answer === v;
     var mark = !done ? '<span class="mark none">–</span>' : (ok ? '<span class="mark ok">✓</span>' : '<span class="mark bad">✗</span>');
     var short = String(q.q || '').slice(0, 70);
-    html += '<li>' + mark + '<span>' + esc(short) + (String(q.q || '').length > 70 ? '…' : '') + '</span></li>';
+    html += '<li>' + mark + '<span dir="auto">' + esc(short) + (String(q.q || '').length > 70 ? '…' : '') + '</span></li>';
   });
   html += '</ul>';
   html += '<div class="btnrow"><a class="btn" href="#/s/' + esc(sid) + '/l/' + esc(lid) + '/q/0">أعد المحاولة</a></div>';
