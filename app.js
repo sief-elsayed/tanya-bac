@@ -25,6 +25,11 @@ function esc(s) {
 function ar(n) {
   return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
 }
+function metaLine(parts) {
+  return parts.filter(Boolean).map(function (t) {
+    return '<span class="seg">' + esc(t) + '</span>';
+  }).join('');
+}
 function loadProgress() {
   try { return JSON.parse(localStorage.getItem(K_PROGRESS)) || {}; } catch (e) { return {}; }
 }
@@ -137,18 +142,25 @@ function renderSubjects() {
   (DATA.subjects || []).forEach(function (sub) {
     var st = subjectStats(sub);
     var hasContent = st.totalQ > 0;
-    var termTxt = sub.term ? ('الترم ' + (sub.term === 1 ? 'الأول' : 'التاني') + ' · ') : '';
-    var secTxt = st.sections ? (ar(st.sections) + ' أقسام · ') : '';
-    var meta = st.lessons
-      ? (termTxt + secTxt + ar(st.lessons) + ' درس · ' + (hasContent ? ar(st.ready) + ' فيهم أسئلة · ' + ar(st.answered) + ' من ' + ar(st.totalQ) + ' سؤال متحل' : 'المحتوى لسه مش جاهز'))
-      : 'المحتوى لسه مش جاهز';
+    var bits = [];
+    if (sub.term) bits.push('الترم ' + (sub.term === 1 ? 'الأول' : 'التاني'));
+    if (st.sections) bits.push(ar(st.sections) + ' أقسام');
+    if (st.lessons) {
+      bits.push(ar(st.lessons) + ' درس');
+      if (hasContent) {
+        bits.push(ar(st.totalQ) + ' سؤال');
+        bits.push(ar(st.answered) + ' متحل');
+      }
+    }
+    if (!hasContent) bits.push('المحتوى لسه مش جاهز');
+    var meta = metaLine(bits);
     var pct = st.totalQ ? Math.round(st.answered / st.totalQ * 100) : 0;
     html += '<a class="card subject" href="#/s/' + esc(sub.id) + '">';
     var GLYPHS = { history: '📜', programming: '💻', arabic: '📖', english: '🔤' };
     html += '<div class="glyph">' + esc(GLYPHS[sub.id] || sub.name.slice(0, 1)) + '</div>';
     html += '<div class="body"><div class="name" dir="auto">' + esc(sub.name) + '</div>';
     if (sub.kind === 'practice') html += '<div style="margin:2px 0 4px"><span class="chip">تدريب من إعدادنا</span></div>';
-    html += '<div class="meta">' + esc(meta) + '</div>';
+    html += '<div class="meta">' + meta + '</div>';
     if (st.totalQ) html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
     html += '</div></a>';
   });
@@ -190,12 +202,12 @@ function renderSections(sid) {
       }
     });
     var pct = totalQ ? Math.round(answered / totalQ * 100) : 0;
-    var meta = ar(lessons.length) + ' درس · ' + (totalQ ? ar(answered) + ' من ' + ar(totalQ) + ' سؤال متحل' : 'المحتوى لسه مش جاهز');
+    var meta = metaLine([ar(lessons.length) + ' درس', totalQ ? ar(totalQ) + ' سؤال' : 'المحتوى لسه مش جاهز', totalQ ? ar(answered) + ' متحل' : '']);
     html += '<a class="card lesson" href="#/s/' + esc(sub.id) + '/se/' + esc(sec.id) + '">';
     html += '<div class="num">' + ar(i + 1) + '</div>';
     html += '<div class="body"><div class="title" dir="auto">' + esc(sectionTitle(sec) || sec.id) + '</div>';
     if (sec.summary) html += '<div class="meta" style="font-size:12.5px;color:var(--muted)" dir="auto">' + esc(sec.summary) + '</div>';
-    html += '<div class="meta">' + esc(meta) + '</div>';
+    html += '<div class="meta">' + meta + '</div>';
     if (totalQ) html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
     html += '</div></a>';
   });
@@ -303,7 +315,7 @@ function renderLesson(sid, lid) {
       Object.keys(r.answers).forEach(function (k) { if (r.answers[k] !== null && r.answers[k] !== undefined) answered++; });
     }
     html += '<div class="card"><h2>التقييم الأسبوعي</h2>';
-    html += '<p>' + ar(qs.length) + ' أسئلة من كتاب الأداءات والتقييمات' + (answered ? ' · حلّيت ' + ar(answered) : '') + '</p>';
+    html += '<p class="meta">' + metaLine([ar(qs.length) + ' أسئلة', answered ? 'حلّيت ' + ar(answered) : '']) + '</p>';
     html += '<div class="btnrow"><a class="btn" href="#/s/' + esc(sub.id) + '/l/' + esc(lesson.id) + '/q/0">' +
             (answered ? 'كمّل الأسئلة' : 'ابدأ الأسئلة') + '</a></div>';
     if (answered) html += '<div class="btnrow"><a class="btn ghost" href="#/s/' + esc(sub.id) + '/l/' + esc(lesson.id) + '/r">شوف نتيجتك</a></div>';

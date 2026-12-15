@@ -47,7 +47,9 @@ a.card:active{transform:scale(.995)}
 }
 .subject .body{flex:1 1 auto;min-width:0}
 .subject .name{font-weight:700;font-size:17px}
-.subject .meta{font-size:13px;color:var(--muted)}
+.subject .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;row-gap:2px}
+.meta .seg{white-space:nowrap}
+.meta .seg + .seg::before{content:'·';opacity:.45;margin:0 6px}
 .bar{height:6px;border-radius:99px;background:var(--brand-soft);overflow:hidden;margin-top:8px}
 .bar > i{display:block;height:100%;background:var(--brand-2);border-radius:99px}
 .chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:var(--brand-soft);color:var(--brand);line-height:1.7}
@@ -60,7 +62,8 @@ a.card:active{transform:scale(.995)}
 }
 .lesson .body{flex:1 1 auto;min-width:0}
 .lesson .title{font-weight:600;font-size:15.5px;line-height:1.6}
-.lesson .meta{margin-top:4px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.lesson .meta{margin-top:4px;display:flex;gap:0 6px;flex-wrap:wrap;align-items:center}
+p.meta{margin:0;font-size:13.5px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center}
 .unit{margin:18px 4px 8px;font-size:13px;font-weight:700;color:var(--brand-2)}
 h2.section{font-size:15px;margin:18px 4px 8px;color:var(--brand-2)}
 .ideas{margin:0;padding:0;list-style:none;counter-reset:idea}

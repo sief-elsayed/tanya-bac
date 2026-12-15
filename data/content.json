@@ -3712,7 +3712,7 @@
    "name": "اللغة الإنجليزية (لغة أولى)",
    "term": 1,
    "kind": "practice",
-   "note": "منهج اللغة الإنجليزية للترم الأول — ٣ أقسام و٣٢ درس.",
+   "note": "منهج اللغة الإنجليزية للترم الأول — ٣ أقسام و٣٣ درس.",
    "sections": [
     {
      "id": "units",
@@ -5239,76 +5239,76 @@
      "lessons": [
       {
        "id": "w1",
-       "title": "Paragraph structure",
-       "summary": "A term-1 paragraph is built on one clear main idea, developed by reasons, examples or details, and closed by a sentence that rounds it off. Connectors carry the reader from one step to the next.",
+       "title": "Sentence function in a paragraph and an essay",
+       "summary": "Unit 4's assessment tests sentence function: recognising the sentence that introduces the topic, the sentence that gives an example for a stated reason, and the sentence that opens a body paragraph. The connector at the start of the sentence usually announces which of these jobs it is doing.",
        "ideas": [
-        "A paragraph has a topic sentence that states the main idea, supporting sentences that develop it, and a concluding sentence.",
-        "Sequencing connectors (to begin with, furthermore, however, in conclusion) show how the sentences fit together.",
-        "Every supporting sentence must serve the main idea; a sentence that does not is off-topic."
+        "The assessment asks which sentence works as an introduction, which sentence gives an example supporting a reason, and which sentence opens a body paragraph.",
+        "Connectors carry the function: «First of all» and «To begin with» open a first point, «Furthermore» opens a further point, «However» marks a contrast, «In short» and «In conclusion» close.",
+        "A sentence's place in the essay is decided by the job it does, not by its length."
        ],
        "questions": [
         {
-         "q": "The sentence that states the main idea of a paragraph is called the:",
+         "q": "Which sentence would work best as an introduction to an opinion article about daily fitness?",
          "options": [
-          "supporting sentence",
-          "topic sentence",
-          "concluding sentence",
-          "example sentence"
+          "First of all, regular workouts boost endurance.",
+          "Today, physical activity is a major public focus.",
+          "However, keeping a workout routine is quite hard.",
+          "In short, small habits lead to major results."
          ],
          "answer": 1,
-         "explain": "The topic sentence announces the main idea that the rest of the paragraph develops.",
+         "explain": "This is item 3 of the Unit 4 weekly assessment (ص 51-52). The introduction sets the topic and the context; the other three sentences open a first point, mark a contrast, and close.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         },
         {
-         "q": "A supporting sentence should:",
+         "q": "Which sentence provides an example supporting the first main reason why balanced diets matter?",
          "options": [
-          "introduce a new topic",
-          "repeat the topic sentence word for word",
-          "give a reason, example or detail that develops the main idea",
-          "close the paragraph"
+          "Overall, nutritious eating enhances daily energy levels.",
+          "Some critics argue that organic foods are too expensive.",
+          "For instance, eating fresh vegetables strengthens the immune system.",
+          "Another factor is that proper hydration improves mental focus."
          ],
          "answer": 2,
-         "explain": "Supporting sentences exist to develop the main idea, not to change the subject.",
+         "explain": "This is item 4 on ص 52. «For instance» introduces the example that supports the reason; the others state a general claim, a counter-view and a separate factor.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         },
         {
-         "q": "«In conclusion, healthy choices yield lasting benefits.» In a paragraph this sentence works as:",
+         "q": "Which sentence is most suitable for beginning the second supporting body paragraph of an essay on fitness?",
          "options": [
-          "a topic sentence",
-          "a supporting example",
-          "a definition",
-          "a concluding sentence"
+          "To begin with, regular training builds physical strength.",
+          "However, maintaining a steady gym routine can feel inconvenient.",
+          "In conclusion, healthy choices yield lasting benefits.",
+          "Furthermore, getting enough hours of sleep enhances daily focus."
          ],
          "answer": 3,
-         "explain": "It signals the close and restates the main idea, which is the job of a concluding sentence.",
+         "explain": "This is item 5 on ص 52. A second body paragraph opens by adding a further point, which «Furthermore» does; «To begin with» belongs to the first body paragraph, «However» marks a contrast and «In conclusion» closes the essay.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         },
         {
-         "q": "«To begin with, regular training builds physical strength.» The connector shows that the sentence is:",
+         "q": "«In conclusion, healthy choices yield lasting benefits.» Which part of the essay does this sentence belong to?",
          "options": [
-          "the first supporting sentence",
-          "the concluding sentence",
-          "the topic sentence",
-          "off-topic"
+          "The conclusion",
+          "The introduction",
+          "The first body paragraph",
+          "A concession"
          ],
          "answer": 0,
-         "explain": "«To begin with» marks the first step of the development that follows the topic sentence.",
+         "explain": "The assessment offers this sentence as a distractor for a body-paragraph opening (ص 52), which shows its function: it closes the essay.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         },
         {
-         "q": "A sentence in a paragraph that does not serve the main idea should be:",
+         "q": "«To begin with, regular training builds physical strength.» In an essay on fitness this sentence is suited to:",
          "options": [
-          "kept for length",
-          "removed or rewritten",
-          "moved to the end",
-          "repeated"
+          "closing the essay",
+          "opening the first supporting point in a body paragraph",
+          "serving as the headline",
+          "stating the opposing view"
          ],
          "answer": 1,
-         "explain": "Unity of the paragraph requires every sentence to serve the main idea.",
+         "explain": "The assessment uses this sentence as the distractor for a second body paragraph (ص 52): «To begin with» marks the first supporting point.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -5402,15 +5402,15 @@
        ],
        "questions": [
         {
-         "q": "An argumentative paragraph must contain:",
+         "q": "The Unit 5 argumentative paragraph on climate change requires a clear claim, evidence, an opposing view, and:",
          "options": [
-          "a story with a moral",
-          "a description of a place",
-          "a list of vocabulary",
-          "a clear claim, support for it, and a response to an opposing view"
+          "at least three quotations",
+          "a short headline",
+          "a list of vocabulary items",
+          "at least two cause-and-effect connectors"
          ],
          "answer": 3,
-         "explain": "Claim, evidence and concession are what the Unit 5 prompts ask for.",
+         "explain": "The prompt on ص 70 asks for a clear claim, reasons/evidence, an acknowledgement of an opposing view, and at least two cause-and-effect connectors.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         },
@@ -5449,7 +5449,7 @@
           "topic sentences"
          ],
          "answer": 2,
-         "explain": "They express how much or how often, which the second Unit 5 task requires.",
+         "explain": "They express how much or how often. The Unit 5 weekly assessment asks for them directly: «Use an adverb of degree» and «Use an adverb of frequency» (ص 78).",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         },
@@ -5732,6 +5732,70 @@
          ],
          "answer": 0,
          "explain": "A review gives its overall impression early and then supports it with benefits and drawbacks.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "w8",
+       "title": "The opinion article",
+       "summary": "The opinion article in Unit 4 takes a position on a brand-and-quality question and defends it: a short headline, a clear opinion, two reasons supported by examples or evidence, one concession, and a strong conclusion.",
+       "ideas": [
+        "The Unit 4 Home Assessment sets a 150-180 word opinion article on whether brand names influence teenagers more than product quality.",
+        "It must carry a short headline, a clear opinion, two reasons with examples or evidence, one concession, and a strong conclusion.",
+        "The headline and the opinion do different jobs: the headline signals the position briefly, the opening paragraph states it plainly."
+       ],
+       "questions": [
+        {
+         "q": "The Unit 4 opinion article must include:",
+         "options": [
+          "a headline and a list of prices",
+          "a short headline, a clear opinion, two reasons with examples or evidence, one concession and a strong conclusion",
+          "two concessions and no opinion",
+          "a summary of the unit"
+         ],
+         "answer": 1,
+         "explain": "These five requirements are the prompt's own list (ص 52).",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The topic set for the opinion article is:",
+         "options": [
+          "Is food waste a problem in schools?",
+          "How is social media changing museums?",
+          "Do brand names influence teenagers more than product quality?",
+          "Should schools ban mobile phones?"
+         ],
+         "answer": 2,
+         "explain": "That is the question printed in the Home Assessment on ص 52.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The headline of an opinion article should:",
+         "options": [
+          "list every reason",
+          "give the word count",
+          "quote a dictionary",
+          "signal the article's position briefly"
+         ],
+         "answer": 3,
+         "explain": "The prompt asks for a short headline alongside a clear opinion, so the headline announces the position rather than arguing it in full.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«One concession» in the opinion article means:",
+         "options": [
+          "acknowledging the opposite view once",
+          "giving up the opinion",
+          "repeating a reason",
+          "adding a second conclusion"
+         ],
+         "answer": 0,
+         "explain": "A concession states the other side once, which is what the prompt requires.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
