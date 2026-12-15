@@ -61,6 +61,12 @@ function answeredKeys(r) {
 }
 function attemptTarget(bankSize) { return Math.min(5, bankSize); }
 function sectionTarget(poolSize) { return Math.min(10, poolSize); }
+function pickedWord(n) {
+  if (n === 1) return 'درس واحد مختار';
+  if (n === 2) return 'درسين مختارين';
+  if (n >= 3 && n <= 10) return ar(n) + ' دروس مختارة';
+  return ar(n) + ' درس مختار';
+}
 function startAttempt(sub, lesson) {
   var bank = questionsOf(lesson);
   var n = bank.length;
@@ -99,8 +105,7 @@ function attemptFinished(a) {
 }
 function sectionPool(sub, sec) {
   var out = [];
-  (sec.lessons || []).forEach(function (l) {
-    if (yearScopedSection(sec) && !inYear(l)) return;
+  pickedLessons(sub, sec).forEach(function (l) {
     questionsOf(l).forEach(function (q, qi) { out.push({ lid: l.id, qi: qi }); });
   });
   return out;
@@ -244,6 +249,7 @@ function render() {
   }
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'c' && p[5] === 'q') return renderCumQuestion(p[1], p[3], parseInt(p[6], 10) || 0);
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'c' && p[5] === 'r') return renderCumResult(p[1], p[3]);
+  if (p[0] === 's' && p[2] === 'se' && p[4] === 'pick') return renderSecPicker(p[1], p[3]);
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'y') { setYearFilter(p[5]); return renderLessons(p[1], p[3]); }
   if (p[0] === 's' && p[2] === 'se') return renderLessons(p[1], p[3]);
   if (p[0] === 's') return renderLessons(p[1]);
@@ -420,9 +426,16 @@ function renderLessons(sid, secId) {
       var secName = sectionTitle(sec) || sub.name;
       var pickN = sectionTarget(pool.length);
       var secDone = sectionAnsweredCount(sub, sec);
-      html += '<p class="meta">' + metaLine([ar(pool.length) + ' سؤال من كل دروس ' + secName]) + '</p>';
-      html += '<p class="note" style="font-size:13px">بنختار منهم ' + ar(pickN) + ' كل مرة بترتيب مختلف، وبيجيب اللي لسه ما حلّتوش الأول.' +
+      var chosenLessons = pickedLessons(sub, sec).length;
+      var totalLessons = sectionLessonsForYear(sub, sec).length;
+      html += '<p class="meta">' + metaLine([ar(pool.length) + ' سؤال من ' + pickedWord(chosenLessons)]) + '</p>';
+      html += '<p class="note" style="font-size:13px">' +
+        (pool.length <= pickN
+          ? 'الأسئلة المتاحة أقل من ' + ar(sectionTarget(999)) + '، فهناخدها كلها في كل محاولة بترتيب مختلف.'
+          : 'بنختار منهم ' + ar(pickN) + ' كل مرة بترتيب مختلف، وبيجيب اللي لسه ما حلّتوش الأول.') +
+        (chosenLessons < totalLessons ? ' الدروس المختارة ' + ar(chosenLessons) + ' من ' + ar(totalLessons) + '.' : '') +
         (secDone ? ' حلّيت ' + ar(secDone) + ' منهم لحد دلوقتي.' : '') + '</p>';
+      html += '<div class="btnrow"><a class="btn ghost" href="' + secBase + '/pick">اختار الدروس</a></div>';
       if (secShim && !attemptFinished(secShim)) {
         html += '<div class="btnrow"><a class="btn" href="' + secBase + '/c/q/' + ar(secRecA.pos) + '">كمّل التدريب</a></div>';
       } else {
@@ -432,6 +445,11 @@ function renderLessons(sid, secId) {
         html += '<div class="btnrow"><a class="btn ghost" href="' + secBase + '/c/r">شوف نتيجة آخر محاولة</a></div>';
       }
       html += '</div>';
+    } else {
+      var secBase2 = '#/s/' + esc(sub.id) + '/se/' + esc(sec.id);
+      html += '<div class="card"><h2>تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(sec) || 'القسم') + '</h2>' +
+        '<p class="note">مفيش دروس مختارة للتدريب التراكمي في القسم ده. اختار الدروس اللي عايز تراجعها.</p>' +
+        '<div class="btnrow"><a class="btn" href="' + secBase2 + '/pick">اختار الدروس</a></div></div>';
     }
   }
   var lastUnit = null;
@@ -790,6 +808,79 @@ function yearChipsHtml(base, extra) {
   });
   html += '</div>';
   return html;
+}
+
+/* ---------- اختيار دروس التدريب التراكمي ---------- */
+function pickKey(sid, secId) { return sid + '/' + secId; }
+function pickStore() {
+  if (!PROGRESS.secPick || typeof PROGRESS.secPick !== 'object') PROGRESS.secPick = {};
+  return PROGRESS.secPick;
+}
+function pickedIds(sid, secId) {
+  var v = pickStore()[pickKey(sid, secId)];
+  return Array.isArray(v) ? v : null;
+}
+function setPicked(sid, secId, ids) {
+  var all = (sectionById(subjectById(sid), secId) || {}).lessons || [];
+  if (ids.length >= all.length) delete pickStore()[pickKey(sid, secId)];
+  else pickStore()[pickKey(sid, secId)] = ids.slice();
+  saveProgress();
+}
+function sectionLessonsForYear(sub, sec) {
+  var ls = (sec && sec.lessons) || [];
+  if (yearScopedSection(sec)) ls = ls.filter(function (l) { return inYear(l); });
+  return ls;
+}
+function pickedLessons(sub, sec) {
+  var base = sectionLessonsForYear(sub, sec);
+  var sel = pickedIds(sub.id, sec.id);
+  if (!sel) return base;
+  return base.filter(function (l) { return sel.indexOf(l.id) >= 0; });
+}
+function renderSecPicker(sid, secId) {
+  var sub = subjectById(sid), sec = sectionById(sub, secId);
+  if (!sub || !sec) { go('#/'); return; }
+  var base = sectionLessonsForYear(sub, sec);
+  var sel = pickedIds(sid, secId);
+  var chosen = sel ? base.filter(function (l) { return sel.indexOf(l.id) >= 0; }) : base;
+  setTop(true, 'اختار دروس ' + (sectionTitle(sec) || ''), 'التدريب التراكمي');
+  var html = '<div class="card"><p class="note">علّم الدروس اللي عايز تدخل في التدريب التراكمي. الافتراضي كل دروس القسم، والاختيار بيتحفظ لوحده.</p>';
+  html += '<div class="btnrow"><button class="btn ghost" type="button" id="pickAll">تحديد الكل</button></div>';
+  html += '<div class="btnrow"><button class="btn ghost" type="button" id="pickNone">إلغاء الكل</button></div></div>';
+  html += '<div class="card"><ul class="picklist">';
+  base.forEach(function (l, i) {
+    var on = chosen.some(function (x) { return x.id === l.id; });
+    html += '<li><label class="pickrow"><input type="checkbox" data-lid="' + esc(l.id) + '"' + (on ? ' checked' : '') + '>' +
+      '<span class="pickname" dir="auto">' + esc(l.title) + '</span>' +
+      '<span class="pickn">' + questionsOf(l).length + ' سؤال</span></label></li>';
+  });
+  html += '</ul>';
+  var nq = chosen.reduce(function (a, l) { return a + questionsOf(l).length; }, 0);
+  html += '<p class="meta">' + metaLine([nq + ' سؤال من ' + pickedWord(chosen.length)]) + '</p>';
+  html += '<div class="btnrow"><a class="btn" href="#/s/' + esc(sid) + '/se/' + esc(secId) + '">رجوع للقسم</a></div></div>';
+  view.innerHTML = html;
+  function currentIds() {
+    return Array.prototype.map.call(view.querySelectorAll('input[data-lid]'), function (c) {
+      return { id: c.getAttribute('data-lid'), on: c.checked };
+    }).filter(function (x) { return x.on; }).map(function (x) { return x.id; });
+  }
+  function commit() {
+    setPicked(sid, secId, currentIds());
+    renderSecPicker(sid, secId);
+  }
+  Array.prototype.forEach.call(view.querySelectorAll('input[data-lid]'), function (c) {
+    c.addEventListener('change', commit);
+  });
+  var all = document.getElementById('pickAll');
+  if (all) all.addEventListener('click', function () {
+    Array.prototype.forEach.call(view.querySelectorAll('input[data-lid]'), function (c) { c.checked = true; });
+    commit();
+  });
+  var none = document.getElementById('pickNone');
+  if (none) none.addEventListener('click', function () {
+    Array.prototype.forEach.call(view.querySelectorAll('input[data-lid]'), function (c) { c.checked = false; });
+    commit();
+  });
 }
 
 /* ---------- mistakes box ---------- */
