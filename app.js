@@ -430,7 +430,7 @@ function renderLessons(sid, secId) {
       var totalLessons = sectionLessonsForYear(sub, sec).length;
       html += '<p class="meta">' + metaLine([ar(pool.length) + ' سؤال من ' + pickedWord(chosenLessons) + (chosenLessons < totalLessons ? ' (القسم فيه ' + ar(totalLessons) + ')' : '')]) + '</p>';
       html += '<p class="note" style="font-size:13px">' +
-        (pool.length <= pickN
+        (pool.length < pickN
           ? 'الأسئلة المتاحة أقل من ' + ar(sectionTarget(999)) + '، فهناخدها كلها في كل محاولة بترتيب مختلف.'
           : 'بنختار منهم ' + ar(pickN) + ' كل مرة بترتيب مختلف، وبيجيب اللي لسه ما حلّتوش الأول.') +
         (secDone ? ' حلّيت ' + ar(secDone) + ' منهم لحد دلوقتي.' : '') + '</p>';
