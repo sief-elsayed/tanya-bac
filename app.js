@@ -219,10 +219,13 @@ function renderLesson(sid, lid) {
   if (lesson.source) html += '<p class="src">المصدر: ' + esc(lesson.source) + '</p>';
   html += '</div>';
 
-  if (lesson.passage && (lesson.passage.text || lesson.passage.title)) {
-    html += '<div class="card"><h2>' + esc(lesson.passage.title || 'النص') + '</h2>';
-    html += '<div class="passage" dir="auto">' + esc(lesson.passage.text || '') + '</div></div>';
-  }
+  var passages = lesson.passages || (lesson.passage ? [lesson.passage] : []);
+  passages.forEach(function (pg) {
+    html += '<div class="card"><h2>' + esc(pg.title || 'النص') + '</h2>';
+    html += '<div class="passage" dir="auto">' + esc(pg.text || '') + '</div>';
+    if (pg.source) html += '<p class="src">' + esc(pg.source) + '</p>';
+    html += '</div>';
+  });
 
   if (qs.length) {
     var r = PROGRESS[sub.id + '/' + lesson.id];
