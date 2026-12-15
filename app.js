@@ -172,7 +172,11 @@ function renderLessons(sid) {
       });
     }
     var chips = '';
-    if (qs.length) {
+    if (lesson.summary) {
+    html += '<div class="card"><h2>خلاصة الدرس</h2><p dir="auto" style="color:var(--ink);font-size:15px">' + esc(lesson.summary) + '</p></div>';
+  }
+
+  if (qs.length) {
       chips += '<span class="chip">' + ar(qs.length) + ' أسئلة</span>';
       if (answered) chips += '<span class="chip gold">' + ar(right) + ' صح من ' + ar(answered) + '</span>';
     } else if (ideasOf(l).length) {
@@ -228,6 +232,11 @@ function renderLesson(sid, lid) {
     html += '</div>';
   } else {
     html += '<div class="card"><h2>التقييم الأسبوعي</h2><div class="empty"><div class="big">لسه مفيش أسئلة للدرس ده</div>الأسئلة بتتضاف من كتاب الأداءات والتقييمات الوزاري، ومش هنحط أسئلة من عندنا.</div></div>';
+  }
+  if (lesson.video && lesson.video.url) {
+    var vt = lesson.video.title || 'فيديو الدرس';
+    var vc = lesson.video.channel ? (' — ' + lesson.video.channel) : '';
+    html += '<a class="btn ghost" style="margin-top:4px" href="' + esc(lesson.video.url) + '" target="_blank" rel="noopener noreferrer">شوف الفيديو: ' + esc(vt) + esc(vc) + '</a>';
   }
   view.innerHTML = html;
 }
