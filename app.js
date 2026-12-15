@@ -317,7 +317,7 @@ function renderSubjects() {
   var pl = planGet();
   if (pl) {
     var pst = planState();
-    html += '<a class="card" href="#/plan" style="margin-top:14px"><div class="body"><div class="name">خطة المذاكرة</div><div class="meta">' +
+    html += '<a class="card" href="#/plan" style="margin-top:14px"><div class="body"><div class="name">خطة المذاكرة</div><div class="meta wrap">' +
       metaLine([pst.today.length ? 'النهارده: ' + pst.today[0].sub.name + ' — ' + pst.today[0].lesson.title : 'مفيش دروس فاضلة',
                 daysWord(pst.daysLeft)]) + '</div></div></a>';
   } else {
@@ -1086,7 +1086,11 @@ function renderExamResult() {
   if (!last) { go('#/exam'); return; }
   var pct = last.total ? Math.round(last.right / last.total * 100) : 0;
   var html = '<div class="card"><div class="score"><div class="num">' + ar(last.right) + ' من ' + ar(last.total) + '</div>';
-  html += '<div class="lbl">' + ar(pct) + '٪ صح، خلّصت في ' + fmtClock(last.seconds * 1000) + ' من ' + ar(EXAM_MIN) + ' دقيقة</div></div>';
+  html += '<div class="lbl">النتيجة — عدد الأسئلة اللي جاوبتها صح من إجمالي أسئلة الامتحان</div></div>';
+  html += '<ul class="facts">';
+  html += '<li><span class="k">النسبة المئوية</span><span class="v">' + ar(pct) + '٪</span></li>';
+  html += '<li><span class="k">الوقت اللي خدته</span><span class="v">' + fmtClock(last.seconds * 1000) + ' من ' + ar(EXAM_MIN) + ' دقيقة</span></li>';
+  html += '</ul>';
   html += '<p class="note">تحت كل سؤال: إجابتك، والإجابة الصح، والشرح لو موجود.</p></div>';
   last.items.forEach(function (it, pos) {
     var sub = subjectById(it.sid), l = sub ? lessonById(sub, it.lid) : null;
@@ -1207,7 +1211,7 @@ function renderPlan() {
   bits.push(daysWord(st.daysLeft));
   bits.push(st.remaining.length === 1 ? 'باقي درس واحد' : 'باقي ' + ar(st.remaining.length) + ' درس');
   bits.push(doneWord(st.doneCount, st.all.length));
-  html += '<div class="meta">' + metaLine(bits) + '</div>';
+  html += '<div class="meta wrap">' + metaLine(bits) + '</div>';
   html += '<p class="note">' + (st.behind > 0
     ? 'متأخر بحوالي ' + ar(st.behind) + ' درس عن الخطة. الباقي اتوزّع من جديد على الأيام اللي فاضلة.'
     : 'ماشي في الخطة.') + '</p></div>';
