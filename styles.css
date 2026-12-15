@@ -133,3 +133,5 @@ h2.section{font-size:15px;margin:18px 4px 8px;color:var(--brand-2)}
 .foot a{color:var(--brand-2)}
 
 .passage{white-space:pre-wrap;font-size:15px;line-height:2.05;color:var(--ink);margin-top:4px}
+
+.banner{margin:0 0 10px;font-size:13px;font-weight:700;color:var(--brand-2);background:var(--brand-soft);border-radius:10px;padding:8px 10px;line-height:1.6}

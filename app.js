@@ -363,7 +363,7 @@ function renderLessons(sid, secId) {
       var secBase = '#/s/' + esc(sub.id) + '/se/' + esc(sec.id);
       var secRecA = sectionRec(sub.id, sec.id).attempt;
       var secShim = secRecA ? { qs: secRecA.items.map(itemKey), picks: secRecA.picks } : null;
-      html += '<div class="card"><h2>تدريب تراكمي على ' + esc(sectionTitle(sec) || 'القسم') + '</h2>';
+      html += '<div class="card"><h2>تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(sec) || 'القسم') + '</h2>';
       html += '<p class="meta">' + metaLine([ar(pool.length) + ' سؤال في البول', 'حلّيت ' + ar(sectionAnsweredCount(sub, sec)) + ' منهم']) + '</p>';
       html += '<p class="note" style="font-size:13px">أسئلة مختلطة من كل دروس القسم، بتتغير وتتخلط في كل محاولة، وبيجيب اللي لسه ما حلّتوش الأول.</p>';
       if (secShim && !attemptFinished(secShim)) {
@@ -504,6 +504,7 @@ function renderQuestion(sid, lid, pos) {
 
   setTop(true, 'السؤال ' + ar(pos + 1) + ' من ' + ar(a.qs.length), lesson.title);
   var html = '<div class="card">';
+  if (o.banner) html += '<p class="banner" dir="auto">' + o.banner + '</p>';
   var originChip = q.origin === 'practice'
     ? '<span class="chip">تدريب من عندنا</span>'
     : '<span class="chip gold">سؤال وزاري</span>';
@@ -652,7 +653,8 @@ function renderCumQuestion(sid, secId, pos) {
   var base = '#/s/' + sid + '/se/' + secId + '/c';
   attemptView({
     q: q, pos: pos, total: a.items.length,
-    topSub: sectionTitle(sec) || sub.name,
+    banner: 'تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(sec) || sub.name),
+    topSub: 'تدريب تراكمي · ' + (sectionTitle(sec) || sub.name),
     order: (a.orders && a.orders[pos]) || q.options.map(function (_, i) { return i; }),
     chosen: a.picks[key],
     nextHref: pos + 1 < a.items.length ? base + '/q/' + (pos + 1) : base + '/r',
@@ -686,7 +688,8 @@ function renderCumResult(sid, secId) {
       if (q && typeof q.answer === 'number' && q.answer === v) right++;
     });
   }
-  var html = '<div class="card"><div class="score"><div class="num">' + ar(right) + ' من ' + ar(total) + '</div>';
+  var html = '<div class="card"><p class="banner" dir="auto">تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(sec) || sub.name) + '</p>';
+  html += '<div class="score"><div class="num">' + ar(right) + ' من ' + ar(total) + '</div>';
   html += '<div class="lbl">' + (answered < total ? 'حلّيت ' + ar(answered) + ' من ' + ar(total) + ' في المحاولة دي' : 'خلصت المحاولة دي') + '</div></div>';
   html += '<ul class="review">';
   if (a) {
