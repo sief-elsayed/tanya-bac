@@ -49,7 +49,7 @@ a.card:active{transform:scale(.995)}
 .subject .name{font-weight:700;font-size:17px}
 .subject .meta{font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;row-gap:2px}
 .meta .seg{white-space:nowrap}
-.meta .seg + .seg::before{content:'·';opacity:.45;margin:0 6px}
+.meta .seg + .seg::before{content:'،';opacity:.6;margin:0 7px}
 .bar{height:6px;border-radius:99px;background:var(--brand-soft);overflow:hidden;margin-top:8px}
 .bar > i{display:block;height:100%;background:var(--brand-2);border-radius:99px}
 .chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:var(--brand-soft);color:var(--brand);line-height:1.7}

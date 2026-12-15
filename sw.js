@@ -1,4 +1,4 @@
-var CACHE = 'bac-shell-v9';
+var CACHE = 'bac-shell-v10';
 var ASSETS = [
   './',
   './index.html',
