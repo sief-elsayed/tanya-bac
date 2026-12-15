@@ -172,11 +172,7 @@ function renderLessons(sid) {
       });
     }
     var chips = '';
-    if (lesson.summary) {
-    html += '<div class="card"><h2>خلاصة الدرس</h2><p dir="auto" style="color:var(--ink);font-size:15px">' + esc(lesson.summary) + '</p></div>';
-  }
-
-  if (qs.length) {
+    if (qs.length) {
       chips += '<span class="chip">' + ar(qs.length) + ' أسئلة</span>';
       if (answered) chips += '<span class="chip gold">' + ar(right) + ' صح من ' + ar(answered) + '</span>';
     } else if (ideasOf(l).length) {
@@ -205,6 +201,10 @@ function renderLesson(sid, lid) {
   if (lesson.page) {
     var partTxt = lesson.part ? ('الجزء ' + (lesson.part === 1 ? 'الأول' : 'التاني') + ' · ') : '';
     html += '<p class="note" style="margin:0 4px 10px">كتاب الوزارة: ' + partTxt + 'ص ' + esc(ar(lesson.page)) + '</p>';
+  }
+
+  if (lesson.summary) {
+    html += '<div class="card"><h2>خلاصة الدرس</h2><p dir="auto" style="color:var(--ink);font-size:15px">' + esc(lesson.summary) + '</p></div>';
   }
 
   html += '<div class="card"><h2>أهم الأفكار</h2>';
