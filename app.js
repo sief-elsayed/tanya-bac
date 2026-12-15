@@ -118,6 +118,7 @@ function renderSubjects() {
     html += '<a class="card subject" href="#/s/' + esc(sub.id) + '">';
     html += '<div class="glyph">' + esc(sub.name.slice(0, 1)) + '</div>';
     html += '<div class="body"><div class="name">' + esc(sub.name) + '</div>';
+    if (sub.kind === 'practice') html += '<div style="margin:2px 0 4px"><span class="chip">تدريب من إعدادنا</span></div>';
     html += '<div class="meta">' + esc(meta) + '</div>';
     if (st.totalQ) html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
     html += '</div></a>';
@@ -150,6 +151,7 @@ function renderLessons(sid) {
     view.innerHTML = html;
     return;
   }
+  if (sub.note) html += '<div class="card"><p class="note" style="font-size:13.5px">' + esc(sub.note) + '</p></div>';
   var lastUnit = null;
   lessons.forEach(function (l, i) {
     if (l.unit && l.unit !== lastUnit) {
@@ -182,10 +184,9 @@ function renderLessons(sid) {
     html += '<div class="body"><div class="title">' + esc(l.title) + '</div>';
     html += '<div class="meta">' + chips + '</div></div></a>';
   });
-  if (sub.term === 1) {
-    html += '<div class="card" style="margin-top:14px"><div class="empty"><div class="big">الترم التاني — لسه مش متضاف</div>١٢ درس تانية من المنهج، وهتتضاف لما نجهز أسئلة التقييمات بتاعتها.</div></div>';
+  if (sub.next) {
+    html += '<a class="card" style="margin-top:14px" href="#/s/' + esc(sub.next.id) + '"><div class="body"><div class="name" style="font-weight:700;font-size:15.5px">' + esc(sub.next.label) + '</div><div class="meta" style="font-size:13px;color:var(--muted)">كمّل منهج التاريخ</div></div></a>';
   }
-  if (sub.note) html += '<p class="note" style="margin:12px 4px 0">' + esc(sub.note) + '</p>';
   view.innerHTML = html;
 }
 
