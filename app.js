@@ -103,23 +103,24 @@ function attemptFinished(a) {
   if (!a || !a.qs) return false;
   return a.qs.every(function (qi) { return a.picks[qi] !== undefined && a.picks[qi] !== null; });
 }
-function sectionPool(sub, sec) {
+function scopePool(sub, scope) {
   var out = [];
-  pickedLessons(sub, sec).forEach(function (l) {
+  pickedLessons(sub, scope).forEach(function (l) {
     questionsOf(l).forEach(function (q, qi) { out.push({ lid: l.id, qi: qi }); });
   });
   return out;
 }
+function sectionPool(sub, sec) { return scopePool(sub, sec); }
 function itemKey(it) { return it.lid + ':' + it.qi; }
 function sectionRec(sid, secId) {
   var k = 'sec:' + sid + '/' + secId;
   if (!PROGRESS[k] || typeof PROGRESS[k] !== 'object') PROGRESS[k] = {};
   return PROGRESS[k];
 }
-function startSectionAttempt(sub, sec) {
-  var pool = sectionPool(sub, sec);
+function startScopeAttempt(sub, scope) {
+  var pool = scopePool(sub, scope);
   if (!pool.length) return null;
-  var recS = sectionRec(sub.id, sec.id);
+  var recS = sectionRec(sub.id, scope.id);
   var unseen = [], seen = [];
   pool.forEach(function (it) {
     var l = lessonById(sub, it.lid);
@@ -146,21 +147,24 @@ function startSectionAttempt(sub, sec) {
   saveProgress();
   return recS.attempt;
 }
-function sectionAttemptOf(sub, sec, autoStart) {
-  var recS = sectionRec(sub.id, sec.id);
+function startSectionAttempt(sub, sec) { return startScopeAttempt(sub, sec); }
+function scopeAttemptOf(sub, scope, autoStart) {
+  var recS = sectionRec(sub.id, scope.id);
   if (!recS.attempt || !recS.attempt.items || !recS.attempt.items.length) {
-    return autoStart ? startSectionAttempt(sub, sec) : null;
+    return autoStart ? startScopeAttempt(sub, scope) : null;
   }
   return recS.attempt;
 }
-function sectionAnsweredCount(sub, sec) {
+function sectionAttemptOf(sub, sec, autoStart) { return scopeAttemptOf(sub, sec, autoStart); }
+function scopeAnsweredCount(sub, scope) {
   var n = 0;
-  (sec.lessons || []).forEach(function (l) {
+  ((scope && scope.lessons) || []).forEach(function (l) {
     var r = rec(sub.id, l.id);
     n += answeredKeys(r).length;
   });
   return n;
 }
+function sectionAnsweredCount(sub, sec) { return scopeAnsweredCount(sub, sec); }
 function subjectById(id) {
   var s = (DATA.subjects || []).filter(function (x) { return x.id === id; });
   return s.length ? s[0] : null;
@@ -250,6 +254,14 @@ function render() {
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'c' && p[5] === 'q') return renderCumQuestion(p[1], p[3], parseInt(p[6], 10) || 0);
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'c' && p[5] === 'r') return renderCumResult(p[1], p[3]);
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'pick') return renderSecPicker(p[1], p[3]);
+  if (p[0] === 's' && p[2] === 'c' && p[3] === 'again') {
+    var subJ = subjectById(p[1]);
+    if (subJ) startScopeAttempt(subJ, subjectScope(subJ));
+    return go('#/s/' + p[1] + '/c/q/0');
+  }
+  if (p[0] === 's' && p[2] === 'c' && p[3] === 'q') return renderCumQuestion(p[1], SUBJ_SCOPE, parseInt(p[4], 10) || 0);
+  if (p[0] === 's' && p[2] === 'c' && p[3] === 'r') return renderCumResult(p[1], SUBJ_SCOPE);
+  if (p[0] === 's' && p[2] === 'pick') return renderSecPicker(p[1], SUBJ_SCOPE);
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'y') { setYearFilter(p[5]); return renderLessons(p[1], p[3]); }
   if (p[0] === 's' && p[2] === 'se') return renderLessons(p[1], p[3]);
   if (p[0] === 's') return renderLessons(p[1]);
@@ -356,6 +368,43 @@ function renderSubjects() {
   });
 }
 
+function cumCardHtml(sub, scope, base, isSubject) {
+  var label = isSubject ? 'المادة' : 'القسم';
+  var fih = isSubject ? 'المادة فيها ' : 'القسم فيه ';
+  var head = '<div class="card"><h2>' +
+    (isSubject ? 'تدريب تراكمي — أسئلة من كل دروس المادة'
+               : 'تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(scope) || 'القسم')) + '</h2>';
+  var pool = scopePool(sub, scope);
+  if (!pool.length) {
+    return head + '<p class="note">مفيش دروس مختارة للتدريب التراكمي في ' + label + ' ده. اختار الدروس اللي عايز تراجعها.</p>' +
+      '<div class="btnrow"><a class="btn" href="' + base + '/pick">اختار الدروس</a></div></div>';
+  }
+  var recA = sectionRec(sub.id, scope.id).attempt;
+  var shim = recA ? { qs: recA.items.map(itemKey), picks: recA.picks } : null;
+  var pickN = sectionTarget(pool.length);
+  var done = scopeAnsweredCount(sub, scope);
+  var chosenLessons = pickedLessons(sub, scope).length;
+  var totalLessons = scopeLessons(sub, scope).length;
+  var html = head;
+  html += '<p class="meta">' + metaLine([ar(pool.length) + ' سؤال من ' + pickedWord(chosenLessons) +
+    (chosenLessons < totalLessons ? ' (' + fih + ar(totalLessons) + ')' : '')]) + '</p>';
+  html += '<p class="note" style="font-size:13px">' +
+    (pool.length < pickN
+      ? 'الأسئلة المتاحة أقل من ' + ar(sectionTarget(999)) + '، فهناخدها كلها في كل محاولة بترتيب مختلف.'
+      : 'بنختار منهم ' + ar(pickN) + ' كل مرة بترتيب مختلف، وبيجيب اللي لسه ما حلّتوش الأول.') +
+    (done ? ' حلّيت ' + ar(done) + ' منهم لحد دلوقتي.' : '') + '</p>';
+  html += '<div class="btnrow"><a class="btn ghost" href="' + base + '/pick">اختار الدروس</a></div>';
+  if (shim && !attemptFinished(shim)) {
+    html += '<div class="btnrow"><a class="btn" href="' + base + '/c/q/' + ar(recA.pos) + '">كمّل التدريب</a></div>';
+  } else {
+    html += '<div class="btnrow"><a class="btn" href="' + base + '/c/again">ابدأ تدريب تراكمي</a></div>';
+  }
+  if (shim && attemptFinished(shim)) {
+    html += '<div class="btnrow"><a class="btn ghost" href="' + base + '/c/r">شوف نتيجة آخر محاولة</a></div>';
+  }
+  return html + '</div>';
+}
+
 function renderSections(sid) {
   var sub = subjectById(sid);
   if (!sub) { go('#/'); return; }
@@ -363,6 +412,9 @@ function renderSections(sid) {
   var secs = sectionsOf(sub);
   var html = '';
   if (sub.note) html += '<div class="card"><p class="note" style="font-size:13.5px">' + esc(sub.note) + '</p></div>';
+  if (secs.length && allLessons(sub).length) {
+    html += cumCardHtml(sub, subjectScope(sub), '#/s/' + esc(sub.id), true);
+  }
   html += '<div class="list">';
   secs.forEach(function (sec, i) {
     var lessons = sec.lessons || [];
@@ -417,39 +469,9 @@ function renderLessons(sid, secId) {
   if (!sec && sub.note) html += '<div class="card"><p class="note" style="font-size:13.5px">' + esc(sub.note) + '</p></div>';
   if (sec && sec.summary) html += '<div class="card"><p class="note" style="font-size:13.5px" dir="auto">' + esc(sec.summary) + '</p></div>';
   if (sec) {
-    var pool = sectionPool(sub, sec);
-    if (pool.length) {
-      var secBase = '#/s/' + esc(sub.id) + '/se/' + esc(sec.id);
-      var secRecA = sectionRec(sub.id, sec.id).attempt;
-      var secShim = secRecA ? { qs: secRecA.items.map(itemKey), picks: secRecA.picks } : null;
-      html += '<div class="card"><h2>تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(sec) || 'القسم') + '</h2>';
-      var secName = sectionTitle(sec) || sub.name;
-      var pickN = sectionTarget(pool.length);
-      var secDone = sectionAnsweredCount(sub, sec);
-      var chosenLessons = pickedLessons(sub, sec).length;
-      var totalLessons = sectionLessonsForYear(sub, sec).length;
-      html += '<p class="meta">' + metaLine([ar(pool.length) + ' سؤال من ' + pickedWord(chosenLessons) + (chosenLessons < totalLessons ? ' (القسم فيه ' + ar(totalLessons) + ')' : '')]) + '</p>';
-      html += '<p class="note" style="font-size:13px">' +
-        (pool.length < pickN
-          ? 'الأسئلة المتاحة أقل من ' + ar(sectionTarget(999)) + '، فهناخدها كلها في كل محاولة بترتيب مختلف.'
-          : 'بنختار منهم ' + ar(pickN) + ' كل مرة بترتيب مختلف، وبيجيب اللي لسه ما حلّتوش الأول.') +
-        (secDone ? ' حلّيت ' + ar(secDone) + ' منهم لحد دلوقتي.' : '') + '</p>';
-      html += '<div class="btnrow"><a class="btn ghost" href="' + secBase + '/pick">اختار الدروس</a></div>';
-      if (secShim && !attemptFinished(secShim)) {
-        html += '<div class="btnrow"><a class="btn" href="' + secBase + '/c/q/' + ar(secRecA.pos) + '">كمّل التدريب</a></div>';
-      } else {
-        html += '<div class="btnrow"><a class="btn" href="' + secBase + '/c/again">ابدأ تدريب تراكمي</a></div>';
-      }
-      if (secShim && attemptFinished(secShim)) {
-        html += '<div class="btnrow"><a class="btn ghost" href="' + secBase + '/c/r">شوف نتيجة آخر محاولة</a></div>';
-      }
-      html += '</div>';
-    } else {
-      var secBase2 = '#/s/' + esc(sub.id) + '/se/' + esc(sec.id);
-      html += '<div class="card"><h2>تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(sec) || 'القسم') + '</h2>' +
-        '<p class="note">مفيش دروس مختارة للتدريب التراكمي في القسم ده. اختار الدروس اللي عايز تراجعها.</p>' +
-        '<div class="btnrow"><a class="btn" href="' + secBase2 + '/pick">اختار الدروس</a></div></div>';
-    }
+    html += cumCardHtml(sub, sec, '#/s/' + esc(sub.id) + '/se/' + esc(sec.id), false);
+  } else {
+    html += cumCardHtml(sub, subjectScope(sub), '#/s/' + esc(sub.id), true);
   }
   var lastUnit = null;
   lessons.forEach(function (l, i) {
@@ -711,24 +733,32 @@ function attemptView(o) {
   });
 }
 
+function cumBase(sid, scopeId) {
+  return scopeId === SUBJ_SCOPE ? ('#/s/' + sid + '/c') : ('#/s/' + sid + '/se/' + scopeId + '/c');
+}
+function cumBack(sid, scopeId) {
+  return scopeId === SUBJ_SCOPE ? ('#/s/' + sid) : ('#/s/' + sid + '/se/' + scopeId);
+}
 function renderCumQuestion(sid, secId, pos) {
-  var sub = subjectById(sid), sec = sectionById(sub, secId);
+  var sub = subjectById(sid), sec = scopeById(sub, secId);
   if (!sub || !sec) { go('#/'); return; }
-  var a = sectionAttemptOf(sub, sec, true);
-  if (!a) { go('#/s/' + sid + '/se/' + secId); return; }
-  if (pos >= a.items.length) { go('#/s/' + sid + '/se/' + secId + '/c/r'); return; }
+  var backHref = cumBack(sid, secId);
+  var a = scopeAttemptOf(sub, sec, true);
+  if (!a) { go(backHref); return; }
+  if (pos >= a.items.length) { go(backHref + '/c/r'); return; }
   a.pos = pos;
   saveProgress();
   var it = a.items[pos];
   var lesson = lessonById(sub, it.lid);
-  if (!lesson) { go('#/s/' + sid + '/se/' + secId); return; }
+  if (!lesson) { go(backHref); return; }
   var q = questionsOf(lesson)[it.qi];
   var key = itemKey(it);
-  var base = '#/s/' + sid + '/se/' + secId + '/c';
+  var base = cumBase(sid, secId);
+  var scopeName = secId === SUBJ_SCOPE ? sub.name : (sectionTitle(sec) || sub.name);
   attemptView({
     q: q, pos: pos, total: a.items.length,
-    banner: 'تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(sec) || sub.name),
-    topSub: 'تدريب تراكمي · ' + (sectionTitle(sec) || sub.name),
+    banner: 'تدريب تراكمي — أسئلة من كل دروس ' + esc(scopeName),
+    topSub: 'تدريب تراكمي · ' + (secId === SUBJ_SCOPE ? sub.name : (sectionTitle(sec) || sub.name)),
     order: (a.orders && a.orders[pos]) || q.options.map(function (_, i) { return i; }),
     chosen: a.picks[key],
     nextHref: pos + 1 < a.items.length ? base + '/q/' + (pos + 1) : base + '/r',
@@ -747,10 +777,11 @@ function renderCumQuestion(sid, secId, pos) {
 }
 
 function renderCumResult(sid, secId) {
-  var sub = subjectById(sid), sec = sectionById(sub, secId);
+  var sub = subjectById(sid), sec = scopeById(sub, secId);
   if (!sub || !sec) { go('#/'); return; }
-  var a = sectionAttemptOf(sub, sec, false);
-  setTop(true, 'نتيجة التدريب التراكمي', sectionTitle(sec) || sub.name);
+  var a = scopeAttemptOf(sub, sec, false);
+  var scopeName = secId === SUBJ_SCOPE ? sub.name : (sectionTitle(sec) || sub.name);
+  setTop(true, 'نتيجة التدريب التراكمي', scopeName);
   var total = a ? a.items.length : 0;
   var answered = 0, right = 0;
   if (a) {
@@ -763,7 +794,7 @@ function renderCumResult(sid, secId) {
       if (q && typeof q.answer === 'number' && q.answer === v) right++;
     });
   }
-  var html = '<div class="card"><p class="banner" dir="auto">تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(sec) || sub.name) + '</p>';
+  var html = '<div class="card"><p class="banner" dir="auto">تدريب تراكمي — أسئلة من كل دروس ' + esc(scopeName) + '</p>';
   html += '<div class="score"><div class="num">' + ar(right) + ' من ' + ar(total) + '</div>';
   html += '<div class="lbl">' + (answered < total ? 'حلّيت ' + ar(answered) + ' من ' + ar(total) + ' في المحاولة دي' : 'خلصت المحاولة دي') + '</div></div>';
   html += '<ul class="review">';
@@ -780,8 +811,8 @@ function renderCumResult(sid, secId) {
     });
   }
   html += '</ul>';
-  html += '<div class="btnrow"><a class="btn" href="#/s/' + esc(sid) + '/se/' + esc(secId) + '/c/again">محاولة جديدة بأسئلة تانية</a></div>';
-  html += '<div class="btnrow"><a class="btn ghost" href="#/s/' + esc(sid) + '/se/' + esc(secId) + '">رجوع للقسم</a></div>';
+  html += '<div class="btnrow"><a class="btn" href="' + cumBase(sid, secId) + '/again">محاولة جديدة بأسئلة تانية</a></div>';
+  html += '<div class="btnrow"><a class="btn ghost" href="' + cumBack(sid, secId) + '">' + (secId === SUBJ_SCOPE ? 'رجوع للمادة' : 'رجوع للقسم') + '</a></div>';
   html += '</div>';
   view.innerHTML = html;
 }
@@ -810,6 +841,24 @@ function yearChipsHtml(base, extra) {
 }
 
 /* ---------- اختيار دروس التدريب التراكمي ---------- */
+var SUBJ_SCOPE = '__all';
+function subjectScope(sub) {
+  return { id: SUBJ_SCOPE, title: (sub && sub.name) || '', lessons: allLessons(sub), isSubject: true };
+}
+function scopeById(sub, scopeId) {
+  if (!sub) return null;
+  if (scopeId === SUBJ_SCOPE) return subjectScope(sub);
+  return sectionById(sub, scopeId);
+}
+function scopeLessons(sub, scope) {
+  var ls = (scope && scope.lessons) || [];
+  var f = yearFilter();
+  if (f) ls = ls.filter(function (l) {
+    var s = sectionOfLesson(sub, l.id);
+    return yearScopedSection(s) ? inYear(l) : true;
+  });
+  return ls;
+}
 function pickKey(sid, secId) { return sid + '/' + secId; }
 function pickStore() {
   if (!PROGRESS.secPick || typeof PROGRESS.secPick !== 'object') PROGRESS.secPick = {};
@@ -820,30 +869,29 @@ function pickedIds(sid, secId) {
   return Array.isArray(v) ? v : null;
 }
 function setPicked(sid, secId, ids) {
-  var all = (sectionById(subjectById(sid), secId) || {}).lessons || [];
+  var subP = subjectById(sid);
+  var all = scopeLessons(subP, scopeById(subP, secId));
   if (ids.length >= all.length) delete pickStore()[pickKey(sid, secId)];
   else pickStore()[pickKey(sid, secId)] = ids.slice();
   saveProgress();
 }
-function sectionLessonsForYear(sub, sec) {
-  var ls = (sec && sec.lessons) || [];
-  if (yearScopedSection(sec)) ls = ls.filter(function (l) { return inYear(l); });
-  return ls;
-}
-function pickedLessons(sub, sec) {
-  var base = sectionLessonsForYear(sub, sec);
-  var sel = pickedIds(sub.id, sec.id);
+function sectionLessonsForYear(sub, sec) { return scopeLessons(sub, sec); }
+function pickedLessons(sub, scope) {
+  var base = scopeLessons(sub, scope);
+  var sel = pickedIds(sub.id, scope.id);
   if (!sel) return base;
   return base.filter(function (l) { return sel.indexOf(l.id) >= 0; });
 }
 function renderSecPicker(sid, secId) {
-  var sub = subjectById(sid), sec = sectionById(sub, secId);
+  var sub = subjectById(sid), sec = scopeById(sub, secId);
   if (!sub || !sec) { go('#/'); return; }
-  var base = sectionLessonsForYear(sub, sec);
+  var isSubject = secId === SUBJ_SCOPE;
+  var backHref = isSubject ? ('#/s/' + esc(sid)) : ('#/s/' + esc(sid) + '/se/' + esc(secId));
+  var base = scopeLessons(sub, sec);
   var sel = pickedIds(sid, secId);
   var chosen = sel ? base.filter(function (l) { return sel.indexOf(l.id) >= 0; }) : base;
-  setTop(true, 'اختار دروس ' + (sectionTitle(sec) || ''), 'التدريب التراكمي');
-  var html = '<div class="card"><p class="note">علّم الدروس اللي عايز تدخل في التدريب التراكمي. الافتراضي كل دروس القسم، والاختيار بيتحفظ لوحده.</p>';
+  setTop(true, 'اختار دروس ' + (isSubject ? sub.name : (sectionTitle(sec) || '')), 'التدريب التراكمي');
+  var html = '<div class="card"><p class="note">علّم الدروس اللي عايز تدخل في التدريب التراكمي. الافتراضي كل دروس ' + (isSubject ? 'المادة' : 'القسم') + '، والاختيار بيتحفظ لوحده.</p>';
   html += '<div class="btnrow"><button class="btn ghost" type="button" id="pickAll">تحديد الكل</button></div>';
   html += '<div class="btnrow"><button class="btn ghost" type="button" id="pickNone">إلغاء الكل</button></div></div>';
   html += '<div class="card"><ul class="picklist">';
@@ -856,7 +904,7 @@ function renderSecPicker(sid, secId) {
   html += '</ul>';
   var nq = chosen.reduce(function (a, l) { return a + questionsOf(l).length; }, 0);
   html += '<p class="meta">' + metaLine([nq + ' سؤال من ' + pickedWord(chosen.length)]) + '</p>';
-  html += '<div class="btnrow"><a class="btn" href="#/s/' + esc(sid) + '/se/' + esc(secId) + '">رجوع للقسم</a></div></div>';
+  html += '<div class="btnrow"><a class="btn" href="' + backHref + '">' + (isSubject ? 'رجوع للمادة' : 'رجوع للقسم') + '</a></div></div>';
   view.innerHTML = html;
   function currentIds() {
     return Array.prototype.map.call(view.querySelectorAll('input[data-lid]'), function (c) {
