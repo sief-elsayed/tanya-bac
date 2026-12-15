@@ -117,7 +117,8 @@ function renderSubjects() {
       : 'المحتوى لسه مش جاهز';
     var pct = st.totalQ ? Math.round(st.answered / st.totalQ * 100) : 0;
     html += '<a class="card subject" href="#/s/' + esc(sub.id) + '">';
-    html += '<div class="glyph">' + esc(sub.name.slice(0, 1)) + '</div>';
+    var GLYPHS = { history: '📜', programming: '💻', arabic: '📖', english: '🔤' };
+    html += '<div class="glyph">' + esc(GLYPHS[sub.id] || sub.name.slice(0, 1)) + '</div>';
     html += '<div class="body"><div class="name" dir="auto">' + esc(sub.name) + '</div>';
     if (sub.kind === 'practice') html += '<div style="margin:2px 0 4px"><span class="chip">تدريب من إعدادنا</span></div>';
     html += '<div class="meta">' + esc(meta) + '</div>';

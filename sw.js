@@ -1,4 +1,4 @@
-var CACHE = 'bac-shell-v1';
+var CACHE = 'bac-shell-v2';
 var ASSETS = [
   './',
   './index.html',
@@ -43,6 +43,19 @@ self.addEventListener('fetch', function (e) {
       }).catch(function () {
         return caches.match('./index.html').then(function (hit) { return hit || caches.match('./'); });
       })
+    );
+    return;
+  }
+
+  if (url.pathname.indexOf('/data/content.json') !== -1) {
+    e.respondWith(
+      fetch(req).then(function (res) {
+        if (res && res.ok) {
+          var copy = res.clone();
+          caches.open(CACHE).then(function (c) { c.put(req, copy); });
+        }
+        return res;
+      }).catch(function () { return caches.match(req); })
     );
     return;
   }
