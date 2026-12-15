@@ -1,10 +1,10 @@
-var CACHE = 'bac-shell-v3';
+var CACHE = 'bac-shell-v4';
 var ASSETS = [
   './',
   './index.html',
   './styles.css',
   './app.js',
-  './manifest.webmanifest',
+  './manifest.json',
   './data/content.json',
   './icons/icon-192.png',
   './icons/icon-512.png',
