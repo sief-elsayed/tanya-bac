@@ -60,6 +60,7 @@ function answeredKeys(r) {
   return out;
 }
 function attemptTarget(bankSize) { return Math.min(5, bankSize); }
+function sectionTarget(poolSize) { return Math.min(10, poolSize); }
 function startAttempt(sub, lesson) {
   var bank = questionsOf(lesson);
   var n = bank.length;
@@ -121,7 +122,7 @@ function startSectionAttempt(sub, sec) {
     var v = r && r.answers ? r.answers[it.qi] : null;
     (v === null || v === undefined ? unseen : seen).push(it);
   });
-  var target = attemptTarget(pool.length);
+  var target = sectionTarget(pool.length);
   var picked = shuffle(unseen).slice(0, target);
   if (picked.length < target) {
     var rest = shuffle(seen);
@@ -417,7 +418,7 @@ function renderLessons(sid, secId) {
       var secShim = secRecA ? { qs: secRecA.items.map(itemKey), picks: secRecA.picks } : null;
       html += '<div class="card"><h2>تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(sec) || 'القسم') + '</h2>';
       var secName = sectionTitle(sec) || sub.name;
-      var pickN = attemptTarget(pool.length);
+      var pickN = sectionTarget(pool.length);
       var secDone = sectionAnsweredCount(sub, sec);
       html += '<p class="meta">' + metaLine([ar(pool.length) + ' سؤال من كل دروس ' + secName]) + '</p>';
       html += '<p class="note" style="font-size:13px">بنختار منهم ' + ar(pickN) + ' كل مرة بترتيب مختلف، وبيجيب اللي لسه ما حلّتوش الأول.' +
