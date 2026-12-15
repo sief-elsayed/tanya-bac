@@ -807,7 +807,7 @@ function renderMistakes(sidFilter) {
   }
   var subs = [];
   all.forEach(function (x) { if (subs.indexOf(x.sid) < 0) subs.push(x.sid); });
-  html += '<div class="card"><div class="qhead"><span class="chip gold">' + ar(all.length) + ' سؤال في الصندوق</span></div>';
+  html += '<div class="card"><div class="qhead"><span class="chip gold">' + qWord(all.length) + ' في الصندوق</span></div>';
   html += '<p class="note">الأسئلة بتخرج من الصندوق لما تحلها صح هنا. الغلط فيها تاني مش بيزوّد حاجة.</p>';
   html += '<div class="filters">';
   html += '<a class="chip' + (!sidFilter ? ' on' : '') + '" href="#/mistakes">الكل</a>';
@@ -815,7 +815,7 @@ function renderMistakes(sidFilter) {
     var sub = subjectById(sid);
     if (!sub) return;
     var n = all.filter(function (x) { return x.sid === sid; }).length;
-    html += '<a class="chip' + (sidFilter === sid ? ' on' : '') + '" href="#/mistakes/f/' + esc(sid) + '">' + esc(sub.name) + ' <span class="cnt">' + ar(n) + ' سؤال</span></a>';
+    html += '<a class="chip' + (sidFilter === sid ? ' on' : '') + '" href="#/mistakes/f/' + esc(sid) + '">' + esc(sub.name) + ' <span class="cnt">' + qWord(n) + '</span></a>';
   });
   html += '</div>';
   if (list.length) {
@@ -1161,6 +1161,12 @@ function planState() {
   st.doneCount = doneCount;
   st.behind = Math.max(0, expectedDone - doneCount);
   return st;
+}
+function qWord(n) {
+  if (n === 1) return 'سؤال واحد';
+  if (n === 2) return 'سؤالين';
+  if (n >= 3 && n <= 10) return ar(n) + ' أسئلة';
+  return ar(n) + ' سؤال';
 }
 function daysWord(n) {
   if (n < 0) return 'الموعد فات';
