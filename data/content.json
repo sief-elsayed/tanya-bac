@@ -3712,1516 +3712,2034 @@
    "name": "اللغة الإنجليزية (لغة أولى)",
    "term": 1,
    "kind": "practice",
-   "lessons": [
+   "note": "منهج اللغة الإنجليزية للترم الأول — ٣ أقسام و٣٢ درس.",
+   "sections": [
     {
-     "id": "e1",
-     "title": "Unit 1 - Lesson 1: Social Media and Self-Image",
-     "summary": "The lesson looks at how image-based social media shapes the way teenagers see themselves. It gives the vocabulary for that effect: a curated account, the highlight-reel effect, social comparison, mindful consumption, and personal agency. It also trains you to spot persuasive language, separating neutral, hedged sentences from absolute claims, and to name techniques such as intensifiers, absolute words and rhetorical questions.",
-     "ideas": [
-      "A curated account shows only carefully selected achievements and removes ordinary moments.",
-      "Judging your ordinary day against influencers' best moments is social comparison.",
-      "Neutral language avoids absolutes such as always, only and everyone, and uses hedges such as may and some.",
-      "A rhetorical question is a persuasive technique: a question asked for effect, not for an answer.",
-      "Other persuasive techniques in the unit: intensifiers and absolute words."
-     ],
-     "questions": [
+     "id": "units",
+     "title": "الوحدات (Units 1-5)",
+     "lessons": [
       {
-       "q": "A lifestyle account shows only carefully selected achievements and removes ordinary moments. The account is best described as ............",
-       "options": [
-        "curated",
-        "balanced",
-        "private",
-        "unrelated"
+       "id": "e1",
+       "title": "Unit 1 - Lesson 1: Social Media and Self-Image",
+       "summary": "The lesson looks at how image-based social media shapes the way teenagers see themselves. It gives the vocabulary for that effect: a curated account, the highlight-reel effect, social comparison, mindful consumption, and personal agency. It also trains you to spot persuasive language, separating neutral, hedged sentences from absolute claims, and to name techniques such as intensifiers, absolute words and rhetorical questions.",
+       "ideas": [
+        "A curated account shows only carefully selected achievements and removes ordinary moments.",
+        "Judging your ordinary day against influencers' best moments is social comparison.",
+        "Neutral language avoids absolutes such as always, only and everyone, and uses hedges such as may and some.",
+        "A rhetorical question is a persuasive technique: a question asked for effect, not for an answer.",
+        "Other persuasive techniques in the unit: intensifiers and absolute words."
        ],
-       "answer": 0,
-       "explain": "Curated means carefully selected and arranged, which matches an account that shows only chosen highlights.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "A lifestyle account shows only carefully selected achievements and removes ordinary moments. The account is best described as ............",
+         "options": [
+          "curated",
+          "balanced",
+          "private",
+          "unrelated"
+         ],
+         "answer": 0,
+         "explain": "Curated means carefully selected and arranged, which matches an account that shows only chosen highlights.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Hind begins to judge her ordinary school day against influencers' holiday photographs. This is an example of ............",
+         "options": [
+          "mindful consumption",
+          "social comparison",
+          "structural support",
+          "personal agency"
+         ],
+         "answer": 1,
+         "explain": "Comparing your own ordinary life with the selected best moments of others is social comparison.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which sentence is the most neutral?",
+         "options": [
+          "Anyone who rests is lazy.",
+          "This routine is absolutely perfect for everyone.",
+          "Some students may find an early routine helpful.",
+          "Only unsuccessful people miss a workout."
+         ],
+         "answer": 2,
+         "explain": "The neutral sentence uses a hedge (may) and a limited quantity (some) instead of absolutes.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which persuasive technique is used in \"Can any teenager realistically maintain this routine every day?\"",
+         "options": [
+          "An intensifier",
+          "An absolute word",
+          "A relative clause",
+          "A rhetorical question"
+         ],
+         "answer": 3,
+         "explain": "The sentence is a question asked for effect rather than for an answer, which is a rhetorical question.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       },
       {
-       "q": "Hind begins to judge her ordinary school day against influencers' holiday photographs. This is an example of ............",
-       "options": [
-        "mindful consumption",
-        "social comparison",
-        "structural support",
-        "personal agency"
+       "id": "e2",
+       "title": "Unit 1 - Lesson 2: Exploring Modern Lifestyles",
+       "summary": "The lesson moves from screen habits to everyday lifestyle choices: sleep, exercise, diet and attention. Its key vocabulary is sedentary, balanced, mindful consumption and well-being, with the contrast between an active routine and one with very little movement. The grammar work is on relative and participle clauses, describing people and habits accurately.",
+       "ideas": [
+        "A sedentary routine involves very little movement, and regular exercise is recommended to counter its effects.",
+        "Mindful consumption means being aware of the food, media, products and information we take in.",
+        "Well-being means a state of being healthy, comfortable and happy.",
+        "Grammar focus of the lesson: relative clauses and participle clauses describing habits and people."
        ],
-       "answer": 1,
-       "explain": "Comparing your own ordinary life with the selected best moments of others is social comparison.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "Doctors recommend regular exercise to counter the effects of a/an .......... routine.",
+         "options": [
+          "sedentary",
+          "active",
+          "energetic",
+          "mindful"
+         ],
+         "answer": 0,
+         "explain": "A sedentary routine is one with very little physical movement, and exercise counters its effects.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Mindful consumption includes being aware of ............",
+         "options": [
+          "only the amount of food on a plate",
+          "food, media, products, and information we take in",
+          "only the number of hours spent studying",
+          "competitive sports results"
+         ],
+         "answer": 1,
+         "explain": "Mindful consumption covers everything we take in, not food alone.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Maintaining physical health and mental balance is essential for achieving overall well-being. Based on the context, what does \"well-being\" mean?",
+         "options": [
+          "The ability to succeed in difficult tasks",
+          "The habit of following a strict daily routine",
+          "A state of being healthy, comfortable, and happy",
+          "A feeling of excitement caused by achievement"
+         ],
+         "answer": 2,
+         "explain": "Well-being is a state of being healthy, comfortable and happy.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       },
       {
-       "q": "Which sentence is the most neutral?",
-       "options": [
-        "Anyone who rests is lazy.",
-        "This routine is absolutely perfect for everyone.",
-        "Some students may find an early routine helpful.",
-        "Only unsuccessful people miss a workout."
+       "id": "e3",
+       "title": "Unit 1 - Lesson 3: Whose Responsibility Is It?",
+       "summary": "The lesson asks who is responsible for health: the individual, the family, schools, or the wider environment. It separates personal agency and self-efficacy from structural barriers such as unsafe neighbourhoods or expensive facilities, and it introduces the nudge, a gentle push that encourages better choices without removing freedom. Resilience is presented as the ability to recover and adapt when difficulties appear.",
+       "ideas": [
+        "Agency is the ability to make your own decisions and take action.",
+        "Self-efficacy is confidence in your ability to succeed and achieve your goals.",
+        "Structural barriers are obstacles in the environment, such as unsafe neighbourhoods or expensive facilities.",
+        "A nudge is a gentle push that encourages better choices without removing freedom.",
+        "Resilience is the ability to recover and adapt after difficulties."
        ],
-       "answer": 2,
-       "explain": "The neutral sentence uses a hedge (may) and a limited quantity (some) instead of absolutes.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "\"Actions can improve health, even if change takes time.\" This belief best shows ............",
+         "options": [
+          "social comparison",
+          "highlight-reel effect",
+          "sedentary behavior",
+          "self-efficacy"
+         ],
+         "answer": 3,
+         "explain": "Believing that your own actions can produce results is self-efficacy.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which situation is a structural barrier?",
+         "options": [
+          "A neighborhood has no safe pavement or affordable sports facility.",
+          "A student chooses not to bring sneakers.",
+          "A teenager prefers reading to football.",
+          "A family reminds a child to sleep earlier."
+         ],
+         "answer": 0,
+         "explain": "A structural barrier is an obstacle in the environment, not a personal choice or preference.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which example is a nudge?",
+         "options": [
+          "Banning every drink except water.",
+          "Placing free water stations beside school entrances.",
+          "Punishing students who buy snacks.",
+          "Removing all choice from the cafeteria."
+         ],
+         "answer": 1,
+         "explain": "A nudge encourages a better choice without removing freedom, unlike a ban or a punishment.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       },
       {
-       "q": "Which persuasive technique is used in \"Can any teenager realistically maintain this routine every day?\"",
-       "options": [
-        "An intensifier",
-        "An absolute word",
-        "A relative clause",
-        "A rhetorical question"
+       "id": "e4",
+       "title": "Unit 1 - Lesson 4: Understanding Mental Health",
+       "summary": "The lesson deals with mental health and with how evidence about it should be read. It shows that a small or unrepresentative sample weakens a claim, and it links access to counselling to real outcomes for students. Vocabulary includes sedentary, nutritionist and well-being, and the grammar focus is modal verbs of possibility and recommendation.",
+       "ideas": [
+        "A very small or unrepresentative sample weakens a claim based on a school survey.",
+        "Access to counselling matters because students need a realistic opportunity to seek guidance when problems arise.",
+        "Sedentary means inactive: a lifestyle with little physical movement.",
+        "A nutritionist is a health expert who gives advice on diet and nutrition.",
+        "The lesson practises modal verbs of possibility and recommendation."
        ],
-       "answer": 3,
-       "explain": "The sentence is a question asked for effect rather than for an answer, which is a rhetorical question.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "Which factor is most likely to weaken a claim based on a school survey?",
+         "options": [
+          "A clearly described sample",
+          "A question about stress",
+          "A very small or unrepresentative sample",
+          "A table showing percentages"
+         ],
+         "answer": 2,
+         "explain": "A small or unrepresentative sample makes the results unreliable, so the claim is weaker.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Why might access to counselling affect mental health outcomes?",
+         "options": [
+          "Support is useful only for top-performing students.",
+          "Students cannot manage stress in any other way.",
+          "Counselling removes all academic demands.",
+          "Students need a realistic opportunity to seek guidance when problems arise."
+         ],
+         "answer": 3,
+         "explain": "What matters is a realistic opportunity to get help when a problem appears.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A sedentary lifestyle with little physical movement can harm health. The word \"sedentary\" means \"............\".",
+         "options": [
+          "inactive",
+          "energetic",
+          "active",
+          "mindful"
+         ],
+         "answer": 0,
+         "explain": "Sedentary means involving little physical activity, that is, inactive.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e5",
+       "title": "Unit 2 - Lesson 1: Leisure Time",
+       "summary": "The lesson is about leisure and screen time: how people set boundaries, why some games are described as addictive, and what a healthy balance looks like. It returns to neutral versus absolute language, and to the rhetorical question as a persuasive device. Mindful is treated as a key word: attentive and aware of what you are doing.",
+       "ideas": [
+        "Setting screen-time boundaries means deciding on rules such as no phone during meals or before bed.",
+        "A game that creates a very strong need to continue playing is addictive.",
+        "Neutral sentences use hedges (may) and limited quantity (some) rather than absolutes (always, every, only).",
+        "A rhetorical question asks for effect, not for an answer.",
+        "Mindful means attentive and aware of what you are doing."
+       ],
+       "questions": [
+        {
+         "q": "Leila has decided not to use a phone during meals or before bed. These rules are screen-time ............",
+         "options": [
+          "rehearsals",
+          "boundaries",
+          "comparisons",
+          "achievements"
+         ],
+         "answer": 1,
+         "explain": "Boundaries are limits a person sets on an activity, here screen time.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A game that creates a very strong need to continue playing may be described as ............",
+         "options": [
+          "mindful",
+          "fulfilling",
+          "addictive",
+          "authentic"
+         ],
+         "answer": 2,
+         "explain": "Addictive describes something that creates a strong need to keep doing it.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which sentence is the most neutral?",
+         "options": [
+          "Screens always destroy teenagers' social lives.",
+          "Every young person must completely avoid gaming for good.",
+          "Only irresponsible students spend time online chatting carelessly.",
+          "A teenager may benefit from setting regular screen breaks."
+         ],
+         "answer": 3,
+         "explain": "The neutral sentence uses may and a limited subject instead of absolute claims.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e6",
+       "title": "Unit 2 - Lesson 2: Creative Arts as Leisure Activities",
+       "summary": "The lesson explores creative arts as leisure: chess, music, drawing and performance. Vocabulary includes being absorbed in an activity, a rehearsal before a public performance, and authentic as genuine and true to its source. Cognitive flexibility, the ability to adjust your approach when circumstances change, is a central idea. Grammar work covers verbs followed by gerunds, as in enjoy creating.",
+       "ideas": [
+        "Being completely absorbed in an activity means giving it all your attention.",
+        "A rehearsal is a practice session held before a public performance.",
+        "Authentic means genuine and true to its original character or source.",
+        "Cognitive flexibility is the ability to adjust ideas and approaches when circumstances change.",
+        "Grammar focus: verbs followed by gerunds, as in enjoy creating."
+       ],
+       "video": {
+        "title": "🔥 انجليزي البكالوريا الصف الثاني الثانوي 2027 | Unit 2 - Lesson 2 |  Reading  Writing",
+        "channel": "مستر عصام عبدالهادي",
+        "url": "https://www.youtube.com/watch?v=sC71j_fSAcg"
+       },
+       "questions": [
+        {
+         "q": "Ali has become completely absorbed in chess. This means Ali ............",
+         "options": [
+          "is giving all his attention to chess",
+          "is ignoring chess to focus on tennis",
+          "is forced to play chess",
+          "rarely plays chess"
+         ],
+         "answer": 0,
+         "explain": "Absorbed means fully engaged, giving all your attention to the activity.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A practice session held before a public performance is called a ............",
+         "options": [
+          "boundary",
+          "rehearsal",
+          "pedal stroke",
+          "comparison"
+         ],
+         "answer": 1,
+         "explain": "A rehearsal is the practice held before a public performance.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The restaurant is known for its authentic Egyptian dishes, prepared from recipes that have been used by the same family for generations. Which meaning best matches \"authentic\" as used here?",
+         "options": [
+          "modern and changed to suit current popular tastes",
+          "unusual and difficult for most people to recognize",
+          "genuine and true to its original character or source",
+          "valuable mainly because it is expensive or difficult to find"
+         ],
+         "answer": 2,
+         "explain": "Authentic here means genuine and faithful to its original source, which fits recipes kept in one family.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e7",
+       "title": "Unit 2 - Lesson 3: Sport and Physical Activity as Leisure",
+       "summary": "The lesson treats sport and physical activity as leisure rather than competition alone. It works on access as the opportunity or right to use something, and on flow, the state of losing track of time in an activity that challenges you but stays within your ability. Word formation is practised across the family of a word, from significance to participation to compete.",
+       "ideas": [
+        "Access means the opportunity or right to use something.",
+        "Flow is the state of losing track of time while doing something challenging that you feel capable of.",
+        "Regular physical activity supports both physical health and mental balance.",
+        "The lesson practises word formation from the same family (significance, participation, compete)."
+       ],
+       "questions": [
+        {
+         "q": "\"Many people now have access to computers and the internet.\" What does \"access\" mean in this context?",
+         "options": [
+          "the responsibility for taking care of something",
+          "the ability to repair or improve something",
+          "the ownership or possession of something",
+          "the opportunity or right to use something"
+         ],
+         "answer": 3,
+         "explain": "Access means having the opportunity or right to use something, not owning it.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A teenager loses track of time while painting, feels challenged but capable, and wants to continue. This state is best described as ............",
+         "options": [
+          "flow",
+          "withdrawal",
+          "bias",
+          "sedentary behavior"
+         ],
+         "answer": 0,
+         "explain": "Flow is losing track of time in an activity that is challenging yet within your ability.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A teenager who spends most of the day sitting and does very little exercise is described as ............",
+         "options": [
+          "flexible",
+          "inactive",
+          "fulfilling",
+          "competitive"
+         ],
+         "answer": 1,
+         "explain": "Sitting most of the day with very little exercise is an inactive lifestyle.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e8",
+       "title": "Unit 2 - Lesson 4: Not Exactly a Relaxing Day",
+       "summary": "The lesson centres on a narrative text about a day that turns out not to be relaxing. Vocabulary work covers wore on as time passing gradually and a pedal stroke as one push of a pedal. It also asks which features suit a diary entry, where personal reflection matters, as against a report or a set of instructions.",
+       "ideas": [
+        "In the phrase \"as the morning wore on\", wore on means passed gradually.",
+        "A pedal stroke is a single push of a bicycle pedal.",
+        "A diary entry about a difficult day suits personal reflection on feelings and events.",
+        "An analytical essay states a position and supports it with reasons and evidence."
+       ],
+       "questions": [
+        {
+         "q": "In the phrase \"as the morning wore on\", the words \"wore on\" mean ............",
+         "options": [
+          "became more enjoyable",
+          "ended suddenly",
+          "passed gradually",
+          "shone brightly"
+         ],
+         "answer": 2,
+         "explain": "Wore on means time passed gradually, often slowly or wearily.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "With each pedal stroke, Hady pushed the bicycle farther up the hill. A \"pedal stroke\" means ............",
+         "options": [
+          "a sudden turn of the bicycle",
+          "a quick use of the bicycle",
+          "a complete journey made on a bicycle",
+          "a single push of a bicycle pedal"
+         ],
+         "answer": 3,
+         "explain": "A stroke here is one complete push of the pedal.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which feature is most appropriate in a diary entry about a difficult leisure day?",
+         "options": [
+          "A personal reflection on what happened and how you felt",
+          "A list of sources and references",
+          "Instructions written in the imperative",
+          "Only factual information without feelings"
+         ],
+         "answer": 0,
+         "explain": "A diary entry records personal experience and reflection, including feelings.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e9",
+       "title": "Unit 3 - Lesson 1: Sites of Memory",
+       "summary": "The lesson is about places that carry historical meaning, such as Karnak and other sites of memory. It builds the vocabulary for describing them: massive and its opposite tiny, ancient, impressive. Grammar work covers prepositional phrases of time, choosing in, on, during and for correctly with periods, dates and durations.",
+       "ideas": [
+        "A site of memory is a place that carries historical significance and collective memory.",
+        "Massive means very large; its antonym is tiny.",
+        "Prepositional phrases of time: in, on, during, for - each used with the right kind of time expression.",
+        "The lesson practises describing historical places accurately and objectively."
+       ],
+       "questions": [
+        {
+         "q": "A historical place that preserves collective memory and carries meaning for a community is called a ............",
+         "options": [
+          "digital archive",
+          "site of memory",
+          "viral claim",
+          "news report"
+         ],
+         "answer": 1,
+         "explain": "A site of memory is a place that preserves collective memory and historical meaning.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The columns in the Hypostyle Hall are massive. What is the antonym of \"massive\"?",
+         "options": [
+          "enormous",
+          "impressive",
+          "tiny",
+          "ancient"
+         ],
+         "answer": 2,
+         "explain": "Massive means very large, so its opposite is tiny.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which sentence uses a prepositional phrase of time correctly?",
+         "options": [
+          "Karnak Temple changed at the New Kingdom.",
+          "Karnak Temple changed on the New Kingdom.",
+          "Karnak Temple changed along the New Kingdom.",
+          "Karnak Temple changed during the New Kingdom."
+         ],
+         "answer": 3,
+         "explain": "During is used with a period of time such as an era; at and on do not fit a historical period here.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e10",
+       "title": "Unit 3 - Lesson 2: The Museum as a Storyteller",
+       "summary": "The lesson looks at museums as storytellers: who selects the objects, how they are arranged, and what the arrangement says. Vocabulary includes curator, chronological order, multilingual, colossal and interactive. It also practises discourse markers, distinguishing On the other hand for an opposite view from In my opinion, In conclusion and For example.",
+       "ideas": [
+        "A curator is a person responsible for selecting and presenting a collection.",
+        "Objects arranged in the order in which events happened are displayed in chronological order.",
+        "Multilingual describes something available in several different languages.",
+        "On the other hand introduces an opposite perspective; in my opinion, in conclusion and for example have other functions."
+       ],
+       "questions": [
+        {
+         "q": "A person responsible for selecting and presenting objects in a museum collection is a ............",
+         "options": [
+          "curator",
+          "representative",
+          "journalist",
+          "visitor"
+         ],
+         "answer": 0,
+         "explain": "The curator selects and presents the collection.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Objects arranged according to the order in which events happened are displayed in ............ order.",
+         "options": [
+          "selective",
+          "chronological",
+          "remarkable",
+          "accessible"
+         ],
+         "answer": 1,
+         "explain": "Chronological order follows the order in which events happened.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which word describes something that is available in several different languages?",
+         "options": [
+          "colossal",
+          "interactive",
+          "multilingual",
+          "breathtaking"
+         ],
+         "answer": 2,
+         "explain": "Multilingual means available in several languages.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which expression is most suitable for introducing an opposite perspective?",
+         "options": [
+          "In my opinion,",
+          "In conclusion,",
+          "For example,",
+          "On the other hand,"
+         ],
+         "answer": 3,
+         "explain": "On the other hand introduces a contrasting or opposite viewpoint.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e11",
+       "title": "Unit 3 - Lesson 3: The Viral Past",
+       "summary": "The lesson deals with history that spreads online, often before it is checked. It introduces viral claims, verification, and words such as significant, trivial, remarkable and accurate. The aim is to judge a historical claim by its evidence rather than by how widely it is shared.",
+       "ideas": [
+        "A viral claim is a statement that spreads quickly online, often before being verified.",
+        "Significant means great or important enough to be noticed.",
+        "Trivial means not serious or important.",
+        "A claim is a statement that something is true, which still needs evidence."
+       ],
+       "video": {
+        "title": "شرح وحل Unit 3 Lesson 3 كامل | انجليزي تانية بكالوريا 2027 | مستر عبدالرحمن عادل",
+        "channel": "Abdulrhman Adel",
+        "url": "https://www.youtube.com/watch?v=i-52RX5s9bc"
+       },
+       "questions": [
+        {
+         "q": "Statements that spread rapidly online before being verified are best described as ............",
+         "options": [
+          "viral claims",
+          "verified and scientifically checked facts",
+          "formal job applications",
+          "official museum records"
+         ],
+         "answer": 0,
+         "explain": "A viral claim spreads quickly online, often before verification.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The new exhibition was a significant addition to the museum. What does \"significant\" mean here?",
+         "options": [
+          "small and unimportant",
+          "great or important enough to be noticed",
+          "secret and hidden from view",
+          "temporary and lasting for a short time"
+         ],
+         "answer": 1,
+         "explain": "Significant means important enough to be noticed.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The word \"trivial\" in \"The dispute was a trivial matter\" means ............",
+         "options": [
+          "the dispute was crucial",
+          "the dispute was serious",
+          "the dispute was not serious or important",
+          "the dispute was influential"
+         ],
+         "answer": 2,
+         "explain": "Trivial means of little importance, that is, not serious.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e12",
+       "title": "Unit 3 - Lesson 4: Social Media and Historical Events",
+       "summary": "The lesson connects social media with historical events and discoveries. Vocabulary covers submerged, documentation, excavation, accuracy and tradition, with photographs, maps and notes presented as documentation of a find. It asks how a discovery becomes public knowledge, and how evidence should be weighed when a story spreads online.",
+       "ideas": [
+        "Submerged means covered or hidden under water.",
+        "Documentation is the evidence provided by records, photographs, maps and notes.",
+        "An excavation is the work of digging up buried remains.",
+        "Accurate and remarkable describe reliable, notable findings."
+       ],
+       "questions": [
+        {
+         "q": "Heavy rainfall caused the lower stones to be submerged. \"Submerged\" means ............",
+         "options": [
+          "parked safely on high ground",
+          "washed and polished until bright",
+          "towed away by local authorities",
+          "covered or hidden under water"
+         ],
+         "answer": 3,
+         "explain": "Submerged means covered or hidden under water.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Photographs, maps, and notes provide ............ of discoveries.",
+         "options": [
+          "documentation",
+          "accuracy",
+          "excavation",
+          "tradition"
+         ],
+         "answer": 0,
+         "explain": "Such records are documentation, the evidence of a discovery.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Workers started a/an ............ after buried stones were found near the site.",
+         "options": [
+          "documentation",
+          "excavation",
+          "accuracy",
+          "tradition"
+         ],
+         "answer": 1,
+         "explain": "An excavation is the digging work that follows the discovery of buried remains.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e13",
+       "title": "Unit 4 - Lesson 1: Food Waste",
+       "summary": "The lesson takes food waste as its topic and uses a formal report as its model text. Vocabulary includes leftover food, storage and consumption, with significantly meaning in an important or noticeable way. Grammar work is on fronting, moving a phrase to the start of the sentence for emphasis, as in As a result of poor storage, bread goes bad quickly. Generosity appears as the quality of being kind and willing to give.",
+       "ideas": [
+        "Leftover food is food that remains after a meal and is often thrown away.",
+        "Significantly means in an important or noticeable way.",
+        "Fronting places a phrase at the start of a sentence to emphasise it, as in \"As a result of poor storage, bread goes bad quickly\".",
+        "Generosity is being kind and willing to give time or things to others."
+       ],
+       "video": {
+        "title": "شرح وحل Unit 4 Lesson 1 كامل | انجليزي تانية بكالوريا 2027 | مستر عبدالرحمن عادل",
+        "channel": "Abdulrhman Adel",
+        "url": "https://www.youtube.com/watch?v=M5ZhfZ1RDnQ"
+       },
+       "questions": [
+        {
+         "q": "Food that remains after a meal and is often thrown away is called ............",
+         "options": [
+          "storage",
+          "brand loyalty",
+          "leftover food",
+          "digital data"
+         ],
+         "answer": 2,
+         "explain": "Leftover food is what remains after a meal.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "In the formal report, \"significantly\" most nearly means ............",
+         "options": [
+          "without any change",
+          "in a confusing way",
+          "only for a short time",
+          "in an important or noticeable way"
+         ],
+         "answer": 3,
+         "explain": "Significantly means to an important or noticeable degree.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which sentence uses fronting correctly to emphasize a cause?",
+         "options": [
+          "As a result of poor storage, bread goes bad quickly.",
+          "Bread goes bad quickly as a result of poor storage.",
+          "As a result poor storage, bread goes bad quickly.",
+          "Bread as a result of poor storage goes bad quickly."
+         ],
+         "answer": 0,
+         "explain": "Fronting moves the cause phrase to the beginning of the sentence, followed by a comma.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Ahmed's generosity was clear when he gave up several free afternoons to help. Generosity means ............",
+         "options": [
+          "being patient when a task is slow",
+          "being kind and willing to give to others",
+          "being willing to follow instructions",
+          "being confident when making decisions"
+         ],
+         "answer": 1,
+         "explain": "Generosity is the quality of being kind and willing to give.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e14",
+       "title": "Unit 4 - Lesson 2: Beyond the Brand",
+       "summary": "The lesson asks what a brand actually is beyond its logo. It introduces brand loyalty, the repeated buying of a brand because of an emotional or personal connection, and works on explaining meaning in context. The central idea is that a brand connects products with feelings, values and trust, not just a visual mark.",
+       "ideas": [
+        "Brand loyalty is repeatedly buying the same brand because of a connection with it.",
+        "\"A brand is more than a logo\" means a brand connects products with feelings, values and trust.",
+        "The lesson practises explaining meaning in context and identifying the writer's point."
+       ],
+       "questions": [
+        {
+         "q": "A customer repeatedly buys the same brand because its logo is connected with happy memories. This is ............",
+         "options": [
+          "excavation",
+          "documentation",
+          "brand loyalty",
+          "conservation"
+         ],
+         "answer": 2,
+         "explain": "Repeated buying of the same brand because of an emotional connection is brand loyalty.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "\"A brand is more than a logo.\" This means it ............",
+         "options": [
+          "guarantees that every product is perfect",
+          "always makes a product cheaper",
+          "prevents consumers from comparing prices",
+          "connects products with feelings, values and trust"
+         ],
+         "answer": 3,
+         "explain": "The statement means a brand carries feelings, values and trust beyond a visual mark.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e15",
+       "title": "Unit 4 - Lesson 3: Digital Consumption",
+       "summary": "The lesson deals with digital consumption: apps, notifications, scrolling and attention. Vocabulary includes scroll, app, notification, concentration and access. It also works on the structure of a balanced review, which states strengths and limitations before reaching a conclusion, instead of praising or condemning outright.",
+       "ideas": [
+        "To scroll is to move through content on a screen, often for a long time.",
+        "An app is a program used on a phone or device for a specific purpose.",
+        "A balanced review states both strengths and limitations before reaching a conclusion.",
+        "The lesson practises vocabulary of notifications, concentration and access."
+       ],
+       "questions": [
+        {
+         "q": "Don't ............ for hours before sleeping. It may affect your rest.",
+         "options": [
+          "scroll",
+          "access",
+          "notify",
+          "concentrate"
+         ],
+         "answer": 0,
+         "explain": "Scroll means moving through on-screen content for a long time, which fits the sentence.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "I use a fitness ............ to count my steps every day.",
+         "options": [
+          "notification",
+          "app",
+          "concentration",
+          "access"
+         ],
+         "answer": 1,
+         "explain": "An app is the program that performs the counting.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which conclusion is most suitable for a balanced review?",
+         "options": [
+          "It is perfect in every way and has no weaknesses.",
+          "It is completely useless and should be deleted.",
+          "Although it's useful, it has some limitations that affect daily use.",
+          "Everyone must install it immediately."
+         ],
+         "answer": 2,
+         "explain": "A balanced review acknowledges both the usefulness and the limitations.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e16",
+       "title": "Unit 4 - Lesson 4: Black Friday and Sales Culture",
+       "summary": "The lesson examines sales culture through Black Friday: how urgency and the fear of missing out are used to push a purchase. It also practises the present perfect, has or have plus the past participle, with correct agreement between singular and plural subjects. The aim is to read an offer critically and to write accurate sentences about what has happened.",
+       "ideas": [
+        "The present perfect is formed with has or have plus the past participle: He has written a report.",
+        "Singular subjects take has; plural subjects take have.",
+        "Urgency and loss aversion are persuasive techniques used in sales messages.",
+        "The lesson practises identifying persuasive language and writing accurate sentences."
+       ],
+       "questions": [
+        {
+         "q": "Which sentence is grammatically correct?",
+         "options": [
+          "He has write a report for the class.",
+          "He have written a report for the class.",
+          "He has writing a report for the class.",
+          "He has written a report for the class."
+         ],
+         "answer": 3,
+         "explain": "The present perfect is has or have plus the past participle, so: He has written.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which sentence is grammatically correct?",
+         "options": [
+          "The local library has reopened this week.",
+          "The local library have reopened this week.",
+          "The local library has reopen this week.",
+          "The local library have reopening this week."
+         ],
+         "answer": 0,
+         "explain": "A singular subject (the library) takes has plus the past participle reopened.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "\"Only two left - sale ends in three minutes!\" mainly attempts to create ............",
+         "options": [
+          "accuracy and patience",
+          "urgency and loss aversion",
+          "chronological order",
+          "conservation awareness"
+         ],
+         "answer": 1,
+         "explain": "The wording presses the reader with time pressure and the fear of missing out.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e17",
+       "title": "Unit 5 - Lesson 1: The Climate Crisis",
+       "summary": "The lesson introduces the climate crisis and its vocabulary: greenhouse gases, emissions, biodiversity, consensus and sustainability. It shows biodiversity as the variety of plant and animal life in an area and consensus as general agreement in a group. Grammar work covers connectors, distinguishing due to, which is followed by a noun phrase, from because and since, which introduce a clause.",
+       "ideas": [
+        "Biodiversity is the variety of plant and animal life in an area.",
+        "Consensus is a general agreement among a group of people.",
+        "Due to is followed by a noun phrase, while because and since are followed by a clause.",
+        "Greenhouse gases trap heat, which drives the climate crisis."
+       ],
+       "questions": [
+        {
+         "q": "The variety of plant and animal life in an area is called ...........",
+         "options": [
+          "intensity",
+          "fraction",
+          "biodiversity",
+          "consensus"
+         ],
+         "answer": 2,
+         "explain": "Biodiversity is the variety of plant and animal life in a given area.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A general agreement among a group of people is a ............",
+         "options": [
+          "hurricane",
+          "fraction",
+          "bleaching",
+          "consensus"
+         ],
+         "answer": 3,
+         "explain": "Consensus means general agreement within a group.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which connector is followed by a noun phrase?",
+         "options": [
+          "due to",
+          "because",
+          "since",
+          "therefore"
+         ],
+         "answer": 0,
+         "explain": "Due to is followed by a noun phrase; because and since introduce a clause.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e18",
+       "title": "Unit 5 - Lesson 2: Renewable Energy - Powering a Sustainable Future",
+       "summary": "The lesson covers renewable energy: solar, wind, hydro and geothermal, set against fossil fuels, coal and natural gas. Wind turbines harness the kinetic energy of the moving air, and geothermal energy comes from the Earth's heat. Modal verbs are practised for function, with should for a recommendation and might for a weak possibility.",
+       "ideas": [
+        "Wind turbines harness the kinetic energy of wind.",
+        "Geothermal energy uses the Earth's heat.",
+        "Renewable sources such as solar, wind, hydro and geothermal replace fossil fuels, coal and natural gas.",
+        "Should gives a recommendation; might shows a weak possibility."
+       ],
+       "questions": [
+        {
+         "q": "Wind turbines harness the ............ energy of wind.",
+         "options": [
+          "chemical",
+          "kinetic",
+          "nuclear",
+          "stored"
+         ],
+         "answer": 1,
+         "explain": "The moving air carries kinetic energy, which the turbines convert.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which source uses the Earth's heat?",
+         "options": [
+          "hydro",
+          "solar",
+          "geothermal",
+          "wind"
+         ],
+         "answer": 2,
+         "explain": "Geothermal energy comes from the heat of the Earth.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which modal best gives a recommendation?",
+         "options": [
+          "might",
+          "could",
+          "can",
+          "should"
+         ],
+         "answer": 3,
+         "explain": "Should is used to give advice or a recommendation.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which modal completes the sentence to show a weak possibility? \"It ............ rain later, but the sky is clear now.\"",
+         "options": [
+          "might",
+          "must",
+          "should",
+          "ought to"
+         ],
+         "answer": 0,
+         "explain": "Might expresses a weak possibility, unlike must or should.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e19",
+       "title": "Unit 5 - Lesson 3: Greening Projects in Egypt",
+       "summary": "The lesson looks at greening projects in Egypt and at the language used to describe them. Vocabulary includes initiative, emissions, recycling and sustainability, the ability to meet present needs without harming future generations. It also trains adverbs, separating frequency words such as regularly from degree words such as significantly.",
+       "ideas": [
+        "An initiative is a plan or programme introduced to achieve a specific goal.",
+        "Recycling is converting waste materials into new, reusable products.",
+        "Sustainability is the ability to meet present needs without harming future generations.",
+        "Adverbs of frequency such as regularly answer the question how often.",
+        "Degree adverbs such as significantly answer the question to what extent."
+       ],
+       "questions": [
+        {
+         "q": "A plan or programme introduced to achieve a specific goal is an ............",
+         "options": [
+          "emission",
+          "initiative",
+          "frequency",
+          "argument"
+         ],
+         "answer": 1,
+         "explain": "An initiative is a plan or programme launched to achieve a goal.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Converting waste materials into new, reusable products is ...........",
+         "options": [
+          "bleaching",
+          "consumption",
+          "recycling",
+          "extraction"
+         ],
+         "answer": 2,
+         "explain": "Recycling turns waste into new reusable products.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The ability to meet present needs without harming future generations is ............",
+         "options": [
+          "urgency",
+          "intensity",
+          "loyalty",
+          "sustainability"
+         ],
+         "answer": 3,
+         "explain": "Sustainability is meeting present needs without compromising future generations.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "\"Regularly\" mainly shows ............",
+         "options": [
+          "frequency",
+          "cause",
+          "contrast",
+          "result"
+         ],
+         "answer": 0,
+         "explain": "Regularly answers how often, so it shows frequency.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e20",
+       "title": "Unit 5 - Lesson 4: Individual and Collective Actions",
+       "summary": "The lesson connects individual habits with collective action on the environment. Vocabulary includes participation, innovation, determination and communication, and eco-activism is presented as organised action such as a community recycling campaign. The argument is that young environmental leaders create change through innovation combined with community work, not through isolation.",
+       "ideas": [
+        "Participation is taking part in an activity or effort.",
+        "Eco-activism means organised action to protect the environment, such as running a community recycling campaign.",
+        "Young environmental leaders create change through innovation and community action.",
+        "The lesson links individual habits with collective responsibility."
+       ],
+       "questions": [
+        {
+         "q": "Taking part in an activity or effort with others is ............",
+         "options": [
+          "determination",
+          "participation",
+          "communication",
+          "innovation"
+         ],
+         "answer": 1,
+         "explain": "Participation is taking part in an activity or effort.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which action best represents eco-activism?",
+         "options": [
+          "ignoring local waste problems",
+          "increasing unnecessary consumption",
+          "organizing a community recycling campaign",
+          "avoiding all teamwork"
+         ],
+         "answer": 2,
+         "explain": "Eco-activism is organised action to protect the environment, such as a community recycling campaign.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Young environmental leaders can create change through ............",
+         "options": [
+          "silence and isolation",
+          "waste and overconsumption",
+          "avoiding evidence",
+          "innovation and community action"
+         ],
+         "answer": 3,
+         "explain": "The lesson presents innovation combined with community action as the route to change.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       }
      ]
     },
     {
-     "id": "e2",
-     "title": "Unit 1 - Lesson 2: Exploring Modern Lifestyles",
-     "summary": "The lesson moves from screen habits to everyday lifestyle choices: sleep, exercise, diet and attention. Its key vocabulary is sedentary, balanced, mindful consumption and well-being, with the contrast between an active routine and one with very little movement. The grammar work is on relative and participle clauses, describing people and habits accurately.",
-     "ideas": [
-      "A sedentary routine involves very little movement, and regular exercise is recommended to counter its effects.",
-      "Mindful consumption means being aware of the food, media, products and information we take in.",
-      "Well-being means a state of being healthy, comfortable and happy.",
-      "Grammar focus of the lesson: relative clauses and participle clauses describing habits and people."
-     ],
-     "questions": [
+     "id": "novel",
+     "title": "الرواية (The Lost World)",
+     "lessons": [
       {
-       "q": "Doctors recommend regular exercise to counter the effects of a/an .......... routine.",
-       "options": [
-        "sedentary",
-        "active",
-        "energetic",
-        "mindful"
+       "id": "e21",
+       "title": "The Lost World — Chapter 1: A Dream of Adventure",
+       "summary": "The novel opens with Malone, a young journalist, who is unhappy with routine reporting. Gladys's words about courage push him to ask Mr McArdle for a dangerous assignment. To reach Professor Challenger he pretends to be a science student, and the chapter closes on a warning and an unsettling first meeting.",
+       "ideas": [
+        "Malone wants a dangerous assignment because he wants a real challenge, not a quiet job.",
+        "Gladys's idea of courage pushes him to prove himself by seeking danger.",
+        "He writes to Professor Challenger pretending to understand his scientific work, in order to get an interview.",
+        "Mrs Challenger's warning and Challenger's first appearance at the end of Part 1 build suspense."
        ],
-       "answer": 0,
-       "explain": "A sedentary routine is one with very little physical movement, and exercise counters its effects.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "video": {
+        "title": "الفصل الاول  تانية بكالوريا نص كتاب  المدرسة The lost world 2027",
+        "channel": "",
+        "url": "https://www.youtube.com/watch?v=Grxc12HgXhY"
+       },
+       "questions": [
+        {
+         "q": "Malone asks Mr McArdle for a dangerous assignment mainly because he wants:",
+         "options": [
+          "a real challenge",
+          "a quiet job",
+          "to avoid reporting",
+          "to study zoology"
+         ],
+         "answer": 0,
+         "explain": "The chapter shows Malone rejecting routine work and asking for danger; the assessment item asks exactly this.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Malone writes to Professor Challenger as if he understands Challenger's scientific work in order to:",
+         "options": [
+          "mock his ideas",
+          "get an interview with him",
+          "apply for a teaching job",
+          "warn him about a danger"
+         ],
+         "answer": 1,
+         "explain": "The letter is a way in: Malone pretends in order to obtain the interview.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Mrs Challenger's warning and Challenger's first appearance at the end of Part 1 create:",
+         "options": [
+          "a comic ending",
+          "a summary of the plot",
+          "suspense about what Malone is about to face",
+          "a description of the weather"
+         ],
+         "answer": 2,
+         "explain": "The warning and the first appearance are placed at the end of the part to build suspense.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which detail shows that Malone is willing to take risks?",
+         "options": [
+          "He reads a book about zoology",
+          "He visits his friends",
+          "He writes about the weather",
+          "He asks McArdle for a dangerous assignment"
+         ],
+         "answer": 3,
+         "explain": "Asking for danger rather than a safe job is the clearest sign of his readiness to take risks.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Gladys's idea of courage changes Malone's plans for his future because it makes him want to:",
+         "options": [
+          "seek a dangerous assignment to prove himself",
+          "give up journalism and leave London",
+          "stay at home and avoid all risk",
+          "study zoology instead of reporting"
+         ],
+         "answer": 0,
+         "explain": "The assessment asks how Gladys's idea of courage changes Malone's plans: it is her view of courage that drives him to ask McArdle for a dangerous assignment.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       },
       {
-       "q": "Mindful consumption includes being aware of ............",
-       "options": [
-        "only the amount of food on a plate",
-        "food, media, products, and information we take in",
-        "only the number of hours spent studying",
-        "competitive sports results"
+       "id": "e22",
+       "title": "The Lost World — Chapter 2: Professor Challenger's Secret",
+       "summary": "Challenger's violent temper nearly ends the interview, but he invites Malone back and shows him Maple White's sketchbook, a damaged photograph and a wing fragment. He argues that prehistoric animals could survive on an isolated plateau and refuses to reveal the exact location. Malone's scepticism gives way to growing belief.",
+       "ideas": [
+        "Challenger's evidence is a sketchbook, a damaged photograph and a wing fragment.",
+        "His theory: prehistoric animals survive on an isolated plateau.",
+        "After their fight Challenger invites Malone back to show him the evidence.",
+        "The evidence is stronger together than any single piece alone, and Malone moves from scepticism to growing belief."
        ],
-       "answer": 1,
-       "explain": "Mindful consumption covers everything we take in, not food alone.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "Challenger's evidence includes a sketchbook, a damaged photograph and:",
+         "options": [
+          "a map of Africa",
+          "a wing fragment",
+          "a dinosaur bone",
+          "a letter from Gladys"
+         ],
+         "answer": 1,
+         "explain": "These are the three pieces of evidence the chapter and the assessment name.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Challenger's theory is that prehistoric animals could survive on:",
+         "options": [
+          "a deep ocean trench",
+          "a cave near London",
+          "an isolated plateau",
+          "a desert in Egypt"
+         ],
+         "answer": 2,
+         "explain": "The plateau's isolation is the core of his explanation.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Why does Challenger invite Malone back into the house after their fight?",
+         "options": [
+          "To apologise for the fight",
+          "To offer him a job",
+          "To ask him to leave the country",
+          "To show him the evidence that supports his claim"
+         ],
+         "answer": 3,
+         "explain": "The invitation leads directly to the sketchbook, the photograph and the wing fragment.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The pieces of evidence are more convincing together than any one alone because:",
+         "options": [
+          "each piece supports the others",
+          "each piece is signed",
+          "they are all photographs",
+          "they come from Gladys"
+         ],
+         "answer": 0,
+         "explain": "The assessment asks this directly: the strength lies in how the pieces corroborate one another.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Malone's attitude during the chapter moves from:",
+         "options": [
+          "belief to complete disbelief",
+          "scepticism to growing belief",
+          "anger to revenge",
+          "fear to boredom"
+         ],
+         "answer": 1,
+         "explain": "The chapter traces exactly this change in Malone.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       },
       {
-       "q": "Maintaining physical health and mental balance is essential for achieving overall well-being. Based on the context, what does \"well-being\" mean?",
-       "options": [
-        "The ability to succeed in difficult tasks",
-        "The habit of following a strict daily routine",
-        "A state of being healthy, comfortable, and happy",
-        "A feeling of excitement caused by achievement"
+       "id": "e23",
+       "title": "The Lost World — Chapter 3",
+       "summary": "A public dispute with Professor Summerlee leads to an expedition to test Challenger's claims. Malone and Lord John Roxton join, and the team is made up of four very different men. Challenger keeps control of the route: he sends a blank sheet of paper and then appears in Manaos himself.",
+       "ideas": [
+        "Professor Summerlee agrees to test Challenger's claims in person because he is a sceptical scientist who wants to verify them himself.",
+        "The expedition brings together Challenger, Summerlee, Lord John Roxton and Malone.",
+        "Challenger sends a blank sheet of paper and then appears in Manaos himself, keeping the arrangements in his own hands.",
+        "The contrast between Challenger and Summerlee is a contrast between a bold, aggressive believer and a cautious sceptic."
        ],
-       "answer": 2,
-       "explain": "Well-being is a state of being healthy, comfortable and happy.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "Professor Summerlee agrees to test Challenger's claims in person because he:",
+         "options": [
+          "believes Challenger completely",
+          "wants the prize money",
+          "is a sceptic who wants to verify the claims himself",
+          "was ordered to go by the government"
+         ],
+         "answer": 2,
+         "explain": "Summerlee's role in the novel is the sceptic who demands proof.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The members of the expedition are:",
+         "options": [
+          "Challenger and Malone only",
+          "Summerlee, Gladys and Malone",
+          "Roxton, McArdle and Gladys",
+          "Challenger, Summerlee, Roxton and Malone"
+         ],
+         "answer": 3,
+         "explain": "These four make up the team that leaves for South America.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Challenger sends a blank sheet of paper and then appears in Manaos himself. This shows that he:",
+         "options": [
+          "keeps the arrangements in his own hands and reveals them only in person",
+          "has forgotten the address",
+          "wants to cancel the journey",
+          "cannot write"
+         ],
+         "answer": 0,
+         "explain": "The blank sheet and the personal appearance keep the route and the timing under his control.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The contrast between Challenger and Summerlee is mainly a contrast between:",
+         "options": [
+          "two young journalists",
+          "a bold, aggressive believer and a cautious sceptic",
+          "two hunters",
+          "a scientist and a journalist"
+         ],
+         "answer": 1,
+         "explain": "The assessment asks readers to analyse how their different personalities might affect the expedition.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Malone's final conversation with Gladys before leaving England shows:",
+         "options": [
+          "that he has given up the journey",
+          "that Gladys joins the expedition",
+          "a change in his motivation",
+          "that he no longer wants adventure"
+         ],
+         "answer": 2,
+         "explain": "The chapter marks a shift in why Malone is going, not a decision to stay.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e24",
+       "title": "The Lost World — Chapter 4: Into the Unknown",
+       "summary": "The journey leaves the ship behind: canoe, then foot, then a climb to the plateau across a tree used as a bridge. Once the explorers are across, Gomez destroys the bridge and they are cut off. Zambo's loyalty stands against Gomez's betrayal.",
+       "ideas": [
+        "The explorers leave the Esmeralda and continue by canoe and later on foot.",
+        "They reach the plateau by using a tree on a rock tower as a bridge.",
+        "Gomez destroys the tree bridge, so the explorers are trapped with no way back.",
+        "Zambo and Gomez are set against each other as loyalty against betrayal."
+       ],
+       "questions": [
+        {
+         "q": "The explorers leave the Esmeralda and continue:",
+         "options": [
+          "by train",
+          "by plane",
+          "by ship all the way",
+          "by canoe and later on foot"
+         ],
+         "answer": 3,
+         "explain": "The chapter moves the expedition from the ship to the canoe and then to walking.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The explorers reach the plateau by:",
+         "options": [
+          "using a tree on a rock tower as a bridge",
+          "climbing a rope ladder",
+          "digging a tunnel",
+          "flying a balloon"
+         ],
+         "answer": 0,
+         "explain": "The tree across the gap is the way onto the plateau.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Gomez destroys the tree bridge. The immediate result is that:",
+         "options": [
+          "the explorers return to the ship",
+          "the explorers are trapped on the plateau with no way back",
+          "the bridge is repaired",
+          "the expedition ends"
+         ],
+         "answer": 1,
+         "explain": "Destroying the bridge cuts off the only route back.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Zambo and Gomez are presented as contrasting examples of:",
+         "options": [
+          "strength and weakness",
+          "wealth and poverty",
+          "loyalty and betrayal",
+          "science and superstition"
+         ],
+         "answer": 2,
+         "explain": "The assessment names this contrast directly.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Zambo's actions after the betrayal show that he:",
+         "options": [
+          "has joined Gomez",
+          "has left the country",
+          "has stopped helping",
+          "remains loyal to the explorers"
+         ],
+         "answer": 3,
+         "explain": "Zambo stays on the explorers' side when help is most needed.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
+      },
+      {
+       "id": "e25",
+       "title": "The Lost World — Chapter 5: Trapped in the Lost World",
+       "summary": "On the plateau the explorers see iguanodons and pterodactyls, and Challenger's claim is proved before their eyes. The pterodactyl swamp forces a fast escape, and the damaged supplies at Fort Challenger warn of another danger. Summerlee's scepticism finally breaks.",
+       "ideas": [
+        "The iguanodons are strong evidence that Challenger's story is true.",
+        "At the pterodactyl swamp the explorers are forced to escape quickly.",
+        "Damaged supplies at Fort Challenger suggest another danger on the plateau.",
+        "Summerlee changes from the expedition's sceptic to a believer, and the lost world is shown as both wonderful and dangerous."
+       ],
+       "questions": [
+        {
+         "q": "The iguanodons provide strong evidence that:",
+         "options": [
+          "Challenger's story is true",
+          "the plateau is empty",
+          "the expedition should return",
+          "Summerlee was right to doubt"
+         ],
+         "answer": 0,
+         "explain": "The assessment book asks this directly (Chapter 5, Part 1, ص 79): explain how the iguanodons provide strong evidence that Challenger's story is true.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "At the pterodactyl swamp the explorers:",
+         "options": [
+          "settle down to study the birds",
+          "are forced to escape quickly",
+          "take photographs calmly",
+          "meet Challenger's family"
+         ],
+         "answer": 1,
+         "explain": "The assessment book asks this directly (Chapter 5, Part 1, ص 79): what happens at the pterodactyl swamp, and why are the explorers forced to escape quickly.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The damaged supplies at Fort Challenger suggest:",
+         "options": [
+          "that the explorers forgot their food",
+          "that the weather is mild",
+          "another danger on the plateau",
+          "that Zambo has arrived"
+         ],
+         "answer": 2,
+         "explain": "The assessment book asks this directly (Chapter 5, Part 1, ص 79): what do the damaged supplies at Fort Challenger suggest about another danger on the plateau.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Summerlee's reaction to the prehistoric animals shows:",
+         "options": [
+          "that he refuses to look",
+          "that he wants to leave at once",
+          "that he doubts his own eyes",
+          "the expedition's sceptic becoming a believer"
+         ],
+         "answer": 3,
+         "explain": "His role changes once the evidence is in front of him.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The chapter presents the lost world as:",
+         "options": [
+          "both wonderful and dangerous",
+          "purely beautiful",
+          "purely dangerous",
+          "a false report"
+         ],
+         "answer": 0,
+         "explain": "The assessment names this double presentation as the chapter's main idea.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       }
      ]
     },
     {
-     "id": "e3",
-     "title": "Unit 1 - Lesson 3: Whose Responsibility Is It?",
-     "summary": "The lesson asks who is responsible for health: the individual, the family, schools, or the wider environment. It separates personal agency and self-efficacy from structural barriers such as unsafe neighbourhoods or expensive facilities, and it introduces the nudge, a gentle push that encourages better choices without removing freedom. Resilience is presented as the ability to recover and adapt when difficulties appear.",
-     "ideas": [
-      "Agency is the ability to make your own decisions and take action.",
-      "Self-efficacy is confidence in your ability to succeed and achieve your goals.",
-      "Structural barriers are obstacles in the environment, such as unsafe neighbourhoods or expensive facilities.",
-      "A nudge is a gentle push that encourages better choices without removing freedom.",
-      "Resilience is the ability to recover and adapt after difficulties."
-     ],
-     "questions": [
+     "id": "writing",
+     "title": "الكتابة (Writing)",
+     "lessons": [
       {
-       "q": "\"Actions can improve health, even if change takes time.\" This belief best shows ............",
-       "options": [
-        "social comparison",
-        "highlight-reel effect",
-        "sedentary behavior",
-        "self-efficacy"
+       "id": "w1",
+       "title": "Paragraph structure",
+       "summary": "A term-1 paragraph is built on one clear main idea, developed by reasons, examples or details, and closed by a sentence that rounds it off. Connectors carry the reader from one step to the next.",
+       "ideas": [
+        "A paragraph has a topic sentence that states the main idea, supporting sentences that develop it, and a concluding sentence.",
+        "Sequencing connectors (to begin with, furthermore, however, in conclusion) show how the sentences fit together.",
+        "Every supporting sentence must serve the main idea; a sentence that does not is off-topic."
        ],
-       "answer": 3,
-       "explain": "Believing that your own actions can produce results is self-efficacy.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "The sentence that states the main idea of a paragraph is called the:",
+         "options": [
+          "supporting sentence",
+          "topic sentence",
+          "concluding sentence",
+          "example sentence"
+         ],
+         "answer": 1,
+         "explain": "The topic sentence announces the main idea that the rest of the paragraph develops.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A supporting sentence should:",
+         "options": [
+          "introduce a new topic",
+          "repeat the topic sentence word for word",
+          "give a reason, example or detail that develops the main idea",
+          "close the paragraph"
+         ],
+         "answer": 2,
+         "explain": "Supporting sentences exist to develop the main idea, not to change the subject.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«In conclusion, healthy choices yield lasting benefits.» In a paragraph this sentence works as:",
+         "options": [
+          "a topic sentence",
+          "a supporting example",
+          "a definition",
+          "a concluding sentence"
+         ],
+         "answer": 3,
+         "explain": "It signals the close and restates the main idea, which is the job of a concluding sentence.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«To begin with, regular training builds physical strength.» The connector shows that the sentence is:",
+         "options": [
+          "the first supporting sentence",
+          "the concluding sentence",
+          "the topic sentence",
+          "off-topic"
+         ],
+         "answer": 0,
+         "explain": "«To begin with» marks the first step of the development that follows the topic sentence.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A sentence in a paragraph that does not serve the main idea should be:",
+         "options": [
+          "kept for length",
+          "removed or rewritten",
+          "moved to the end",
+          "repeated"
+         ],
+         "answer": 1,
+         "explain": "Unity of the paragraph requires every sentence to serve the main idea.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       },
       {
-       "q": "Which situation is a structural barrier?",
-       "options": [
-        "A neighborhood has no safe pavement or affordable sports facility.",
-        "A student chooses not to bring sneakers.",
-        "A teenager prefers reading to football.",
-        "A family reminds a child to sleep earlier."
+       "id": "w2",
+       "title": "The analytical paragraph (150-180 words)",
+       "summary": "The analytical paragraph set in Unit 3 asks the writer to describe a site, explain what it preserves and why it still matters today, and to do it with at least three prepositional phrases of place and time. Description alone is not enough: the paragraph must explain significance.",
+       "ideas": [
+        "The term-1 analytical paragraph asks for an Egyptian historical site: where it is, its historical significance, the memory it preserves, and why it still matters.",
+        "It must use at least three prepositional phrases of place and time (at the foot of, near, in the third century BC).",
+        "Analysis means explaining significance, not only describing the place."
        ],
-       "answer": 0,
-       "explain": "A structural barrier is an obstacle in the environment, not a personal choice or preference.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "The Unit 3 analytical paragraph asks the writer to choose:",
+         "options": [
+          "a foreign museum",
+          "a modern shopping centre",
+          "an Egyptian historical site",
+          "a school building"
+         ],
+         "answer": 2,
+         "explain": "The prompt names an Egyptian historical site and asks about its significance and memory.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The paragraph must explain:",
+         "options": [
+          "only its appearance",
+          "only its ticket price",
+          "only its opening hours",
+          "where the site is, its significance, the memory it preserves, and why it matters today"
+         ],
+         "answer": 3,
+         "explain": "These four elements are the prompt's own requirements.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«At the foot of the plateau» is:",
+         "options": [
+          "a prepositional phrase of place",
+          "a prepositional phrase of time",
+          "a topic sentence",
+          "a concluding sentence"
+         ],
+         "answer": 0,
+         "explain": "It begins with a preposition and answers the question «where?».",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«In the third century BC» is:",
+         "options": [
+          "a prepositional phrase of place",
+          "a prepositional phrase of time",
+          "a cause-and-effect connector",
+          "a concession"
+         ],
+         "answer": 1,
+         "explain": "It answers the question «when?», so it is a phrase of time.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The task requires at least how many prepositional phrases of place and time?",
+         "options": [
+          "One",
+          "Five",
+          "Three",
+          "None"
+         ],
+         "answer": 2,
+         "explain": "The prompt says «at least THREE prepositional phrases of place and time».",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       },
       {
-       "q": "Which example is a nudge?",
-       "options": [
-        "Banning every drink except water.",
-        "Placing free water stations beside school entrances.",
-        "Punishing students who buy snacks.",
-        "Removing all choice from the cafeteria."
+       "id": "w3",
+       "title": "The argumentative paragraph",
+       "summary": "The argumentative paragraphs in Unit 5 ask for a claim, evidence, a concession to the opposing view, and specific connectors: cause-and-effect in the first task, adverbials of degree and frequency in the second.",
+       "ideas": [
+        "An argumentative paragraph states a clear claim, supports it with reasons and evidence, and acknowledges an opposing view before answering it.",
+        "Unit 5 asks for cause-and-effect connectors (because, as a result, therefore) and adverbials of degree and frequency (largely, frequently, to a great extent).",
+        "A concession strengthens the argument because it shows the writer has weighed the other side."
        ],
-       "answer": 1,
-       "explain": "A nudge encourages a better choice without removing freedom, unlike a ban or a punishment.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e4",
-     "title": "Unit 1 - Lesson 4: Understanding Mental Health",
-     "summary": "The lesson deals with mental health and with how evidence about it should be read. It shows that a small or unrepresentative sample weakens a claim, and it links access to counselling to real outcomes for students. Vocabulary includes sedentary, nutritionist and well-being, and the grammar focus is modal verbs of possibility and recommendation.",
-     "ideas": [
-      "A very small or unrepresentative sample weakens a claim based on a school survey.",
-      "Access to counselling matters because students need a realistic opportunity to seek guidance when problems arise.",
-      "Sedentary means inactive: a lifestyle with little physical movement.",
-      "A nutritionist is a health expert who gives advice on diet and nutrition.",
-      "The lesson practises modal verbs of possibility and recommendation."
-     ],
-     "questions": [
-      {
-       "q": "Which factor is most likely to weaken a claim based on a school survey?",
-       "options": [
-        "A clearly described sample",
-        "A question about stress",
-        "A very small or unrepresentative sample",
-        "A table showing percentages"
-       ],
-       "answer": 2,
-       "explain": "A small or unrepresentative sample makes the results unreliable, so the claim is weaker.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "An argumentative paragraph must contain:",
+         "options": [
+          "a story with a moral",
+          "a description of a place",
+          "a list of vocabulary",
+          "a clear claim, support for it, and a response to an opposing view"
+         ],
+         "answer": 3,
+         "explain": "Claim, evidence and concession are what the Unit 5 prompts ask for.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Because», «as a result» and «therefore» are:",
+         "options": [
+          "cause-and-effect connectors",
+          "adverbs of frequency",
+          "prepositional phrases of place",
+          "concluding sentences"
+         ],
+         "answer": 0,
+         "explain": "They link a cause to its result, which the climate-change task requires.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A concession in an argument means:",
+         "options": [
+          "giving up your claim",
+          "acknowledging the opposing view before answering it",
+          "repeating the claim",
+          "adding an example"
+         ],
+         "answer": 1,
+         "explain": "A concession shows fairness and makes the argument stronger, and both Unit 5 tasks ask for one.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«largely», «frequently», «to a great extent» are:",
+         "options": [
+          "connectors of contrast",
+          "prepositional phrases of time",
+          "adverbials of degree and frequency",
+          "topic sentences"
+         ],
+         "answer": 2,
+         "explain": "They express how much or how often, which the second Unit 5 task requires.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The Unit 5 paragraph on climate change asks the writer to argue that:",
+         "options": [
+          "climate change is not real",
+          "individuals can do nothing",
+          "governments alone caused it",
+          "humans are mainly responsible for climate change"
+         ],
+         "answer": 3,
+         "explain": "That is the claim the prompt sets out to argue, with evidence and a concession.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       },
       {
-       "q": "Why might access to counselling affect mental health outcomes?",
-       "options": [
-        "Support is useful only for top-performing students.",
-        "Students cannot manage stress in any other way.",
-        "Counselling removes all academic demands.",
-        "Students need a realistic opportunity to seek guidance when problems arise."
+       "id": "w4",
+       "title": "The analytical essay (150-180 words)",
+       "summary": "The analytical essay in Units 1 and 2 presents a choice between projects and asks for a decision plus an answer to who should be responsible. The Unit 2 version adds «to what extent», which demands a judgment supported across the essay.",
+       "ideas": [
+        "The Unit 1-2 analytical essay asks which of several projects should be chosen and who should be responsible for making it successful.",
+        "«To what extent» questions require a clear judgment, not a list of points.",
+        "The essay must stay within 150-180 words and end with a clear judgment."
        ],
-       "answer": 3,
-       "explain": "What matters is a realistic opportunity to get help when a problem appears.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "The Unit 1-2 analytical essay asks the writer to explain which project should be chosen and:",
+         "options": [
+          "who should be responsible for making it successful",
+          "how much it will cost",
+          "where it will be built",
+          "when it will open"
+         ],
+         "answer": 0,
+         "explain": "Responsibility is the second half of the prompt.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A «To what extent» question requires the writer to:",
+         "options": [
+          "describe both sides only",
+          "make a clear judgment",
+          "list vocabulary",
+          "tell a story"
+         ],
+         "answer": 1,
+         "explain": "«To what extent» asks for a position on a scale, so a judgment is required.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The required length of the essay is:",
+         "options": [
+          "50 words",
+          "300-400 words",
+          "150-180 words",
+          "no limit"
+         ],
+         "answer": 2,
+         "explain": "The prompt states 150-180 words.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The Unit 2 essay asks the writer to discuss personal responsibility as well as:",
+         "options": [
+          "historical sites",
+          "food waste",
+          "museum design",
+          "structural support"
+         ],
+         "answer": 3,
+         "explain": "The prompt sets personal responsibility against structural support.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A clear judgment in an analytical essay should be:",
+         "options": [
+          "supported by reasons and evidence through the essay",
+          "dropped in the last line only",
+          "left out",
+          "repeated in every sentence"
+         ],
+         "answer": 0,
+         "explain": "A judgment is only as strong as the reasoning and evidence that carry it.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       },
       {
-       "q": "A sedentary lifestyle with little physical movement can harm health. The word \"sedentary\" means \"............\".",
-       "options": [
-        "inactive",
-        "energetic",
-        "active",
-        "mindful"
+       "id": "w5",
+       "title": "The discursive essay",
+       "summary": "The discursive essay weighs different views before concluding. In term 1 it appears twice: on social media bringing Egyptian discoveries to the world, and on whether people make better decisions when they slow down and verify information.",
+       "ideas": [
+        "A discursive essay discusses more than one view before reaching a balanced conclusion.",
+        "The Unit 3 task asks for evidence from two sources: media coverage of Egyptian discoveries and the wider effect of social media.",
+        "The Unit 4 review essay asks for examples from two different units and a balanced conclusion."
        ],
-       "answer": 0,
-       "explain": "Sedentary means involving little physical activity, that is, inactive.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e5",
-     "title": "Unit 2 - Lesson 1: Leisure Time",
-     "summary": "The lesson is about leisure and screen time: how people set boundaries, why some games are described as addictive, and what a healthy balance looks like. It returns to neutral versus absolute language, and to the rhetorical question as a persuasive device. Mindful is treated as a key word: attentive and aware of what you are doing.",
-     "ideas": [
-      "Setting screen-time boundaries means deciding on rules such as no phone during meals or before bed.",
-      "A game that creates a very strong need to continue playing is addictive.",
-      "Neutral sentences use hedges (may) and limited quantity (some) rather than absolutes (always, every, only).",
-      "A rhetorical question asks for effect, not for an answer.",
-      "Mindful means attentive and aware of what you are doing."
-     ],
-     "questions": [
-      {
-       "q": "Leila has decided not to use a phone during meals or before bed. These rules are screen-time ............",
-       "options": [
-        "rehearsals",
-        "boundaries",
-        "comparisons",
-        "achievements"
-       ],
-       "answer": 1,
-       "explain": "Boundaries are limits a person sets on an activity, here screen time.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "A discursive essay:",
+         "options": [
+          "argues one side only",
+          "discusses more than one view before reaching a conclusion",
+          "describes a process",
+          "tells a story"
+         ],
+         "answer": 1,
+         "explain": "«Discursive» means the essay moves through more than one position before concluding.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The Unit 3 discursive essay is about:",
+         "options": [
+          "food waste in schools",
+          "a review of an app",
+          "how social media is bringing Egyptian discoveries to the world",
+          "climate change"
+         ],
+         "answer": 2,
+         "explain": "That is the topic the prompt names.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The Unit 4 discursive essay asks for examples from:",
+         "options": [
+          "Unit 1 only",
+          "no units",
+          "the novel only",
+          "Unit 3 and Unit 4"
+         ],
+         "answer": 3,
+         "explain": "The prompt requires historical/media examples from Unit 3 and consumer examples from Unit 4.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A balanced conclusion:",
+         "options": [
+          "weighs the views discussed and states a position",
+          "repeats the introduction",
+          "introduces a new topic",
+          "lists vocabulary"
+         ],
+         "answer": 0,
+         "explain": "Balance means the conclusion reflects what was discussed and still reaches a position.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       },
       {
-       "q": "A game that creates a very strong need to continue playing may be described as ............",
-       "options": [
-        "mindful",
-        "fulfilling",
-        "addictive",
-        "authentic"
+       "id": "w6",
+       "title": "The formal report",
+       "summary": "The formal report in Unit 4 has a fixed shape: two causes, two realistic recommendations and a conclusion, in a formal impersonal tone, with at least one example of fronting.",
+       "ideas": [
+        "The Unit 4 formal report is about food waste in the school, home or community.",
+        "It must identify two main causes, give two realistic recommendations, and end with a clear conclusion.",
+        "It must use at least one example of fronting."
        ],
-       "answer": 2,
-       "explain": "Addictive describes something that creates a strong need to keep doing it.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "questions": [
+        {
+         "q": "The Unit 4 formal report must identify:",
+         "options": [
+          "one cause only",
+          "two main causes and give two realistic recommendations",
+          "five causes and no recommendations",
+          "a single opinion"
+         ],
+         "answer": 1,
+         "explain": "Two causes and two recommendations are the prompt's requirements.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Fronting» means:",
+         "options": [
+          "adding a title",
+          "writing a conclusion",
+          "moving an element to the front of the sentence for emphasis",
+          "using a quotation"
+         ],
+         "answer": 2,
+         "explain": "Fronting places a phrase at the start of the sentence to give it weight.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The tone of a formal report should be:",
+         "options": [
+          "chatty and personal",
+          "poetic",
+          "comic",
+          "formal and impersonal"
+         ],
+         "answer": 3,
+         "explain": "A report addresses the reader impersonally and avoids colloquial language.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A formal report ends with:",
+         "options": [
+          "a clear conclusion",
+          "a new question",
+          "a list of names",
+          "a joke"
+         ],
+         "answer": 0,
+         "explain": "The prompt asks for a clear conclusion after the recommendations.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       },
       {
-       "q": "Which sentence is the most neutral?",
-       "options": [
-        "Screens always destroy teenagers' social lives.",
-        "Every young person must completely avoid gaming for good.",
-        "Only irresponsible students spend time online chatting carelessly.",
-        "A teenager may benefit from setting regular screen breaks."
-       ],
-       "answer": 3,
-       "explain": "The neutral sentence uses may and a limited subject instead of absolute claims.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e6",
-     "title": "Unit 2 - Lesson 2: Creative Arts as Leisure Activities",
-     "summary": "The lesson explores creative arts as leisure: chess, music, drawing and performance. Vocabulary includes being absorbed in an activity, a rehearsal before a public performance, and authentic as genuine and true to its source. Cognitive flexibility, the ability to adjust your approach when circumstances change, is a central idea. Grammar work covers verbs followed by gerunds, as in enjoy creating.",
-     "ideas": [
-      "Being completely absorbed in an activity means giving it all your attention.",
-      "A rehearsal is a practice session held before a public performance.",
-      "Authentic means genuine and true to its original character or source.",
-      "Cognitive flexibility is the ability to adjust ideas and approaches when circumstances change.",
-      "Grammar focus: verbs followed by gerunds, as in enjoy creating."
-     ],
-     "video": {
-      "title": "🔥 انجليزي البكالوريا الصف الثاني الثانوي 2027 | Unit 2 - Lesson 2 |  Reading  Writing",
-      "channel": "مستر عصام عبدالهادي",
-      "url": "https://www.youtube.com/watch?v=sC71j_fSAcg"
-     },
-     "questions": [
-      {
-       "q": "Ali has become completely absorbed in chess. This means Ali ............",
-       "options": [
-        "is giving all his attention to chess",
-        "is ignoring chess to focus on tennis",
-        "is forced to play chess",
-        "rarely plays chess"
-       ],
-       "answer": 0,
-       "explain": "Absorbed means fully engaged, giving all your attention to the activity.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "A practice session held before a public performance is called a ............",
-       "options": [
-        "boundary",
-        "rehearsal",
-        "pedal stroke",
-        "comparison"
-       ],
-       "answer": 1,
-       "explain": "A rehearsal is the practice held before a public performance.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "The restaurant is known for its authentic Egyptian dishes, prepared from recipes that have been used by the same family for generations. Which meaning best matches \"authentic\" as used here?",
-       "options": [
-        "modern and changed to suit current popular tastes",
-        "unusual and difficult for most people to recognize",
-        "genuine and true to its original character or source",
-        "valuable mainly because it is expensive or difficult to find"
-       ],
-       "answer": 2,
-       "explain": "Authentic here means genuine and faithful to its original source, which fits recipes kept in one family.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e7",
-     "title": "Unit 2 - Lesson 3: Sport and Physical Activity as Leisure",
-     "summary": "The lesson treats sport and physical activity as leisure rather than competition alone. It works on access as the opportunity or right to use something, and on flow, the state of losing track of time in an activity that challenges you but stays within your ability. Word formation is practised across the family of a word, from significance to participation to compete.",
-     "ideas": [
-      "Access means the opportunity or right to use something.",
-      "Flow is the state of losing track of time while doing something challenging that you feel capable of.",
-      "Regular physical activity supports both physical health and mental balance.",
-      "The lesson practises word formation from the same family (significance, participation, compete)."
-     ],
-     "questions": [
-      {
-       "q": "\"Many people now have access to computers and the internet.\" What does \"access\" mean in this context?",
-       "options": [
-        "the responsibility for taking care of something",
-        "the ability to repair or improve something",
-        "the ownership or possession of something",
-        "the opportunity or right to use something"
-       ],
-       "answer": 3,
-       "explain": "Access means having the opportunity or right to use something, not owning it.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "A teenager loses track of time while painting, feels challenged but capable, and wants to continue. This state is best described as ............",
-       "options": [
-        "flow",
-        "withdrawal",
-        "bias",
-        "sedentary behavior"
-       ],
-       "answer": 0,
-       "explain": "Flow is losing track of time in an activity that is challenging yet within your ability.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "A teenager who spends most of the day sitting and does very little exercise is described as ............",
-       "options": [
-        "flexible",
-        "inactive",
-        "fulfilling",
-        "competitive"
-       ],
-       "answer": 1,
-       "explain": "Sitting most of the day with very little exercise is an inactive lifestyle.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e8",
-     "title": "Unit 2 - Lesson 4: Not Exactly a Relaxing Day",
-     "summary": "The lesson centres on a narrative text about a day that turns out not to be relaxing. Vocabulary work covers wore on as time passing gradually and a pedal stroke as one push of a pedal. It also asks which features suit a diary entry, where personal reflection matters, as against a report or a set of instructions.",
-     "ideas": [
-      "In the phrase \"as the morning wore on\", wore on means passed gradually.",
-      "A pedal stroke is a single push of a bicycle pedal.",
-      "A diary entry about a difficult day suits personal reflection on feelings and events.",
-      "An analytical essay states a position and supports it with reasons and evidence."
-     ],
-     "questions": [
-      {
-       "q": "In the phrase \"as the morning wore on\", the words \"wore on\" mean ............",
-       "options": [
-        "became more enjoyable",
-        "ended suddenly",
-        "passed gradually",
-        "shone brightly"
-       ],
-       "answer": 2,
-       "explain": "Wore on means time passed gradually, often slowly or wearily.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "With each pedal stroke, Hady pushed the bicycle farther up the hill. A \"pedal stroke\" means ............",
-       "options": [
-        "a sudden turn of the bicycle",
-        "a quick use of the bicycle",
-        "a complete journey made on a bicycle",
-        "a single push of a bicycle pedal"
-       ],
-       "answer": 3,
-       "explain": "A stroke here is one complete push of the pedal.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which feature is most appropriate in a diary entry about a difficult leisure day?",
-       "options": [
-        "A personal reflection on what happened and how you felt",
-        "A list of sources and references",
-        "Instructions written in the imperative",
-        "Only factual information without feelings"
-       ],
-       "answer": 0,
-       "explain": "A diary entry records personal experience and reflection, including feelings.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e9",
-     "title": "Unit 3 - Lesson 1: Sites of Memory",
-     "summary": "The lesson is about places that carry historical meaning, such as Karnak and other sites of memory. It builds the vocabulary for describing them: massive and its opposite tiny, ancient, impressive. Grammar work covers prepositional phrases of time, choosing in, on, during and for correctly with periods, dates and durations.",
-     "ideas": [
-      "A site of memory is a place that carries historical significance and collective memory.",
-      "Massive means very large; its antonym is tiny.",
-      "Prepositional phrases of time: in, on, during, for - each used with the right kind of time expression.",
-      "The lesson practises describing historical places accurately and objectively."
-     ],
-     "questions": [
-      {
-       "q": "A historical place that preserves collective memory and carries meaning for a community is called a ............",
-       "options": [
-        "digital archive",
-        "site of memory",
-        "viral claim",
-        "news report"
-       ],
-       "answer": 1,
-       "explain": "A site of memory is a place that preserves collective memory and historical meaning.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "The columns in the Hypostyle Hall are massive. What is the antonym of \"massive\"?",
-       "options": [
-        "enormous",
-        "impressive",
-        "tiny",
-        "ancient"
-       ],
-       "answer": 2,
-       "explain": "Massive means very large, so its opposite is tiny.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which sentence uses a prepositional phrase of time correctly?",
-       "options": [
-        "Karnak Temple changed at the New Kingdom.",
-        "Karnak Temple changed on the New Kingdom.",
-        "Karnak Temple changed along the New Kingdom.",
-        "Karnak Temple changed during the New Kingdom."
-       ],
-       "answer": 3,
-       "explain": "During is used with a period of time such as an era; at and on do not fit a historical period here.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e10",
-     "title": "Unit 3 - Lesson 2: The Museum as a Storyteller",
-     "summary": "The lesson looks at museums as storytellers: who selects the objects, how they are arranged, and what the arrangement says. Vocabulary includes curator, chronological order, multilingual, colossal and interactive. It also practises discourse markers, distinguishing On the other hand for an opposite view from In my opinion, In conclusion and For example.",
-     "ideas": [
-      "A curator is a person responsible for selecting and presenting a collection.",
-      "Objects arranged in the order in which events happened are displayed in chronological order.",
-      "Multilingual describes something available in several different languages.",
-      "On the other hand introduces an opposite perspective; in my opinion, in conclusion and for example have other functions."
-     ],
-     "questions": [
-      {
-       "q": "A person responsible for selecting and presenting objects in a museum collection is a ............",
-       "options": [
-        "curator",
-        "representative",
-        "journalist",
-        "visitor"
-       ],
-       "answer": 0,
-       "explain": "The curator selects and presents the collection.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Objects arranged according to the order in which events happened are displayed in ............ order.",
-       "options": [
-        "selective",
-        "chronological",
-        "remarkable",
-        "accessible"
-       ],
-       "answer": 1,
-       "explain": "Chronological order follows the order in which events happened.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which word describes something that is available in several different languages?",
-       "options": [
-        "colossal",
-        "interactive",
-        "multilingual",
-        "breathtaking"
-       ],
-       "answer": 2,
-       "explain": "Multilingual means available in several languages.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which expression is most suitable for introducing an opposite perspective?",
-       "options": [
-        "In my opinion,",
-        "In conclusion,",
-        "For example,",
-        "On the other hand,"
-       ],
-       "answer": 3,
-       "explain": "On the other hand introduces a contrasting or opposite viewpoint.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e11",
-     "title": "Unit 3 - Lesson 3: The Viral Past",
-     "summary": "The lesson deals with history that spreads online, often before it is checked. It introduces viral claims, verification, and words such as significant, trivial, remarkable and accurate. The aim is to judge a historical claim by its evidence rather than by how widely it is shared.",
-     "ideas": [
-      "A viral claim is a statement that spreads quickly online, often before being verified.",
-      "Significant means great or important enough to be noticed.",
-      "Trivial means not serious or important.",
-      "A claim is a statement that something is true, which still needs evidence."
-     ],
-     "video": {
-      "title": "شرح وحل Unit 3 Lesson 3 كامل | انجليزي تانية بكالوريا 2027 | مستر عبدالرحمن عادل",
-      "channel": "Abdulrhman Adel",
-      "url": "https://www.youtube.com/watch?v=i-52RX5s9bc"
-     },
-     "questions": [
-      {
-       "q": "Statements that spread rapidly online before being verified are best described as ............",
-       "options": [
-        "viral claims",
-        "verified and scientifically checked facts",
-        "formal job applications",
-        "official museum records"
-       ],
-       "answer": 0,
-       "explain": "A viral claim spreads quickly online, often before verification.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "The new exhibition was a significant addition to the museum. What does \"significant\" mean here?",
-       "options": [
-        "small and unimportant",
-        "great or important enough to be noticed",
-        "secret and hidden from view",
-        "temporary and lasting for a short time"
-       ],
-       "answer": 1,
-       "explain": "Significant means important enough to be noticed.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "The word \"trivial\" in \"The dispute was a trivial matter\" means ............",
-       "options": [
-        "the dispute was crucial",
-        "the dispute was serious",
-        "the dispute was not serious or important",
-        "the dispute was influential"
-       ],
-       "answer": 2,
-       "explain": "Trivial means of little importance, that is, not serious.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e12",
-     "title": "Unit 3 - Lesson 4: Social Media and Historical Events",
-     "summary": "The lesson connects social media with historical events and discoveries. Vocabulary covers submerged, documentation, excavation, accuracy and tradition, with photographs, maps and notes presented as documentation of a find. It asks how a discovery becomes public knowledge, and how evidence should be weighed when a story spreads online.",
-     "ideas": [
-      "Submerged means covered or hidden under water.",
-      "Documentation is the evidence provided by records, photographs, maps and notes.",
-      "An excavation is the work of digging up buried remains.",
-      "Accurate and remarkable describe reliable, notable findings."
-     ],
-     "questions": [
-      {
-       "q": "Heavy rainfall caused the lower stones to be submerged. \"Submerged\" means ............",
-       "options": [
-        "parked safely on high ground",
-        "washed and polished until bright",
-        "towed away by local authorities",
-        "covered or hidden under water"
-       ],
-       "answer": 3,
-       "explain": "Submerged means covered or hidden under water.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Photographs, maps, and notes provide ............ of discoveries.",
-       "options": [
-        "documentation",
-        "accuracy",
-        "excavation",
-        "tradition"
-       ],
-       "answer": 0,
-       "explain": "Such records are documentation, the evidence of a discovery.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Workers started a/an ............ after buried stones were found near the site.",
-       "options": [
-        "documentation",
-        "excavation",
-        "accuracy",
-        "tradition"
-       ],
-       "answer": 1,
-       "explain": "An excavation is the digging work that follows the discovery of buried remains.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e13",
-     "title": "Unit 4 - Lesson 1: Food Waste",
-     "summary": "The lesson takes food waste as its topic and uses a formal report as its model text. Vocabulary includes leftover food, storage and consumption, with significantly meaning in an important or noticeable way. Grammar work is on fronting, moving a phrase to the start of the sentence for emphasis, as in As a result of poor storage, bread goes bad quickly. Generosity appears as the quality of being kind and willing to give.",
-     "ideas": [
-      "Leftover food is food that remains after a meal and is often thrown away.",
-      "Significantly means in an important or noticeable way.",
-      "Fronting places a phrase at the start of a sentence to emphasise it, as in \"As a result of poor storage, bread goes bad quickly\".",
-      "Generosity is being kind and willing to give time or things to others."
-     ],
-     "video": {
-      "title": "شرح وحل Unit 4 Lesson 1 كامل | انجليزي تانية بكالوريا 2027 | مستر عبدالرحمن عادل",
-      "channel": "Abdulrhman Adel",
-      "url": "https://www.youtube.com/watch?v=M5ZhfZ1RDnQ"
-     },
-     "questions": [
-      {
-       "q": "Food that remains after a meal and is often thrown away is called ............",
-       "options": [
-        "storage",
-        "brand loyalty",
-        "leftover food",
-        "digital data"
-       ],
-       "answer": 2,
-       "explain": "Leftover food is what remains after a meal.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "In the formal report, \"significantly\" most nearly means ............",
-       "options": [
-        "without any change",
-        "in a confusing way",
-        "only for a short time",
-        "in an important or noticeable way"
-       ],
-       "answer": 3,
-       "explain": "Significantly means to an important or noticeable degree.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which sentence uses fronting correctly to emphasize a cause?",
-       "options": [
-        "As a result of poor storage, bread goes bad quickly.",
-        "Bread goes bad quickly as a result of poor storage.",
-        "As a result poor storage, bread goes bad quickly.",
-        "Bread as a result of poor storage goes bad quickly."
-       ],
-       "answer": 0,
-       "explain": "Fronting moves the cause phrase to the beginning of the sentence, followed by a comma.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Ahmed's generosity was clear when he gave up several free afternoons to help. Generosity means ............",
-       "options": [
-        "being patient when a task is slow",
-        "being kind and willing to give to others",
-        "being willing to follow instructions",
-        "being confident when making decisions"
-       ],
-       "answer": 1,
-       "explain": "Generosity is the quality of being kind and willing to give.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e14",
-     "title": "Unit 4 - Lesson 2: Beyond the Brand",
-     "summary": "The lesson asks what a brand actually is beyond its logo. It introduces brand loyalty, the repeated buying of a brand because of an emotional or personal connection, and works on explaining meaning in context. The central idea is that a brand connects products with feelings, values and trust, not just a visual mark.",
-     "ideas": [
-      "Brand loyalty is repeatedly buying the same brand because of a connection with it.",
-      "\"A brand is more than a logo\" means a brand connects products with feelings, values and trust.",
-      "The lesson practises explaining meaning in context and identifying the writer's point."
-     ],
-     "questions": [
-      {
-       "q": "A customer repeatedly buys the same brand because its logo is connected with happy memories. This is ............",
-       "options": [
-        "excavation",
-        "documentation",
-        "brand loyalty",
-        "conservation"
-       ],
-       "answer": 2,
-       "explain": "Repeated buying of the same brand because of an emotional connection is brand loyalty.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "\"A brand is more than a logo.\" This means it ............",
-       "options": [
-        "guarantees that every product is perfect",
-        "always makes a product cheaper",
-        "prevents consumers from comparing prices",
-        "connects products with feelings, values and trust"
-       ],
-       "answer": 3,
-       "explain": "The statement means a brand carries feelings, values and trust beyond a visual mark.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e15",
-     "title": "Unit 4 - Lesson 3: Digital Consumption",
-     "summary": "The lesson deals with digital consumption: apps, notifications, scrolling and attention. Vocabulary includes scroll, app, notification, concentration and access. It also works on the structure of a balanced review, which states strengths and limitations before reaching a conclusion, instead of praising or condemning outright.",
-     "ideas": [
-      "To scroll is to move through content on a screen, often for a long time.",
-      "An app is a program used on a phone or device for a specific purpose.",
-      "A balanced review states both strengths and limitations before reaching a conclusion.",
-      "The lesson practises vocabulary of notifications, concentration and access."
-     ],
-     "questions": [
-      {
-       "q": "Don't ............ for hours before sleeping. It may affect your rest.",
-       "options": [
-        "scroll",
-        "access",
-        "notify",
-        "concentrate"
-       ],
-       "answer": 0,
-       "explain": "Scroll means moving through on-screen content for a long time, which fits the sentence.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "I use a fitness ............ to count my steps every day.",
-       "options": [
-        "notification",
-        "app",
-        "concentration",
-        "access"
-       ],
-       "answer": 1,
-       "explain": "An app is the program that performs the counting.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which conclusion is most suitable for a balanced review?",
-       "options": [
-        "It is perfect in every way and has no weaknesses.",
-        "It is completely useless and should be deleted.",
-        "Although it's useful, it has some limitations that affect daily use.",
-        "Everyone must install it immediately."
-       ],
-       "answer": 2,
-       "explain": "A balanced review acknowledges both the usefulness and the limitations.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e16",
-     "title": "Unit 4 - Lesson 4: Black Friday and Sales Culture",
-     "summary": "The lesson examines sales culture through Black Friday: how urgency and the fear of missing out are used to push a purchase. It also practises the present perfect, has or have plus the past participle, with correct agreement between singular and plural subjects. The aim is to read an offer critically and to write accurate sentences about what has happened.",
-     "ideas": [
-      "The present perfect is formed with has or have plus the past participle: He has written a report.",
-      "Singular subjects take has; plural subjects take have.",
-      "Urgency and loss aversion are persuasive techniques used in sales messages.",
-      "The lesson practises identifying persuasive language and writing accurate sentences."
-     ],
-     "questions": [
-      {
-       "q": "Which sentence is grammatically correct?",
-       "options": [
-        "He has write a report for the class.",
-        "He have written a report for the class.",
-        "He has writing a report for the class.",
-        "He has written a report for the class."
-       ],
-       "answer": 3,
-       "explain": "The present perfect is has or have plus the past participle, so: He has written.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which sentence is grammatically correct?",
-       "options": [
-        "The local library has reopened this week.",
-        "The local library have reopened this week.",
-        "The local library has reopen this week.",
-        "The local library have reopening this week."
-       ],
-       "answer": 0,
-       "explain": "A singular subject (the library) takes has plus the past participle reopened.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "\"Only two left - sale ends in three minutes!\" mainly attempts to create ............",
-       "options": [
-        "accuracy and patience",
-        "urgency and loss aversion",
-        "chronological order",
-        "conservation awareness"
-       ],
-       "answer": 1,
-       "explain": "The wording presses the reader with time pressure and the fear of missing out.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e17",
-     "title": "Unit 5 - Lesson 1: The Climate Crisis",
-     "summary": "The lesson introduces the climate crisis and its vocabulary: greenhouse gases, emissions, biodiversity, consensus and sustainability. It shows biodiversity as the variety of plant and animal life in an area and consensus as general agreement in a group. Grammar work covers connectors, distinguishing due to, which is followed by a noun phrase, from because and since, which introduce a clause.",
-     "ideas": [
-      "Biodiversity is the variety of plant and animal life in an area.",
-      "Consensus is a general agreement among a group of people.",
-      "Due to is followed by a noun phrase, while because and since are followed by a clause.",
-      "Greenhouse gases trap heat, which drives the climate crisis."
-     ],
-     "questions": [
-      {
-       "q": "The variety of plant and animal life in an area is called ...........",
-       "options": [
-        "intensity",
-        "fraction",
-        "biodiversity",
-        "consensus"
-       ],
-       "answer": 2,
-       "explain": "Biodiversity is the variety of plant and animal life in a given area.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "A general agreement among a group of people is a ............",
-       "options": [
-        "hurricane",
-        "fraction",
-        "bleaching",
-        "consensus"
-       ],
-       "answer": 3,
-       "explain": "Consensus means general agreement within a group.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which connector is followed by a noun phrase?",
-       "options": [
-        "due to",
-        "because",
-        "since",
-        "therefore"
-       ],
-       "answer": 0,
-       "explain": "Due to is followed by a noun phrase; because and since introduce a clause.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e18",
-     "title": "Unit 5 - Lesson 2: Renewable Energy - Powering a Sustainable Future",
-     "summary": "The lesson covers renewable energy: solar, wind, hydro and geothermal, set against fossil fuels, coal and natural gas. Wind turbines harness the kinetic energy of the moving air, and geothermal energy comes from the Earth's heat. Modal verbs are practised for function, with should for a recommendation and might for a weak possibility.",
-     "ideas": [
-      "Wind turbines harness the kinetic energy of wind.",
-      "Geothermal energy uses the Earth's heat.",
-      "Renewable sources such as solar, wind, hydro and geothermal replace fossil fuels, coal and natural gas.",
-      "Should gives a recommendation; might shows a weak possibility."
-     ],
-     "questions": [
-      {
-       "q": "Wind turbines harness the ............ energy of wind.",
-       "options": [
-        "chemical",
-        "kinetic",
-        "nuclear",
-        "stored"
-       ],
-       "answer": 1,
-       "explain": "The moving air carries kinetic energy, which the turbines convert.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which source uses the Earth's heat?",
-       "options": [
-        "hydro",
-        "solar",
-        "geothermal",
-        "wind"
-       ],
-       "answer": 2,
-       "explain": "Geothermal energy comes from the heat of the Earth.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which modal best gives a recommendation?",
-       "options": [
-        "might",
-        "could",
-        "can",
-        "should"
-       ],
-       "answer": 3,
-       "explain": "Should is used to give advice or a recommendation.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which modal completes the sentence to show a weak possibility? \"It ............ rain later, but the sky is clear now.\"",
-       "options": [
-        "might",
-        "must",
-        "should",
-        "ought to"
-       ],
-       "answer": 0,
-       "explain": "Might expresses a weak possibility, unlike must or should.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e19",
-     "title": "Unit 5 - Lesson 3: Greening Projects in Egypt",
-     "summary": "The lesson looks at greening projects in Egypt and at the language used to describe them. Vocabulary includes initiative, emissions, recycling and sustainability, the ability to meet present needs without harming future generations. It also trains adverbs, separating frequency words such as regularly from degree words such as significantly.",
-     "ideas": [
-      "An initiative is a plan or programme introduced to achieve a specific goal.",
-      "Recycling is converting waste materials into new, reusable products.",
-      "Sustainability is the ability to meet present needs without harming future generations.",
-      "Adverbs of frequency such as regularly answer the question how often.",
-      "Degree adverbs such as significantly answer the question to what extent."
-     ],
-     "questions": [
-      {
-       "q": "A plan or programme introduced to achieve a specific goal is an ............",
-       "options": [
-        "emission",
-        "initiative",
-        "frequency",
-        "argument"
-       ],
-       "answer": 1,
-       "explain": "An initiative is a plan or programme launched to achieve a goal.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Converting waste materials into new, reusable products is ...........",
-       "options": [
-        "bleaching",
-        "consumption",
-        "recycling",
-        "extraction"
-       ],
-       "answer": 2,
-       "explain": "Recycling turns waste into new reusable products.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "The ability to meet present needs without harming future generations is ............",
-       "options": [
-        "urgency",
-        "intensity",
-        "loyalty",
-        "sustainability"
-       ],
-       "answer": 3,
-       "explain": "Sustainability is meeting present needs without compromising future generations.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "\"Regularly\" mainly shows ............",
-       "options": [
-        "frequency",
-        "cause",
-        "contrast",
-        "result"
-       ],
-       "answer": 0,
-       "explain": "Regularly answers how often, so it shows frequency.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e20",
-     "title": "Unit 5 - Lesson 4: Individual and Collective Actions",
-     "summary": "The lesson connects individual habits with collective action on the environment. Vocabulary includes participation, innovation, determination and communication, and eco-activism is presented as organised action such as a community recycling campaign. The argument is that young environmental leaders create change through innovation combined with community work, not through isolation.",
-     "ideas": [
-      "Participation is taking part in an activity or effort.",
-      "Eco-activism means organised action to protect the environment, such as running a community recycling campaign.",
-      "Young environmental leaders create change through innovation and community action.",
-      "The lesson links individual habits with collective responsibility."
-     ],
-     "questions": [
-      {
-       "q": "Taking part in an activity or effort with others is ............",
-       "options": [
-        "determination",
-        "participation",
-        "communication",
-        "innovation"
-       ],
-       "answer": 1,
-       "explain": "Participation is taking part in an activity or effort.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which action best represents eco-activism?",
-       "options": [
-        "ignoring local waste problems",
-        "increasing unnecessary consumption",
-        "organizing a community recycling campaign",
-        "avoiding all teamwork"
-       ],
-       "answer": 2,
-       "explain": "Eco-activism is organised action to protect the environment, such as a community recycling campaign.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Young environmental leaders can create change through ............",
-       "options": [
-        "silence and isolation",
-        "waste and overconsumption",
-        "avoiding evidence",
-        "innovation and community action"
-       ],
-       "answer": 3,
-       "explain": "The lesson presents innovation combined with community action as the route to change.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e21",
-     "title": "Story: The Lost World — Chapter 1: A Dream of Adventure",
-     "summary": "The novel opens with Malone, a young journalist, who is unhappy with routine reporting. Gladys's words about courage push him to ask Mr McArdle for a dangerous assignment. To reach Professor Challenger he pretends to be a science student, and the chapter closes on a warning and an unsettling first meeting.",
-     "ideas": [
-      "Malone wants a dangerous assignment because he wants a real challenge, not a quiet job.",
-      "Gladys's idea of courage pushes him to prove himself by seeking danger.",
-      "He writes to Professor Challenger pretending to understand his scientific work, in order to get an interview.",
-      "Mrs Challenger's warning and Challenger's first appearance at the end of Part 1 build suspense."
-     ],
-     "video": {
-      "title": "الفصل الاول  تانية بكالوريا نص كتاب  المدرسة The lost world 2027",
-      "channel": "",
-      "url": "https://www.youtube.com/watch?v=Grxc12HgXhY"
-     },
-     "questions": [
-      {
-       "q": "Malone asks Mr McArdle for a dangerous assignment mainly because he wants:",
-       "options": [
-        "a real challenge",
-        "a quiet job",
-        "to avoid reporting",
-        "to study zoology"
-       ],
-       "answer": 0,
-       "explain": "The chapter shows Malone rejecting routine work and asking for danger; the assessment item asks exactly this.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Malone writes to Professor Challenger as if he understands Challenger's scientific work in order to:",
-       "options": [
-        "mock his ideas",
-        "get an interview with him",
-        "apply for a teaching job",
-        "warn him about a danger"
-       ],
-       "answer": 1,
-       "explain": "The letter is a way in: Malone pretends in order to obtain the interview.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Mrs Challenger's warning and Challenger's first appearance at the end of Part 1 create:",
-       "options": [
-        "a comic ending",
-        "a summary of the plot",
-        "suspense about what Malone is about to face",
-        "a description of the weather"
-       ],
-       "answer": 2,
-       "explain": "The warning and the first appearance are placed at the end of the part to build suspense.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Which detail shows that Malone is willing to take risks?",
-       "options": [
-        "He reads a book about zoology",
-        "He visits his friends",
-        "He writes about the weather",
-        "He asks McArdle for a dangerous assignment"
-       ],
-       "answer": 3,
-       "explain": "Asking for danger rather than a safe job is the clearest sign of his readiness to take risks.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Gladys's idea of courage changes Malone's plans for his future because it makes him want to:",
-       "options": [
-        "seek a dangerous assignment to prove himself",
-        "give up journalism and leave London",
-        "stay at home and avoid all risk",
-        "study zoology instead of reporting"
-       ],
-       "answer": 0,
-       "explain": "The assessment asks how Gladys's idea of courage changes Malone's plans: it is her view of courage that drives him to ask McArdle for a dangerous assignment.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e22",
-     "title": "Story: The Lost World — Chapter 2: Professor Challenger's Secret",
-     "summary": "Challenger's violent temper nearly ends the interview, but he invites Malone back and shows him Maple White's sketchbook, a damaged photograph and a wing fragment. He argues that prehistoric animals could survive on an isolated plateau and refuses to reveal the exact location. Malone's scepticism gives way to growing belief.",
-     "ideas": [
-      "Challenger's evidence is a sketchbook, a damaged photograph and a wing fragment.",
-      "His theory: prehistoric animals survive on an isolated plateau.",
-      "After their fight Challenger invites Malone back to show him the evidence.",
-      "The evidence is stronger together than any single piece alone, and Malone moves from scepticism to growing belief."
-     ],
-     "questions": [
-      {
-       "q": "Challenger's evidence includes a sketchbook, a damaged photograph and:",
-       "options": [
-        "a map of Africa",
-        "a wing fragment",
-        "a dinosaur bone",
-        "a letter from Gladys"
-       ],
-       "answer": 1,
-       "explain": "These are the three pieces of evidence the chapter and the assessment name.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Challenger's theory is that prehistoric animals could survive on:",
-       "options": [
-        "a deep ocean trench",
-        "a cave near London",
-        "an isolated plateau",
-        "a desert in Egypt"
-       ],
-       "answer": 2,
-       "explain": "The plateau's isolation is the core of his explanation.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Why does Challenger invite Malone back into the house after their fight?",
-       "options": [
-        "To apologise for the fight",
-        "To offer him a job",
-        "To ask him to leave the country",
-        "To show him the evidence that supports his claim"
-       ],
-       "answer": 3,
-       "explain": "The invitation leads directly to the sketchbook, the photograph and the wing fragment.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "The pieces of evidence are more convincing together than any one alone because:",
-       "options": [
-        "each piece supports the others",
-        "each piece is signed",
-        "they are all photographs",
-        "they come from Gladys"
-       ],
-       "answer": 0,
-       "explain": "The assessment asks this directly: the strength lies in how the pieces corroborate one another.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Malone's attitude during the chapter moves from:",
-       "options": [
-        "belief to complete disbelief",
-        "scepticism to growing belief",
-        "anger to revenge",
-        "fear to boredom"
-       ],
-       "answer": 1,
-       "explain": "The chapter traces exactly this change in Malone.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e23",
-     "title": "Story: The Lost World — Chapter 3",
-     "summary": "A public dispute with Professor Summerlee leads to an expedition to test Challenger's claims. Malone and Lord John Roxton join, and the team is made up of four very different men. Challenger keeps control of the route: he sends a blank sheet of paper and then appears in Manaos himself.",
-     "ideas": [
-      "Professor Summerlee agrees to test Challenger's claims in person because he is a sceptical scientist who wants to verify them himself.",
-      "The expedition brings together Challenger, Summerlee, Lord John Roxton and Malone.",
-      "Challenger sends a blank sheet of paper and then appears in Manaos himself, keeping the arrangements in his own hands.",
-      "The contrast between Challenger and Summerlee is a contrast between a bold, aggressive believer and a cautious sceptic."
-     ],
-     "questions": [
-      {
-       "q": "Professor Summerlee agrees to test Challenger's claims in person because he:",
-       "options": [
-        "believes Challenger completely",
-        "wants the prize money",
-        "is a sceptic who wants to verify the claims himself",
-        "was ordered to go by the government"
-       ],
-       "answer": 2,
-       "explain": "Summerlee's role in the novel is the sceptic who demands proof.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "The members of the expedition are:",
-       "options": [
-        "Challenger and Malone only",
-        "Summerlee, Gladys and Malone",
-        "Roxton, McArdle and Gladys",
-        "Challenger, Summerlee, Roxton and Malone"
-       ],
-       "answer": 3,
-       "explain": "These four make up the team that leaves for South America.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Challenger sends a blank sheet of paper and then appears in Manaos himself. This shows that he:",
-       "options": [
-        "keeps the arrangements in his own hands and reveals them only in person",
-        "has forgotten the address",
-        "wants to cancel the journey",
-        "cannot write"
-       ],
-       "answer": 0,
-       "explain": "The blank sheet and the personal appearance keep the route and the timing under his control.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "The contrast between Challenger and Summerlee is mainly a contrast between:",
-       "options": [
-        "two young journalists",
-        "a bold, aggressive believer and a cautious sceptic",
-        "two hunters",
-        "a scientist and a journalist"
-       ],
-       "answer": 1,
-       "explain": "The assessment asks readers to analyse how their different personalities might affect the expedition.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Malone's final conversation with Gladys before leaving England shows:",
-       "options": [
-        "that he has given up the journey",
-        "that Gladys joins the expedition",
-        "a change in his motivation",
-        "that he no longer wants adventure"
-       ],
-       "answer": 2,
-       "explain": "The chapter marks a shift in why Malone is going, not a decision to stay.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e24",
-     "title": "Story: The Lost World — Chapter 4: Into the Unknown",
-     "summary": "The journey leaves the ship behind: canoe, then foot, then a climb to the plateau across a tree used as a bridge. Once the explorers are across, Gomez destroys the bridge and they are cut off. Zambo's loyalty stands against Gomez's betrayal.",
-     "ideas": [
-      "The explorers leave the Esmeralda and continue by canoe and later on foot.",
-      "They reach the plateau by using a tree on a rock tower as a bridge.",
-      "Gomez destroys the tree bridge, so the explorers are trapped with no way back.",
-      "Zambo and Gomez are set against each other as loyalty against betrayal."
-     ],
-     "questions": [
-      {
-       "q": "The explorers leave the Esmeralda and continue:",
-       "options": [
-        "by train",
-        "by plane",
-        "by ship all the way",
-        "by canoe and later on foot"
-       ],
-       "answer": 3,
-       "explain": "The chapter moves the expedition from the ship to the canoe and then to walking.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "The explorers reach the plateau by:",
-       "options": [
-        "using a tree on a rock tower as a bridge",
-        "climbing a rope ladder",
-        "digging a tunnel",
-        "flying a balloon"
-       ],
-       "answer": 0,
-       "explain": "The tree across the gap is the way onto the plateau.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Gomez destroys the tree bridge. The immediate result is that:",
-       "options": [
-        "the explorers return to the ship",
-        "the explorers are trapped on the plateau with no way back",
-        "the bridge is repaired",
-        "the expedition ends"
-       ],
-       "answer": 1,
-       "explain": "Destroying the bridge cuts off the only route back.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Zambo and Gomez are presented as contrasting examples of:",
-       "options": [
-        "strength and weakness",
-        "wealth and poverty",
-        "loyalty and betrayal",
-        "science and superstition"
-       ],
-       "answer": 2,
-       "explain": "The assessment names this contrast directly.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Zambo's actions after the betrayal show that he:",
-       "options": [
-        "has joined Gomez",
-        "has left the country",
-        "has stopped helping",
-        "remains loyal to the explorers"
-       ],
-       "answer": 3,
-       "explain": "Zambo stays on the explorers' side when help is most needed.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      }
-     ]
-    },
-    {
-     "id": "e25",
-     "title": "Story: The Lost World — Chapter 5: Trapped in the Lost World",
-     "summary": "On the plateau the explorers see iguanodons and pterodactyls, and Challenger's claim is proved before their eyes. The pterodactyl swamp forces a fast escape, and the damaged supplies at Fort Challenger warn of another danger. Summerlee's scepticism finally breaks.",
-     "ideas": [
-      "The iguanodons are strong evidence that Challenger's story is true.",
-      "At the pterodactyl swamp the explorers are forced to escape quickly.",
-      "Damaged supplies at Fort Challenger suggest another danger on the plateau.",
-      "Summerlee changes from the expedition's sceptic to a believer, and the lost world is shown as both wonderful and dangerous."
-     ],
-     "questions": [
-      {
-       "q": "The iguanodons provide strong evidence that:",
-       "options": [
-        "Challenger's story is true",
-        "the plateau is empty",
-        "the expedition should return",
-        "Summerlee was right to doubt"
-       ],
-       "answer": 0,
-       "explain": "The assessment book asks this directly (Chapter 5, Part 1, ص 79): explain how the iguanodons provide strong evidence that Challenger's story is true.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "At the pterodactyl swamp the explorers:",
-       "options": [
-        "settle down to study the birds",
-        "are forced to escape quickly",
-        "take photographs calmly",
-        "meet Challenger's family"
-       ],
-       "answer": 1,
-       "explain": "The assessment book asks this directly (Chapter 5, Part 1, ص 79): what happens at the pterodactyl swamp, and why are the explorers forced to escape quickly.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "The damaged supplies at Fort Challenger suggest:",
-       "options": [
-        "that the explorers forgot their food",
-        "that the weather is mild",
-        "another danger on the plateau",
-        "that Zambo has arrived"
-       ],
-       "answer": 2,
-       "explain": "The assessment book asks this directly (Chapter 5, Part 1, ص 79): what do the damaged supplies at Fort Challenger suggest about another danger on the plateau.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "Summerlee's reaction to the prehistoric animals shows:",
-       "options": [
-        "that he refuses to look",
-        "that he wants to leave at once",
-        "that he doubts his own eyes",
-        "the expedition's sceptic becoming a believer"
-       ],
-       "answer": 3,
-       "explain": "His role changes once the evidence is in front of him.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
-      },
-      {
-       "q": "The chapter presents the lost world as:",
-       "options": [
-        "both wonderful and dangerous",
-        "purely beautiful",
-        "purely dangerous",
-        "a false report"
-       ],
-       "answer": 0,
-       "explain": "The assessment names this double presentation as the chapter's main idea.",
-       "origin": "practice",
-       "source": "تدريب من عندنا على منهج المادة"
+       "id": "w7",
+       "title": "The review",
+       "summary": "The review in Unit 4 asks for a named app, an overall impression, two benefits with specific examples, two drawbacks including how the design affects time and attention, and a recommendation that names the audience it suits.",
+       "ideas": [
+        "The Unit 4 review is about a social media app or digital platform.",
+        "It must name the app, give an overall impression, describe at least two benefits with examples, and explain at least two drawbacks, including design features that affect time or attention.",
+        "It ends with a clear recommendation and says who the app suits."
+       ],
+       "questions": [
+        {
+         "q": "The review must end with:",
+         "options": [
+          "a list of prices",
+          "a clear recommendation and who the app suits",
+          "a definition",
+          "a summary of the unit"
+         ],
+         "answer": 1,
+         "explain": "The prompt requires a recommendation and the suitable audience.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The review asks for at least:",
+         "options": [
+          "one benefit only",
+          "no drawbacks",
+          "two benefits and two drawbacks",
+          "three drawbacks and no benefits"
+         ],
+         "answer": 2,
+         "explain": "Two benefits and two drawbacks are stated in the prompt.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The drawbacks must include:",
+         "options": [
+          "the price of the phone",
+          "the colour of the logo",
+          "the number of staff",
+          "how design features may affect time or attention"
+         ],
+         "answer": 3,
+         "explain": "The prompt singles out design features that affect time and attention.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The overall impression of the app should:",
+         "options": [
+          "be stated clearly near the start",
+          "be hidden until the last line",
+          "be left out",
+          "be replaced by a summary"
+         ],
+         "answer": 0,
+         "explain": "A review gives its overall impression early and then supports it with benefits and drawbacks.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        }
+       ]
       }
      ]
     }
-   ],
-   "note": "منهج اللغة الإنجليزية للترم الأول — ٢٥ درس."
+   ]
   }
  ]
 }
