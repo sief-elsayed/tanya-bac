@@ -218,6 +218,11 @@ function renderLesson(sid, lid) {
   if (lesson.source) html += '<p class="src">المصدر: ' + esc(lesson.source) + '</p>';
   html += '</div>';
 
+  if (lesson.passage && (lesson.passage.text || lesson.passage.title)) {
+    html += '<div class="card"><h2>' + esc(lesson.passage.title || 'النص') + '</h2>';
+    html += '<div class="passage" dir="auto">' + esc(lesson.passage.text || '') + '</div></div>';
+  }
+
   if (qs.length) {
     var r = PROGRESS[sub.id + '/' + lesson.id];
     var answered = 0;
