@@ -482,7 +482,7 @@ function renderLesson(sid, lid) {
   if (lesson.unit) html += '<div class="unit" style="margin-top:0">' + esc(lesson.unit) + '</div>';
   if (lesson.page) {
     var partTxt = lesson.part ? ('الجزء ' + (lesson.part === 1 ? 'الأول' : 'التاني') + ' · ') : '';
-    html += '<p class="note" style="margin:0 4px 10px">كتاب الوزارة: ' + partTxt + 'ص ' + esc(ar(lesson.page)) + '</p>';
+    html += '<p class="note" style="margin:0 4px 10px">الدرس ده في الكتاب: ' + partTxt + 'ص ' + esc(ar(lesson.page)) + '</p>';
   }
 
   if (lesson.summary) {
@@ -495,7 +495,7 @@ function renderLesson(sid, lid) {
     ideas.forEach(function (t) { html += '<li dir="auto">' + esc(t) + '</li>'; });
     html += '</ol>';
   } else {
-    html += '<div class="empty"><div class="big">أفكار الدرس لسه متنزلتش</div>هنحطها هنا لما تتراجع على كتاب الوزارة.</div>';
+    html += '<div class="empty"><div class="big">أفكار الدرس لسه متنزلتش</div>هنحطها هنا لما تتراجع.</div>';
   }
   if (lesson.source) html += '<p class="src">المصدر: ' + esc(lesson.source) + '</p>';
   html += '</div>';
