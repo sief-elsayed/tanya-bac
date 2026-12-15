@@ -149,7 +149,7 @@ function renderSubjects() {
       bits.push(ar(st.lessons) + ' درس');
       if (hasContent) {
         bits.push(ar(st.totalQ) + ' سؤال');
-        bits.push(ar(st.answered) + ' متحل');
+        bits.push(st.answered ? ar(st.answered) + ' متحل' : 'لسه ما بدأتش');
       }
     }
     if (!hasContent) bits.push('المحتوى لسه مش جاهز');
@@ -202,7 +202,7 @@ function renderSections(sid) {
       }
     });
     var pct = totalQ ? Math.round(answered / totalQ * 100) : 0;
-    var meta = metaLine([ar(lessons.length) + ' درس', totalQ ? ar(totalQ) + ' سؤال' : 'المحتوى لسه مش جاهز', totalQ ? ar(answered) + ' متحل' : '']);
+    var meta = metaLine([ar(lessons.length) + ' درس', totalQ ? ar(totalQ) + ' سؤال' : 'المحتوى لسه مش جاهز', totalQ ? (answered ? ar(answered) + ' متحل' : 'لسه ما بدأتش') : '']);
     html += '<a class="card lesson" href="#/s/' + esc(sub.id) + '/se/' + esc(sec.id) + '">';
     html += '<div class="num">' + ar(i + 1) + '</div>';
     html += '<div class="body"><div class="title" dir="auto">' + esc(sectionTitle(sec) || sec.id) + '</div>';
