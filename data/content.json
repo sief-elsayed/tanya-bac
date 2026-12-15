@@ -1780,6 +1780,7 @@
     {
      "id": "history/l1",
      "sec": "",
+     "secId": "",
      "title": "بناء الدولة المصرية واستمرارها عبر التاريخ",
      "body": "الدولة كيان سياسي منظم يقوم على أربعة أركان مترابطة: الشعب، والحيز الجغرافي، والسلطة، والسيادة، وإذا اختل أحدها تأثر الكيان بأكمله. ويربط الدرس هذه الأركان بمقومات نشأة الدولة المصرية واستمرارها: الموقع الجغرافي، والموارد الطبيعية، والتجانس البشري والوحدة الوطنية، والحكومة المركزية. والخلاصة أن مصر عرفت فكرة الدولة منذ آلاف السنين، وأن استمرارها ارتبط بالجمع بين هذه المقومات لا بالاعتماد على واحد منها.",
      "points": [
@@ -1793,6 +1794,7 @@
     {
      "id": "history/l2",
      "sec": "",
+     "secId": "",
      "title": "الدولة المصرية القديمة ومقاومة الاحتلال",
      "body": "موقع مصر المتميز ومواردها الاقتصادية جعلاها مركزاً مهماً في العالم القديم، لكن فترات ضعف الدولة جعلتها هدفاً للأطماع الخارجية. يعرض الدرس دوافع الاحتلال العسكرية والاقتصادية والاستراتيجية، ثم غزو الهكسوس ومراحل طردهم، فالفرس، فالإسكندر والبطالمة، فالرومان. ويخرج الطالب بمفهومي التنافس الدولي والأمن القومي كإطار يفسر ما تعرضت له مصر عبر تاريخها.",
      "points": [
@@ -1807,6 +1809,7 @@
     {
      "id": "history/l3",
      "sec": "",
+     "secId": "",
      "title": "التحولات الكبرى في مصر (العصر الوسيط)",
      "body": "شهدت مصر خلال العصر الوسيط تحولات سياسية واجتماعية واقتصادية وحضارية نقلتها من ولاية تابعة للدول الإسلامية الكبرى إلى مركز قيادي مؤثر. يبدأ الدرس بالفتح الإسلامي بوصفه نقطة تحول جذرية في بنية مصر، ثم يتتبع تعاقب الطولونية والإخشيدية والفاطمية والأيوبية والمملوكية، وانتهاءً بالولاية العثمانية عام 1517. ويضم التحول الثقافي والفكري: الأزهر وحركة الترجمة والعواصم الإسلامية ومكانة مصر الإقليمية والدولية.",
      "points": [
@@ -1820,6 +1823,7 @@
     {
      "id": "history/l4",
      "sec": "",
+     "secId": "",
      "title": "التحولات الكبرى في مصر (العصر الحديث)",
      "body": "تاريخ مصر في العصر الحديث رحلة طويلة من التحولات السياسية والاقتصادية والاجتماعية لبناء دولة حديثة مستقلة، واجهت تحديات داخلية وضغوطاً خارجية. يعرض الدرس مشروع محمد علي وبناء الدولة الحديثة، ثم الانتقال من الاستقلالية إلى التبعية في عهد الخديو إسماعيل وأزمة الديون. ويتناول التحولات الاقتصادية والاجتماعية والتيارات الفكرية الكبرى التي شكلت الوعي المصري الحديث.",
      "points": [
@@ -1832,6 +1836,7 @@
     {
      "id": "history/l5",
      "sec": "",
+     "secId": "",
      "title": "سياسات الاحتلال بمصر في العصر الحديث",
      "body": "كانت مصر ساحة للتنافس الاستعماري بعد الثورة الصناعية، وكانت الحملة الفرنسية بداية الهجوم الاستعماري الأوروبي عليها. يعرض الدرس سياسة التقرب ثم سياسة القمع عند الفرنسيين، والتدخل الأجنبي في شئون مصر، ثم صندوق الدين والمراقبة المالية الثنائية عام 1876. وينتهي إلى سياسات الاحتلال البريطاني بعد 1882 في الاقتصاد والقضاء والقوة العسكرية والتعليم، مع إبقاء مظاهر الحكم المصري شكلياً.",
      "points": [
@@ -1845,6 +1850,7 @@
     {
      "id": "history/l6",
      "sec": "",
+     "secId": "",
      "title": "صمود الشعب المصري ومقاومة الاحتلال",
      "body": "أثبت الشعب المصري على مر العصور قدرته على الصمود في مواجهة الاحتلال والدفاع عن هويته واستقلاله. يعرض الدرس الحملة الفرنسية بوصفها صدمة حضارية أيقظت الوعي، ثم محمد علي ناقلاً الفكر إلى التطبيق، ثم المثقفين وعلى رأسهم الطهطاوي والأفغاني ومحمد عبده. ويتابع الثورة العرابية، ومصطفى كامل ومحمد فريد، ومشاركة المرأة في ثورة 1919.",
      "points": [
@@ -1859,6 +1865,7 @@
     {
      "id": "history/l7",
      "sec": "",
+     "secId": "",
      "title": "ثورة 23 يوليو والتحولات الكبرى في مصر",
      "body": "تراكمت عوامل ضعف النظام الملكي، وتوجهت أنظار القوى السياسية المدنية إلى الضباط الوطنيين بوصفهم القادرين على التغيير. يعرض الدرس الأزمة السياسية وهيمنة القصر والاحتلال على الحياة الدستورية، والأزمات الاجتماعية والاقتصادية ومنها ظاهرة «النصف في المئة». ثم يعرض عوامل قيام ثورة 23 يوليو ونتائجها، ومنها مجانية التعليم وتحديد الملكية الزراعية وسياسات التمصير والتأميم، ويضع حريق القاهرة في يناير 1952 مرحلة فاصلة لسقوط النظام.",
      "points": [
@@ -1872,6 +1879,7 @@
     {
      "id": "history/l8",
      "sec": "",
+     "secId": "",
      "title": "الهوية الوطنية في مواجهة الاستعمار الجديد",
      "body": "الهوية الوطنية المصرية ركيزة للحفاظ على المجتمع وتماسكه، والتهديدات اليوم لم تعد عسكرية فقط بل فكرية وثقافية تستهدف العقول. يعرض الدرس مفهوم الاستعمار الجديد وخصائصه وأدواته الاقتصادية والتكنولوجية، ثم حروب الجيل الرابع وأدواتها: الإعلام المضلل، والفقاعات المعلوماتية، وصناعة القيادات الوهمية. ويخلص إلى أن مواجهة ذلك تحتاج وعياً نقدياً وتماسكاً أسرياً ومجتمعياً.",
      "points": [
@@ -1885,6 +1893,7 @@
     {
      "id": "history/l9",
      "sec": "",
+     "secId": "",
      "title": "حركات التحرر الوطني ضد الاحتلال الفرنسي والإيطالي في العالم العربي",
      "body": "لم يقتصر الاستعمار الفرنسي والإيطالي على القوة العسكرية، بل مثّل مشروعاً متكاملاً للسيطرة على الأرض واستغلال الاقتصاد وفرض الهيمنة الثقافية. يعرض الدرس آليات السيطرة الفرنسية: العسكرية والاقتصادية والثقافية وتفكيك البنية الاجتماعية، ثم السيطرة الإيطالية في ليبيا. ويعرض بعدها أساليب المقاومة: المسلحة، والعمل السياسي والتنظيمي، والقيادة الوطنية.",
      "points": [
@@ -1897,6 +1906,7 @@
     {
      "id": "history/l10",
      "sec": "",
+     "secId": "",
      "title": "حركات التحرر الوطني ضد الاحتلال البريطاني والإسباني في العالم العربي",
      "body": "احتلّت بريطانيا مصر وبعض الدول العربية، فواجهتها مقاومة عنيفة تعددت صورها حتى حصلت هذه الدول على استقلالها. يعرض الدرس آليات السيطرة البريطانية: العسكرية والسياسية عبر النفوذ الخفي، والاستغلال الاقتصادي، والهيمنة الثقافية، وتفكيك البنية الاجتماعية. ثم يعرض أشكال المقاومة الثلاثة، ويسمح بمقارنة النموذج البريطاني بالنموذج الفرنسي في أسلوب السيطرة.",
      "points": [
@@ -1908,6 +1918,7 @@
     {
      "id": "history/l11",
      "sec": "",
+     "secId": "",
      "title": "مرتكزات الدور المصري إقليمياً ودولياً",
      "body": "الدور الإقليمي والدولي لمصر ليس نتاج صدفة، بل حصيلة تفاعل بين موقع جيوسياسي فريد عند ملتقى الدوائر العربية والإفريقية والإسلامية، وإرادة سياسية وطنية تعززت بعد 1952. يعرض الدرس الموقع الجيوسياسي ومفهوم ملتقى الدوائر الثلاث. ثم يعرض مرتكزات السياسة الخارجية: دعم حركات التحرر بوصفه امتداداً للأمن القومي، والوحدة العربية، والقوة الناعمة، ومبدأ السيادة وعدم التدخل، ومبدأ عدم الانحياز.",
      "points": [
@@ -1920,6 +1931,7 @@
     {
      "id": "history/l12",
      "sec": "",
+     "secId": "",
      "title": "دور مصر في دعم حركات التحرر الوطني",
      "body": "بعد نجاح ثورة 23 يوليو اتضحت معالم السياسة المصرية تجاه الدول العربية، وكانت قناعة القيادة أن استمرار احتلال الدول العربية تهديد مباشر للأمن القومي المصري. يعرض الدرس الدعم المصري لتحرر الجزائر سياسياً وعسكرياً وإعلامياً وثقافياً، ثم الدعم لتحرر اليمن والعراق. ثم يعرض الدعم المصري لكفاح شعب جنوب إفريقيا، ويبرز دور إذاعة صوت العرب والأزهر الشريف في هذا الدعم.",
      "points": [
@@ -4014,6 +4026,7 @@
     {
      "id": "programming/p1",
      "sec": "",
+     "secId": "",
      "title": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
      "body": "مرت تكنولوجيا المعلومات بمراحل متتابعة، أضافت كل مرحلة تقنية أو حدثاً رئيسياً غيّر طريقة تواصل المجتمع وعمله وتجارته. يرتب الدرس المراحل من الحواسيب الأولى إلى الحواسيب الشخصية في السبعينيات والثمانينيات، فإتاحة الإنترنت تجارياً وظهور الويب في التسعينيات، فالهواتف الذكية والحوسبة السحابية. ويشرح قانون مور كملاحظة تاريخية لتضاعف عدد الترانزستورات كل عامين تقريباً، وليس قانوناً فيزيائياً ثابتاً. وينتهي إلى التحولات المجتمعية: العمل عن بعد، والتجارة الإلكترونية، والتعلم عبر الإنترنت، والدفع غير النقدي، وشبكات التواصل.",
      "points": [
@@ -4027,6 +4040,7 @@
     {
      "id": "programming/p2",
      "sec": "",
+     "secId": "",
      "title": "كيف يعمل الذكاء الاصطناعي",
      "body": "الذكاء الاصطناعي هو المجال الواسع الذي يضم أنظمة حاسوبية قادرة على التعلم والتنبؤ والتعرف على الكلام والصور. وداخل هذا المجال يأتي التعلم الآلي كفرع تتعلم فيه النماذج أنماطاً من البيانات بدلاً من قواعد مبرمجة يدوياً. والتعلم العميق أسلوب داخل التعلم الآلي يعتمد على شبكات عصبية متعددة الطبقات. أما الذكاء الاصطناعي التوليدي فينشئ محتوى جديداً كالنصوص والصور والصوت والبرمجيات.",
      "points": [
@@ -4039,6 +4053,7 @@
     {
      "id": "programming/p3",
      "sec": "",
+     "secId": "",
      "title": "الذكاء الاصطناعي في الحياة اليومية والصناعة",
      "body": "يعرض الدرس خدمات الذكاء الاصطناعي في الحياة اليومية: نظام التوصية، والمساعد الصوتي، والترجمة الآلية، والتعرف على الوجه. ثم ينتقل إلى القطاعات الصناعية: الرعاية الصحية والزراعة والتصنيع والخدمات اللوجستية. ولكل قطاع مهمة محددة، ففي الزراعة التنبؤ بموعد الحصاد والكشف عن الآفات، وفي التصنيع فحص الجودة والصيانة التنبؤية، وفي الخدمات اللوجستية تحسين مسارات التوصيل.",
      "points": [
@@ -4052,6 +4067,7 @@
     {
      "id": "programming/p4",
      "sec": "",
+     "secId": "",
      "title": "القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي",
      "body": "يعرض الدرس القضايا الأخلاقية التي تصاحب استخدام الذكاء الاصطناعي. فالهلوسة تعني توليد معلومات غير صحيحة أو غير مدعومة تبدو مقنعة، ومشكلة الصندوق الأسود تعني عدم وضوح كيفية توصل النظام إلى قراره. والتحيز الخوارزمي نمط في المخرجات قد يؤدي إلى نتائج غير عادلة، وينشأ من بيانات تدريب متحيزة أو غير كافية. ويقابل ذلك أربعة مبادئ: العدالة والشفافية وحماية الخصوصية والمساءلة، مع أدوات مثل الذكاء الاصطناعي القابل للتفسير.",
      "points": [
@@ -4065,6 +4081,7 @@
     {
      "id": "programming/p5",
      "sec": "",
+     "secId": "",
      "title": "تقنيات التشفير والمصادقة",
      "body": "يعرض الدرس تقنيات حماية البيانات والتحقق من الهوية. فالتشفير المتماثل يستخدم لتشفير بيانات الجلسة بسرعة وكفاءة بعد اكتمال التبادل، والتشفير بالمفتاح العام يقوم على مفتاح عام ومفتاح خاص. وتشرح مصافحة TLS خطوات إنشاء الاتصال الآمن والتحقق من هوية الخادم، وتساعد الشهادة الرقمية المتصفح على التحقق من هوية الخادم ومطابقة اسم النطاق. ويكتشف التوقيع الرقمي التلاعب وانتحال الشخصية، وتقوم المصادقة متعددة العوامل على استخدام عاملين أو أكثر من فئات مختلفة.",
      "points": [
@@ -4079,6 +4096,7 @@
     {
      "id": "programming/p6",
      "sec": "",
+     "secId": "",
      "title": "تصميم أمان الشبكات",
      "body": "يعرض الدرس طبقات حماية الشبكة. فجدار الحماية نظام يراقب حركة المرور ويسمح بها أو يمنعها وفق قواعد، والمنطقة المعزولة تعزل الخوادم المواجهة للجمهور عن الشبكة الداخلية. والشبكة الافتراضية الخاصة تنشئ خطاً مشفراً عبر الإنترنت للاتصال الآمن من موقع بعيد. أما نهج انعدام الثقة فلا يمنح الثقة تلقائياً لمستخدم أو جهاز لمجرد وجوده داخل الشبكة، وتتكامل هذه الطبقات في نموذج الدفاع في العمق.",
      "points": [
@@ -4092,6 +4110,7 @@
     {
      "id": "programming/p7",
      "sec": "",
+     "secId": "",
      "title": "الاستجابة للحوادث وإدارة المخاطر",
      "body": "يعرض الدرس كيفية التعامل مع الحادث الأمني قبل وقوعه وبعده. فالمرحلة الأولى هي التحضير بإنشاء إجراءات وهياكل استجابة مسبقة، ثم الاكتشاف، ثم الاحتواء الذي يعزل الجزء المتأثر، فالاستئصال الذي يزيل التهديد ومسبباته. وبعدها الاستعادة لإعادة الأنظمة إلى حالة تشغيل آمنة، ثم الدروس المستفادة والتحسن. وفي تقييم المخاطر تُحسب درجة الخطر بضرب التأثر في الاحتمالية، وأعلى أولوية هي التأثر المرتفع مع الاحتمالية المرتفعة.",
      "points": [
@@ -4106,6 +4125,7 @@
     {
      "id": "programming/p8",
      "sec": "",
+     "secId": "",
      "title": "البنية العامة لتطبيقات الويب",
      "body": "يعرض الدرس البنية العامة لتطبيق الويب: عميل يرسل الطلبات وخادم يستجيب لها. ويشرح أن HTTPS يستخدم تشفير TLS لتأمين الاتصال بين العميل والخادم ومنع التجسس. وتعرض واجهة برمجة التطبيقات (API) وسيلة تسمح للتطبيقات بالتواصل وتبادل البيانات، مع صيغ شائعة مثل JSON وXML.",
      "points": [
@@ -4118,6 +4138,7 @@
     {
      "id": "programming/p9",
      "sec": "",
+     "secId": "",
      "title": "طرق اتصال تطبيقات الويب",
      "body": "يعرض الدرس طرق اتصال تطبيقات الويب وقراءة استجابتها. فـ GET يُستخدم عادة لطلب صفحة أو نتائج بحث، وPOST لإرسال بيانات النموذج إلى الخادم. وتُقرأ رموز الحالة للدلالة على نتيجة الطلب، مثل 200 للنجاح و404 لعدم العثور على المورد و500 للخطأ الداخلي في الخادم. ويُستخدم JSON كصيغة نصية شائعة لتمثيل البيانات المهيكلة وتبادلها.",
      "points": [
@@ -4129,6 +4150,7 @@
     {
      "id": "programming/p10",
      "sec": "",
+     "secId": "",
      "title": "أساسيات تقنية الواجهة الأمامية",
      "body": "يعرض الدرس أساسيات تقنية الواجهة الأمامية ووظيفة كل لغة. فـ HTML تبني الهيكل الأساسي للصفحة، وCSS تحدد المظهر والتنسيق، وJavaScript تضيف السلوك التفاعلي. وتُستخدم العناصر الدلالية مثل header وmain وfooter وnav لتنظيم المحتوى، ويُعد main للقسم الرئيسي. ويُذكر React كإطار عمل لبناء واجهات المستخدم بمكونات قابلة لإعادة الاستخدام.",
      "points": [
@@ -4142,6 +4164,7 @@
     {
      "id": "programming/p11",
      "sec": "",
+     "secId": "",
      "title": "أنواع الوسائط وخصائصها",
      "body": "يعرض الدرس أنواع الوسائط وخصائصها وحدود كل وسيلة. فالراديو ينقل الصوت فقط وغالباً باتجاه واحد، والتلفزيون يجمع الفيديو والصوت، والصحيفة مطبوعة تبقى مادياً وتُقرأ دون إنترنت. وتتميز وسائل التواصل الاجتماعي بسرعة النشر والانتشار عبر التناقل، لكن المواقع الإلكترونية تحتاج في معظم وظائفها إلى اتصال بالشبكة. واختيار الوسيلة المناسبة يعتمد على الغرض والجمهور المستهدف والموارد المتاحة.",
      "points": [
@@ -4156,6 +4179,7 @@
     {
      "id": "programming/p12",
      "sec": "",
+     "secId": "",
      "title": "تصميم المعلومات وتجربة المستخدم",
      "body": "يعرض الدرس تصميم المعلومات وتجربة المستخدم. فالمخطط الهيكلي مخطط أولي لتحديد أماكن العناصر وأولوياتها قبل التصميم النهائي، ومبادئ التصميم الأربعة هي التباين والتكرار والمحاذاة والتقارب. ويشرح الدرس وظيفة كل مبدأ: التباين لإبراز المهم، والتكرار لتوحيد الخصائص، والمحاذاة لتنظيم الشاشة، والتقارب لتجميع المرتبط. ثم يقدم التصميم المتمحور حول المستخدم كنهج يجعل فهم المستخدمين واحتياجاتهم أساس التصميم.",
      "points": [
@@ -4171,6 +4195,7 @@
     {
      "id": "programming/p13",
      "sec": "",
+     "secId": "",
      "title": "طرق تقييم المواقع الإلكترونية",
      "body": "يعرض الدرس طرق تقييم المواقع الإلكترونية بين النوعي والكمي. فالتقييم النوعي يهتم بفهم تجربة المستخدم وأسباب السلوك، ومن أدواته اختبار قابلية الاستخدام والمقابلات والتقييم الإرشادي. والتقييم الكمي يقيس بالأرقام، ومن أدواته تحليلات الويب واختبار A/B ومؤشرات مثل مشاهدات الصفحة ومعدل التحويل ومعدل الارتداد. ويخلص الدرس إلى أن الجمع بين النوعي والكمي أكثر فائدة من الاعتماد على أحدهما.",
      "points": [
@@ -4184,6 +4209,7 @@
     {
      "id": "programming/p14",
      "sec": "",
+     "secId": "",
      "title": "عملية التحسين التكراري للمواقع الإلكترونية",
      "body": "يعرض الدرس عملية التحسين التكراري للمواقع. فالتحسين المستمر يعني التحسن قليلاً في كل مرة عبر دورات متكررة بدلاً من انتظار نسخة مثالية. ودورة PDCA تقوم على أربع خطوات: خطط، نفذ، تحقق، تصرف. ويقدم الدرس التفكير التصميمي كطريقة مرنة لفهم المشكلة من منظور المستخدم عبر خمس خطوات، مع النموذج الأولي كمسودة سريعة قابلة للاختبار، واختبار A/B لمقارنة نسختين وفق مقياس محدد مسبقاً.",
      "points": [
@@ -10120,6 +10146,7 @@
     {
      "id": "arabic/a1",
      "sec": "الوحدات (دروس القراءة)",
+     "secId": "units",
      "title": "العلم بين القانون والضمير",
      "body": "ينظر الكاتب إلى العلم من زاوية أخلاقية قانونية، ويقيم حجتين: الأولى عن الجانب الإيجابي للقوة العلمية، والثانية عن الوجه الآخر لها حين تنفصل عن الضمير. ويشتغل الدرس على مهارات قراءة النص: تحديد زاوية الرؤية، وتمييز نوع الخطاب، وتحديد الفكرة الرئيسة، وتحديد وسائل الإقناع. ويصحبه تدريب لغوي على الأسماء الخمسة، وتمييز التاء المربوطة من الهاء، وتمييز الأسلوب الخبري من الإنشائي. والسؤال المحوري الذي يدور عليه الدرس: ما القيمة الحقيقية للعلم؟",
      "points": [
@@ -10132,6 +10159,7 @@
     {
      "id": "arabic/a2",
      "sec": "الوحدات (دروس القراءة)",
+     "secId": "units",
      "title": "الخلق جوهر الفضيلة",
      "body": "يعرّف الكاتب الخلق ويكشف عن زاوية رؤيته له، ثم يبني فكرته في تدرج واضح من التعريف إلى الصورة إلى التقرير. ويهتم الدرس بتحديد الفكرة الرئيسة تحديداً دقيقاً، وتمييز المعاني المباشرة من المعاني الضمنية في النص. كما يدرّب على تحليل الصورة الخيالية، وكتابة رؤية نقدية قصيرة منظمة البنية.",
      "points": [
@@ -10143,6 +10171,7 @@
     {
      "id": "arabic/a3",
      "sec": "الوحدات (دروس القراءة)",
+     "secId": "units",
      "title": "العلم نور (نص شعري)",
      "body": "قصيدة «العلم نور» نص شعري يدور حول قيمة العلم وأثره في الإنسان والمجتمع. ويطلب الدرس تحديد الفكرة الرئيسة للقصيدة وبيان مسارها من البداية إلى النهاية، واستنتاج معاني الكلمات من السياق. ويحلل الصورة الشعرية وأثرها في بناء المعنى، ويتابع تدرج التجربة الشعورية، مع ملاحظة أثر الإيقاع والتوازن في دعم الفكرة. وينتهي إلى التمييز بين التعبير المباشر والتصوير الفني.",
      "points": [
@@ -10154,6 +10183,7 @@
     {
      "id": "arabic/a4",
      "sec": "الوحدات (دروس القراءة)",
+     "secId": "units",
      "title": "التقنية وصناعة الرأي العام",
      "body": "يفسّر الدرس آلية صناعة الرأي العام في البيئة الرقمية، ويوضح العلاقة بين التأثير التقني ودور المتلقي في قبول الرسالة أو مقاومتها. ويطلب تحديد الفكرة الرئيسة للنص بدقة، وتحديد وسائل الإقناع التي استخدمها الكاتب. ويصحبه تدريب لغوي على توظيف الممنوع من الصرف توظيفاً صحيحاً.",
      "points": [
@@ -10165,6 +10195,7 @@
     {
      "id": "arabic/a5",
      "sec": "الوحدات (دروس القراءة)",
+     "secId": "units",
      "title": "بين الذوق والعقل",
      "body": "ينظر الكاتب في هذا الدرس إلى موضوعه من زاوية تربوية جمالية، هدفها الارتقاء بذوق الإنسان وبناء القيم وإصلاح المجتمع. والسؤال المحوري الذي يدور عليه الدرس: هل يكفي أن يكون العقل وحده هو الموجّه للإنسان والمجتمع، أم أن للذوق أثراً أعمق في التأثير في الناس وفي صناعة الرقي الإنساني؟ ويعرض الدرس الرأي في المسألة بوصفه مجالاً للنقاش لا لحكم واحد.",
      "points": [
@@ -10175,6 +10206,7 @@
     {
      "id": "arabic/a6",
      "sec": "الوحدات (دروس القراءة)",
+     "secId": "units",
      "title": "أثر الكلمة وحفظ اللسان (نص شعري)",
      "body": "قصيدة «أثر الكلمة وحفظ اللسان» تدور حول مسؤولية الكلمة وأثرها في الناس. ويطلب الدرس بيان الفكرة التي يريد الشاعر تأكيدها، وتحديد التجربة الشعورية في القصيدة تحديداً واضحاً. ويحلل العلاقة بين الصور الشعرية والمعنى ويفسّر بعض الصور الواردة في الأبيات. ويصحبه تدريب على تمييز الأسلوب الخبري من الإنشائي، وملاحظة أثر المقابلة بين الصور.",
      "points": [
@@ -10186,6 +10218,7 @@
     {
      "id": "arabic/a7",
      "sec": "الوحدات (دروس القراءة)",
+     "secId": "units",
      "title": "حقوق الإنسان بين العالمية والخصوصية",
      "body": "ينظر الكاتب إلى موضوعه من زاوية فكرية تحليلية، من خلال رصد الجدل الفكري حول العلاقة بين العالمية والخصوصية في سياق حقوق الإنسان. والسؤال المحوري: هل يمكن تطبيق معايير حقوق الإنسان بصورة موحّدة على جميع دول العالم؟ ويهتم الدرس بتحديد المعنى الدقيق للكلمات في سياقها، مثل كلمة «ذريعة» وكلمة «الشامل»، وبالوصول إلى رؤية منظمة لهذه العلاقة المعقدة.",
      "points": [
@@ -10197,6 +10230,7 @@
     {
      "id": "arabic/a8",
      "sec": "الوحدات (دروس القراءة)",
+     "secId": "units",
      "title": "الحرية الفكرية",
      "body": "يعرض الكاتب مفهوم الحرية الفكرية ويكشف عن زاوية رؤيته له، ويحدد فكرته الرئيسة تحديداً دقيقاً. ويحلل التدرج الفكري الذي بنى به الكاتب فكرته، ثم يميز بين حرية التفكير البنّاءة والفوضى الفكرية. ويناقش العلاقة بين الحرية والمسئولية، ويصحبه تدريب لغوي على النعت الجملة.",
      "points": [
@@ -10208,6 +10242,7 @@
     {
      "id": "arabic/a9",
      "sec": "الوحدات (دروس القراءة)",
+     "secId": "units",
      "title": "يا أخي الإنسان (نص شعري)",
      "body": "قصيدة «يا أخي الإنسان» نص شعري يدافع عن كرامة الإنسان ويدعو إلى المحبة. ويطلب الدرس تحديد التجربة الشعورية التي تعبر عنها القصيدة، وتفسير الفكرة الأساسية التي يدافع عنها الشاعر. ويحلل صورة شعرية مبيناً أثرها في توضيح الفكرة، ويتتبع تطور المعنى من نقد التعالي إلى الدعوة إلى المحبة. ويلاحظ أثر المقابلة بين الصور المختلفة في بناء المعنى.",
      "points": [
@@ -10219,6 +10254,7 @@
     {
      "id": "arabic/n1",
      "sec": "النحو والإملاء",
+     "secId": "nahw",
      "title": "الأسماء الخمسة",
      "body": "الأسماء الخمسة تُعرب بالحروف لا بالحركات: ترفع بالواو، وتنصب بالألف، وتجر بالياء، بشرط الإضافة والتكبير. وقد وظّفها الكتاب في الدرسين الأول والثاني من الوحدة الأولى.",
      "points": [
@@ -10230,6 +10266,7 @@
     {
      "id": "arabic/n2",
      "sec": "النحو والإملاء",
+     "secId": "nahw",
      "title": "الممنوع من الصرف",
      "body": "الممنوع من الصرف يُعرب بالحركات إلا في الجر فيُجر بالفتحة، ويُستثنى من ذلك المضاف والمعرَّف بـ«أل» فيُجران بالكسرة. وُظّف في الوحدة الثانية في نصوص «التقنية وصناعة الرأي العام» و«بين الذوق والعقل» و«أثر الكلمة وحفظ اللسان».",
      "points": [
@@ -10241,6 +10278,7 @@
     {
      "id": "arabic/n3",
      "sec": "النحو والإملاء",
+     "secId": "nahw",
      "title": "كان وأخواتها",
      "body": "كان وأخواتها ترفع الاسم وتنصب الخبر، وقد وردت في نصوص الوحدة الثالثة وفي تقييماتها، مع ملاحظة أن الاسم قد يكون من الأسماء الخمسة فتُقدَّر علامته بالحروف.",
      "points": [
@@ -10252,6 +10290,7 @@
     {
      "id": "arabic/n4",
      "sec": "النحو والإملاء",
+     "secId": "nahw",
      "title": "النعت والبدل",
      "body": "النعت يوضح صفة المنعوت ويتبعه في الإعراب، والبدل يحل محل متبوعه؛ وكلاهما تابع. وقد طلب الكتاب توظيفهما في جمل تفسيرية في درس الحرية الفكرية.",
      "points": [
@@ -10263,6 +10302,7 @@
     {
      "id": "arabic/n5",
      "sec": "النحو والإملاء",
+     "secId": "nahw",
      "title": "التمييز والأساليب النحوية",
      "body": "التمييز يرفع إبهام ما قبله، والأساليب النحوية (النعت السببي، عطف الإضراب، الشرط) أدوات لضبط المعنى في الجملة. وردت في نص الوحدة الثالثة الشعري وفي تقييماتها.",
      "points": [
@@ -10274,6 +10314,7 @@
     {
      "id": "arabic/i1",
      "sec": "النحو والإملاء",
+     "secId": "nahw",
      "title": "التاء المربوطة والمبسوطة والهاء",
      "body": "الفرق بين التاء المربوطة والمبسوطة والهاء يُضبط بالنطق في الوقف والوصل وبموضع الكلمة في الجملة. وطلب الكتاب ضبطها في الدرسين الأول والثاني من الوحدة الأولى.",
      "points": [
@@ -10285,6 +10326,7 @@
     {
      "id": "arabic/i2",
      "sec": "النحو والإملاء",
+     "secId": "nahw",
      "title": "همزة الوصل والقطع، والهمزة المتوسطة والمتطرفة",
      "body": "همزة الوصل تسقط في الوصل بخلاف همزة القطع، والهمزة المتوسطة تُكتب على حرف يناسب أقوى الحركتين. وقد أُعيد على هذا في الوحدتين الثانية والثالثة.",
      "points": [
@@ -10296,6 +10338,7 @@
     {
      "id": "arabic/b1",
      "sec": "البلاغة",
+     "secId": "balagha",
      "title": "الأسلوب الخبري والإنشائي",
      "body": "الأسلوب الخبري يُقرر ويُخبر، والإنشائي يطلب أو يتمنى أو يستفهم، ولكل منهما أغراضه البلاغية. وطلب الكتاب التمييز بينهما وأثر التحول من أحدهما إلى الآخر في الدرس الثاني من الوحدة الأولى.",
      "points": [
@@ -10307,6 +10350,7 @@
     {
      "id": "arabic/b2",
      "sec": "البلاغة",
+     "secId": "balagha",
      "title": "نوع الخطاب ووسائل الإقناع",
      "body": "نوع الخطاب يُحدد بطبيعة بنائه: فالحجاجي يقوم على الحجة والدليل، والعلمي على التقرير والمعلومات. ووسائل الإقناع أدوات يستخدمها الكاتب لتأييد رأيه، وقد طلب الكتاب تحديدها وتقويم حجّته.",
      "points": [
@@ -10318,6 +10362,7 @@
     {
      "id": "arabic/b3",
      "sec": "البلاغة",
+     "secId": "balagha",
      "title": "الصورة البيانية (التشبيه والاستعارة والكناية)",
      "body": "الصورة البيانية تُبنى بالتشبيه أو الاستعارة أو الكناية، ووظيفتها تجسيد المعنى المجرد وجعله محسوسًا. وطلب الكتاب تحليل الصور الخيالية والشعرية وبيان وظيفتها في بناء المعنى في دروس الوحدات الثلاث.",
      "points": [
@@ -10329,6 +10374,7 @@
     {
      "id": "arabic/b4",
      "sec": "البلاغة",
+     "secId": "balagha",
      "title": "الإيقاع والتوازن والقافية",
      "body": "الإيقاع ثمرة الوزن والقافية والتوازن، ووظيفته تثبيت المعنى وإحداث الأثر النفسي. وقد طلب الكتاب ملاحظة أثر الإيقاع والتوازن في دعم الفكرة في الدرس الثالث من الوحدة الأولى.",
      "points": [
@@ -10340,6 +10386,7 @@
     {
      "id": "arabic/b5",
      "sec": "البلاغة",
+     "secId": "balagha",
      "title": "الإيجاز والإطناب",
      "body": "الإيجاز يُوجز المعنى بلا نقص، والإطناب يزيد اللفظ لفائدة بلاغية كالتأكيد. وقد طلب الكتاب التمييز بينهما والابتعاد عن الإطناب غير المفيد في الوحدتين الثانية والثالثة.",
      "points": [
@@ -10351,6 +10398,7 @@
     {
      "id": "arabic/t1",
      "sec": "التعبير",
+     "secId": "tabir",
      "title": "الفقرة الحجاجية",
      "body": "الفقرة الحجاجية تُبنى على موقف واضح وحجج مرتبة وأدوات ربط ثم خاتمة تُثبّت الفكرة. وطلب الكتاب كتابتها في الدرس الأول من الوحدة الأولى بموضوع «التطور العلمي بين البشائر والخسائر».",
      "points": [
@@ -10362,6 +10410,7 @@
     {
      "id": "arabic/t2",
      "sec": "التعبير",
+     "secId": "tabir",
      "title": "الفقرة النقدية والمقالة النقدية",
      "body": "النقد تعليل للحكم بحجة من النص، والفقرة النقدية صورة مصغرة من المقالة النقدية التي تُبنى على مقدمة وعرض وخاتمة. وطلب الكتاب فقرة نقدية في الدرس الثاني، ومقالة نقدية في التقييم الأسبوعي للوحدة الأولى.",
      "points": [
@@ -10373,6 +10422,7 @@
     {
      "id": "arabic/t3",
      "sec": "التعبير",
+     "secId": "tabir",
      "title": "بناء الموقف الحجاجي والإيجاز في التعبير",
      "body": "بناء الموقف الحجاجي يقتضي عرض الرأي والرأي المقابل ثم الترجيح بالحجة، مع الإيجاز والبعد عن الاستطراد. وطلب الكتاب ذلك في الوحدة الثالثة حول العالمية والخصوصية.",
      "points": [
@@ -10384,6 +10434,7 @@
     {
      "id": "arabic/s1",
      "sec": "النصوص والأدب",
+     "secId": "nusus",
      "title": "من روائع الأدب (عودة الروح، شمس وليل)",
      "body": "«من روائع الأدب» باب مستقل في الكتاب يضم نصوصًا نثرية إلى جانب النصوص القرائية: «عودة الروح» في الوحدة الأولى، و«شمس وليل» في الثانية، والنص المتحرر في الثالثة، ويُسأل فيها عن الشخصية والتحول والموقف.",
      "points": [
@@ -10395,6 +10446,7 @@
     {
      "id": "arabic/s2",
      "sec": "النصوص والأدب",
+     "secId": "nusus",
      "title": "النص المتحرر والنص المسموع",
      "body": "النص المتحرر يقيس مهارات القراءة على نص لم يسبق دراسته، والنص المسموع يقيس الفهم السماعي والربط بالنص القرائي. وكلاهما حاضر في تقييمات الفصل الأول في الوحدات الثلاث.",
      "points": [
@@ -12506,6 +12558,7 @@
     {
      "id": "english/e1",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 1 - Lesson 1: Social Media and Self-Image",
      "body": "The lesson looks at how image-based social media shapes the way teenagers see themselves. It gives the vocabulary for that effect: a curated account, the highlight-reel effect, social comparison, mindful consumption, and personal agency. It also trains you to spot persuasive language, separating neutral, hedged sentences from absolute claims, and to name techniques such as intensifiers, absolute words and rhetorical questions.",
      "points": [
@@ -12519,6 +12572,7 @@
     {
      "id": "english/e2",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 1 - Lesson 2: Exploring Modern Lifestyles",
      "body": "The lesson moves from screen habits to everyday lifestyle choices: sleep, exercise, diet and attention. Its key vocabulary is sedentary, balanced, mindful consumption and well-being, with the contrast between an active routine and one with very little movement. The grammar work is on relative and participle clauses, describing people and habits accurately.",
      "points": [
@@ -12531,6 +12585,7 @@
     {
      "id": "english/e3",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 1 - Lesson 3: Whose Responsibility Is It?",
      "body": "The lesson asks who is responsible for health: the individual, the family, schools, or the wider environment. It separates personal agency and self-efficacy from structural barriers such as unsafe neighbourhoods or expensive facilities, and it introduces the nudge, a gentle push that encourages better choices without removing freedom. Resilience is presented as the ability to recover and adapt when difficulties appear.",
      "points": [
@@ -12544,6 +12599,7 @@
     {
      "id": "english/e4",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 1 - Lesson 4: Understanding Mental Health",
      "body": "The lesson deals with mental health and with how evidence about it should be read. It shows that a small or unrepresentative sample weakens a claim, and it links access to counselling to real outcomes for students. Vocabulary includes sedentary, nutritionist and well-being, and the grammar focus is modal verbs of possibility and recommendation.",
      "points": [
@@ -12557,6 +12613,7 @@
     {
      "id": "english/e5",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 2 - Lesson 1: Leisure Time",
      "body": "The lesson is about leisure and screen time: how people set boundaries, why some games are described as addictive, and what a healthy balance looks like. It returns to neutral versus absolute language, and to the rhetorical question as a persuasive device. Mindful is treated as a key word: attentive and aware of what you are doing.",
      "points": [
@@ -12570,6 +12627,7 @@
     {
      "id": "english/e6",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 2 - Lesson 2: Creative Arts as Leisure Activities",
      "body": "The lesson explores creative arts as leisure: chess, music, drawing and performance. Vocabulary includes being absorbed in an activity, a rehearsal before a public performance, and authentic as genuine and true to its source. Cognitive flexibility, the ability to adjust your approach when circumstances change, is a central idea. Grammar work covers verbs followed by gerunds, as in enjoy creating.",
      "points": [
@@ -12583,6 +12641,7 @@
     {
      "id": "english/e7",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 2 - Lesson 3: Sport and Physical Activity as Leisure",
      "body": "The lesson treats sport and physical activity as leisure rather than competition alone. It works on access as the opportunity or right to use something, and on flow, the state of losing track of time in an activity that challenges you but stays within your ability. Word formation is practised across the family of a word, from significance to participation to compete.",
      "points": [
@@ -12595,6 +12654,7 @@
     {
      "id": "english/e8",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 2 - Lesson 4: Not Exactly a Relaxing Day",
      "body": "The lesson centres on a narrative text about a day that turns out not to be relaxing. Vocabulary work covers wore on as time passing gradually and a pedal stroke as one push of a pedal. It also asks which features suit a diary entry, where personal reflection matters, as against a report or a set of instructions.",
      "points": [
@@ -12607,6 +12667,7 @@
     {
      "id": "english/e9",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 3 - Lesson 1: Sites of Memory",
      "body": "The lesson is about places that carry historical meaning, such as Karnak and other sites of memory. It builds the vocabulary for describing them: massive and its opposite tiny, ancient, impressive. Grammar work covers prepositional phrases of time, choosing in, on, during and for correctly with periods, dates and durations.",
      "points": [
@@ -12619,6 +12680,7 @@
     {
      "id": "english/e10",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 3 - Lesson 2: The Museum as a Storyteller",
      "body": "The lesson looks at museums as storytellers: who selects the objects, how they are arranged, and what the arrangement says. Vocabulary includes curator, chronological order, multilingual, colossal and interactive. It also practises discourse markers, distinguishing On the other hand for an opposite view from In my opinion, In conclusion and For example.",
      "points": [
@@ -12631,6 +12693,7 @@
     {
      "id": "english/e11",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 3 - Lesson 3: The Viral Past",
      "body": "The lesson deals with history that spreads online, often before it is checked. It introduces viral claims, verification, and words such as significant, trivial, remarkable and accurate. The aim is to judge a historical claim by its evidence rather than by how widely it is shared.",
      "points": [
@@ -12643,6 +12706,7 @@
     {
      "id": "english/e12",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 3 - Lesson 4: Social Media and Historical Events",
      "body": "The lesson connects social media with historical events and discoveries. Vocabulary covers submerged, documentation, excavation, accuracy and tradition, with photographs, maps and notes presented as documentation of a find. It asks how a discovery becomes public knowledge, and how evidence should be weighed when a story spreads online.",
      "points": [
@@ -12655,6 +12719,7 @@
     {
      "id": "english/e13",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 4 - Lesson 1: Food Waste",
      "body": "The lesson takes food waste as its topic and uses a formal report as its model text. Vocabulary includes leftover food, storage and consumption, with significantly meaning in an important or noticeable way. Grammar work is on fronting, moving a phrase to the start of the sentence for emphasis, as in As a result of poor storage, bread goes bad quickly. Generosity appears as the quality of being kind and willing to give.",
      "points": [
@@ -12667,6 +12732,7 @@
     {
      "id": "english/e14",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 4 - Lesson 2: Beyond the Brand",
      "body": "The lesson asks what a brand actually is beyond its logo. It introduces brand loyalty, the repeated buying of a brand because of an emotional or personal connection, and works on explaining meaning in context. The central idea is that a brand connects products with feelings, values and trust, not just a visual mark.",
      "points": [
@@ -12678,6 +12744,7 @@
     {
      "id": "english/e15",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 4 - Lesson 3: Digital Consumption",
      "body": "The lesson deals with digital consumption: apps, notifications, scrolling and attention. Vocabulary includes scroll, app, notification, concentration and access. It also works on the structure of a balanced review, which states strengths and limitations before reaching a conclusion, instead of praising or condemning outright.",
      "points": [
@@ -12690,6 +12757,7 @@
     {
      "id": "english/e16",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 4 - Lesson 4: Black Friday and Sales Culture",
      "body": "The lesson examines sales culture through Black Friday: how urgency and the fear of missing out are used to push a purchase. It also practises the present perfect, has or have plus the past participle, with correct agreement between singular and plural subjects. The aim is to read an offer critically and to write accurate sentences about what has happened.",
      "points": [
@@ -12702,6 +12770,7 @@
     {
      "id": "english/e17",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 5 - Lesson 1: The Climate Crisis",
      "body": "The lesson introduces the climate crisis and its vocabulary: greenhouse gases, emissions, biodiversity, consensus and sustainability. It shows biodiversity as the variety of plant and animal life in an area and consensus as general agreement in a group. Grammar work covers connectors, distinguishing due to, which is followed by a noun phrase, from because and since, which introduce a clause.",
      "points": [
@@ -12714,6 +12783,7 @@
     {
      "id": "english/e18",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 5 - Lesson 2: Renewable Energy - Powering a Sustainable Future",
      "body": "The lesson covers renewable energy: solar, wind, hydro and geothermal, set against fossil fuels, coal and natural gas. Wind turbines harness the kinetic energy of the moving air, and geothermal energy comes from the Earth's heat. Modal verbs are practised for function, with should for a recommendation and might for a weak possibility.",
      "points": [
@@ -12726,6 +12796,7 @@
     {
      "id": "english/e19",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 5 - Lesson 3: Greening Projects in Egypt",
      "body": "The lesson looks at greening projects in Egypt and at the language used to describe them. Vocabulary includes initiative, emissions, recycling and sustainability, the ability to meet present needs without harming future generations. It also trains adverbs, separating frequency words such as regularly from degree words such as significantly.",
      "points": [
@@ -12739,6 +12810,7 @@
     {
      "id": "english/e20",
      "sec": "الوحدات (Units 1-5)",
+     "secId": "units",
      "title": "Unit 5 - Lesson 4: Individual and Collective Actions",
      "body": "The lesson connects individual habits with collective action on the environment. Vocabulary includes participation, innovation, determination and communication, and eco-activism is presented as organised action such as a community recycling campaign. The argument is that young environmental leaders create change through innovation combined with community work, not through isolation.",
      "points": [
@@ -12751,6 +12823,7 @@
     {
      "id": "english/e21",
      "sec": "الرواية (The Lost World)",
+     "secId": "novel",
      "title": "Story: The Lost World — Chapter 1: A Dream of Adventure",
      "body": "The novel opens with Malone, a young journalist, who is unhappy with routine reporting. Gladys's words about courage push him to ask Mr McArdle for a dangerous assignment. To reach Professor Challenger he pretends to be a science student, and the chapter closes on a warning and an unsettling first meeting.",
      "points": [
@@ -12763,6 +12836,7 @@
     {
      "id": "english/e22",
      "sec": "الرواية (The Lost World)",
+     "secId": "novel",
      "title": "Story: The Lost World — Chapter 2: Professor Challenger's Secret",
      "body": "Challenger's violent temper nearly ends the interview, but he invites Malone back and shows him Maple White's sketchbook, a damaged photograph and a wing fragment. He argues that prehistoric animals could survive on an isolated plateau and refuses to reveal the exact location. Malone's scepticism gives way to growing belief.",
      "points": [
@@ -12775,6 +12849,7 @@
     {
      "id": "english/e23",
      "sec": "الرواية (The Lost World)",
+     "secId": "novel",
      "title": "Story: The Lost World — Chapter 3",
      "body": "A public dispute with Professor Summerlee leads to an expedition to test Challenger's claims. Malone and Lord John Roxton join, and the team is made up of four very different men. Challenger keeps control of the route: he sends a blank sheet of paper and then appears in Manaos himself.",
      "points": [
@@ -12787,6 +12862,7 @@
     {
      "id": "english/e24",
      "sec": "الرواية (The Lost World)",
+     "secId": "novel",
      "title": "Story: The Lost World — Chapter 4: Into the Unknown",
      "body": "The journey leaves the ship behind: canoe, then foot, then a climb to the plateau across a tree used as a bridge. Once the explorers are across, Gomez destroys the bridge and they are cut off. Zambo's loyalty stands against Gomez's betrayal.",
      "points": [
@@ -12799,6 +12875,7 @@
     {
      "id": "english/e25",
      "sec": "الرواية (The Lost World)",
+     "secId": "novel",
      "title": "Story: The Lost World — Chapter 5: Trapped in the Lost World",
      "body": "On the plateau the explorers see iguanodons and pterodactyls, and Challenger's claim is proved before their eyes. The pterodactyl swamp forces a fast escape, and the damaged supplies at Fort Challenger warn of another danger. Summerlee's scepticism finally breaks.",
      "points": [
@@ -12811,6 +12888,7 @@
     {
      "id": "english/w1",
      "sec": "الكتابة (Writing)",
+     "secId": "writing",
      "title": "Writing: sentence function in a paragraph and an essay",
      "body": "Unit 4's assessment tests sentence function: recognising the sentence that introduces the topic, the sentence that gives an example for a stated reason, and the sentence that opens a body paragraph. The connector at the start of the sentence usually announces which of these jobs it is doing.",
      "points": [
@@ -12822,6 +12900,7 @@
     {
      "id": "english/w2",
      "sec": "الكتابة (Writing)",
+     "secId": "writing",
      "title": "Writing: the analytical paragraph (150-180 words)",
      "body": "The analytical paragraph set in Unit 3 asks the writer to describe a site, explain what it preserves and why it still matters today, and to do it with at least three prepositional phrases of place and time. Description alone is not enough: the paragraph must explain significance.",
      "points": [
@@ -12833,6 +12912,7 @@
     {
      "id": "english/w3",
      "sec": "الكتابة (Writing)",
+     "secId": "writing",
      "title": "Writing: the argumentative paragraph",
      "body": "The argumentative paragraphs in Unit 5 ask for a claim, evidence, a concession to the opposing view, and specific connectors: cause-and-effect in the first task, adverbials of degree and frequency in the second.",
      "points": [
@@ -12844,6 +12924,7 @@
     {
      "id": "english/w4",
      "sec": "الكتابة (Writing)",
+     "secId": "writing",
      "title": "Writing: the analytical essay (150-180 words)",
      "body": "The analytical essay in Units 1 and 2 presents a choice between projects and asks for a decision plus an answer to who should be responsible. The Unit 2 version adds «to what extent», which demands a judgment supported across the essay.",
      "points": [
@@ -12855,6 +12936,7 @@
     {
      "id": "english/w5",
      "sec": "الكتابة (Writing)",
+     "secId": "writing",
      "title": "Writing: the discursive essay",
      "body": "The discursive essay weighs different views before concluding. In term 1 it appears twice: on social media bringing Egyptian discoveries to the world, and on whether people make better decisions when they slow down and verify information.",
      "points": [
@@ -12866,6 +12948,7 @@
     {
      "id": "english/w6",
      "sec": "الكتابة (Writing)",
+     "secId": "writing",
      "title": "Writing: the formal report",
      "body": "The formal report in Unit 4 has a fixed shape: two causes, two realistic recommendations and a conclusion, in a formal impersonal tone, with at least one example of fronting.",
      "points": [
@@ -12877,6 +12960,7 @@
     {
      "id": "english/w7",
      "sec": "الكتابة (Writing)",
+     "secId": "writing",
      "title": "Writing: the review",
      "body": "The review in Unit 4 asks for a named app, an overall impression, two benefits with specific examples, two drawbacks including how the design affects time and attention, and a recommendation that names the audience it suits.",
      "points": [
@@ -12888,6 +12972,7 @@
     {
      "id": "english/w8",
      "sec": "الكتابة (Writing)",
+     "secId": "writing",
      "title": "Writing: the opinion article",
      "body": "The opinion article in Unit 4 takes a position on a brand-and-quality question and defends it: a short headline, a clear opinion, two reasons supported by examples or evidence, one concession, and a strong conclusion.",
      "points": [
