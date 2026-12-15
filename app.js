@@ -45,12 +45,15 @@ function subjectById(id) {
 function sectionsOf(sub) { return (sub && sub.sections) || []; }
 function sectionTitle(sec) { return (sec && (sec.title || sec.name)) || ''; }
 function allLessons(sub) {
-  var out = [];
-  sectionsOf(sub).forEach(function (sec) {
-    (sec.lessons || []).forEach(function (l) { out.push(l); });
-  });
-  ((sub && sub.lessons) || []).forEach(function (l) { out.push(l); });
-  return out;
+  var secs = sectionsOf(sub);
+  if (secs.length) {
+    var out = [];
+    secs.forEach(function (sec) {
+      (sec.lessons || []).forEach(function (l) { out.push(l); });
+    });
+    return out;
+  }
+  return (sub && sub.lessons) || [];
 }
 function lessonById(sub, id) {
   var l = allLessons(sub).filter(function (x) { return x.id === id; });
