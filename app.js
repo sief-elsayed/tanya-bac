@@ -42,15 +42,37 @@ function subjectById(id) {
   var s = (DATA.subjects || []).filter(function (x) { return x.id === id; });
   return s.length ? s[0] : null;
 }
+function sectionsOf(sub) { return (sub && sub.sections) || []; }
+function sectionTitle(sec) { return (sec && (sec.title || sec.name)) || ''; }
+function allLessons(sub) {
+  var out = [];
+  sectionsOf(sub).forEach(function (sec) {
+    (sec.lessons || []).forEach(function (l) { out.push(l); });
+  });
+  ((sub && sub.lessons) || []).forEach(function (l) { out.push(l); });
+  return out;
+}
 function lessonById(sub, id) {
-  var l = ((sub && sub.lessons) || []).filter(function (x) { return x.id === id; });
+  var l = allLessons(sub).filter(function (x) { return x.id === id; });
   return l.length ? l[0] : null;
+}
+function sectionById(sub, id) {
+  var s = sectionsOf(sub).filter(function (x) { return x.id === id; });
+  return s.length ? s[0] : null;
+}
+function sectionOfLesson(sub, lid) {
+  var found = null;
+  sectionsOf(sub).forEach(function (sec) {
+    if (found) return;
+    if ((sec.lessons || []).some(function (l) { return l.id === lid; })) found = sec;
+  });
+  return found;
 }
 function questionsOf(lesson) { return (lesson && lesson.questions) || []; }
 function ideasOf(lesson) { return (lesson && lesson.ideas) || []; }
 
 function subjectStats(sub) {
-  var lessons = sub.lessons || [];
+  var lessons = allLessons(sub);
   var totalQ = 0, answered = 0, ready = 0;
   lessons.forEach(function (l) {
     var qs = questionsOf(l);
@@ -63,7 +85,7 @@ function subjectStats(sub) {
       });
     }
   });
-  return { lessons: lessons.length, ready: ready, totalQ: totalQ, answered: answered };
+  return { lessons: lessons.length, ready: ready, totalQ: totalQ, answered: answered, sections: sectionsOf(sub).length };
 }
 
 /* ---------- chrome ---------- */
@@ -88,6 +110,7 @@ function render() {
   if (p[0] === 's' && p[2] === 'l' && p[4] === 'q') return renderQuestion(p[1], p[3], parseInt(p[5], 10) || 0);
   if (p[0] === 's' && p[2] === 'l' && p[4] === 'r') return renderResult(p[1], p[3]);
   if (p[0] === 's' && p[2] === 'l') return renderLesson(p[1], p[3]);
+  if (p[0] === 's' && p[2] === 'se') return renderLessons(p[1], p[3]);
   if (p[0] === 's') return renderLessons(p[1]);
   return renderSubjects();
 }
@@ -112,8 +135,9 @@ function renderSubjects() {
     var st = subjectStats(sub);
     var hasContent = st.totalQ > 0;
     var termTxt = sub.term ? ('الترم ' + (sub.term === 1 ? 'الأول' : 'التاني') + ' · ') : '';
+    var secTxt = st.sections ? (ar(st.sections) + ' أقسام · ') : '';
     var meta = st.lessons
-      ? (termTxt + ar(st.lessons) + ' درس · ' + (hasContent ? ar(st.ready) + ' فيهم أسئلة · ' + ar(st.answered) + ' من ' + ar(st.totalQ) + ' سؤال متحل' : 'المحتوى لسه مش جاهز'))
+      ? (termTxt + secTxt + ar(st.lessons) + ' درس · ' + (hasContent ? ar(st.ready) + ' فيهم أسئلة · ' + ar(st.answered) + ' من ' + ar(st.totalQ) + ' سؤال متحل' : 'المحتوى لسه مش جاهز'))
       : 'المحتوى لسه مش جاهز';
     var pct = st.totalQ ? Math.round(st.answered / st.totalQ * 100) : 0;
     html += '<a class="card subject" href="#/s/' + esc(sub.id) + '">';
@@ -142,18 +166,59 @@ function renderSubjects() {
   });
 }
 
-function renderLessons(sid) {
+function renderSections(sid) {
   var sub = subjectById(sid);
   if (!sub) { go('#/'); return; }
-  setTop(true, sub.name, sub.term ? ('الترم ' + (sub.term === 1 ? 'الأول' : 'التاني') + ' · الدروس') : 'الدروس');
-  var lessons = sub.lessons || [];
+  setTop(true, sub.name, sub.term ? ('الترم ' + (sub.term === 1 ? 'الأول' : 'التاني') + ' · الأقسام') : 'الأقسام');
+  var secs = sectionsOf(sub);
+  var html = '';
+  if (sub.note) html += '<div class="card"><p class="note" style="font-size:13.5px">' + esc(sub.note) + '</p></div>';
+  html += '<div class="list">';
+  secs.forEach(function (sec, i) {
+    var lessons = sec.lessons || [];
+    var totalQ = 0, answered = 0;
+    lessons.forEach(function (l) {
+      totalQ += questionsOf(l).length;
+      var r = PROGRESS[sub.id + '/' + l.id];
+      if (r && r.answers) {
+        Object.keys(r.answers).forEach(function (k) {
+          if (r.answers[k] !== null && r.answers[k] !== undefined) answered++;
+        });
+      }
+    });
+    var pct = totalQ ? Math.round(answered / totalQ * 100) : 0;
+    var meta = ar(lessons.length) + ' درس · ' + (totalQ ? ar(answered) + ' من ' + ar(totalQ) + ' سؤال متحل' : 'المحتوى لسه مش جاهز');
+    html += '<a class="card lesson" href="#/s/' + esc(sub.id) + '/se/' + esc(sec.id) + '">';
+    html += '<div class="num">' + ar(i + 1) + '</div>';
+    html += '<div class="body"><div class="title" dir="auto">' + esc(sectionTitle(sec) || sec.id) + '</div>';
+    if (sec.summary) html += '<div class="meta" style="font-size:12.5px;color:var(--muted)" dir="auto">' + esc(sec.summary) + '</div>';
+    html += '<div class="meta">' + esc(meta) + '</div>';
+    if (totalQ) html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
+    html += '</div></a>';
+  });
+  html += '</div>';
+  view.innerHTML = html;
+}
+
+function renderLessons(sid, secId) {
+  var sub = subjectById(sid);
+  if (!sub) { go('#/'); return; }
+  if (sectionsOf(sub).length && !secId) return renderSections(sid);
+  var sec = secId ? sectionById(sub, secId) : null;
+  if (secId && !sec) { go('#/s/' + sid); return; }
+  var headTitle = sec ? (sectionTitle(sec) || sub.name) : sub.name;
+  var headSub = sec ? sub.name : (sub.term ? ('الترم ' + (sub.term === 1 ? 'الأول' : 'التاني') + ' · الدروس') : 'الدروس');
+  setTop(true, headTitle, headSub);
+  var lessons = sec ? (sec.lessons || []) : (sub.lessons || []);
   var html = '';
   if (!lessons.length) {
-    html += '<div class="card"><div class="empty"><div class="big">المحتوى لسه مش جاهز</div>مفيش دروس متضافة للمادة دي لحد دلوقتي.</div></div>';
+    html += '<div class="card"><div class="empty"><div class="big">المحتوى لسه مش جاهز</div>' +
+            (sec ? 'مفيش دروس متضافة للقسم ده لحد دلوقتي.' : 'مفيش دروس متضافة للمادة دي لحد دلوقتي.') + '</div></div>';
     view.innerHTML = html;
     return;
   }
-  if (sub.note) html += '<div class="card"><p class="note" style="font-size:13.5px">' + esc(sub.note) + '</p></div>';
+  if (!sec && sub.note) html += '<div class="card"><p class="note" style="font-size:13.5px">' + esc(sub.note) + '</p></div>';
+  if (sec && sec.summary) html += '<div class="card"><p class="note" style="font-size:13.5px" dir="auto">' + esc(sec.summary) + '</p></div>';
   var lastUnit = null;
   lessons.forEach(function (l, i) {
     if (l.unit && l.unit !== lastUnit) {
@@ -195,7 +260,8 @@ function renderLessons(sid) {
 function renderLesson(sid, lid) {
   var sub = subjectById(sid), lesson = lessonById(sub, lid);
   if (!sub || !lesson) { go('#/'); return; }
-  setTop(true, lesson.title, sub.name);
+  var lessonSec = sectionOfLesson(sub, lid);
+  setTop(true, lesson.title, lessonSec ? (sectionTitle(lessonSec) || sub.name) : sub.name);
   var ideas = ideasOf(lesson), qs = questionsOf(lesson);
   var html = '';
   if (lesson.unit) html += '<div class="unit" style="margin-top:0">' + esc(lesson.unit) + '</div>';
