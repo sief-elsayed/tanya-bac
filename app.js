@@ -250,6 +250,7 @@ function render() {
     if (p[1] === 'r') return renderBoxResult();
     return renderMistakes();
   }
+  if (p[0] === 'ideas') return renderIdeas(p[1] || null, (p[2] === 'se' && p[3]) ? p[3] : null);
   if (p[0] === 'plan') return renderPlan();
   if (p[0] === 'exam') {
     if (p[1] === 's' && p[2]) return renderExamScopes(p[2]);
@@ -286,6 +287,9 @@ function renderSubjects() {
   html += '<a class="card subject" href="#/exam"><div class="glyph">⏱️</div><div class="body">' +
     '<div class="name">امتحان بالوقت</div>' +
     '<div class="meta">' + metaLine(['20 سؤال في 30 دقيقة', examHistory().length ? ar(examHistory().length) + ' امتحان خلصته' : 'لسه ما عملتش امتحان']) + '</div></div></a>';
+  html += '<a class="card subject" href="#/ideas"><div class="glyph">💡</div><div class="body">' +
+    '<div class="name">أهم الأفكار</div>' +
+    '<div class="meta">' + metaLine([allIdeas().length + ' قاعدة ثابتة', 'صفحة لكل مادة وصفحة مجمعة']) + '</div></div></a>';
   html += '</div>';
   html += '<h2 class="section">المواد</h2><div class="list">';
   (DATA.subjects || []).forEach(function (sub) {
@@ -1244,6 +1248,101 @@ function renderPlan() {
   view.innerHTML = html;
   var rs = document.getElementById('planReset');
   if (rs) rs.addEventListener('click', function () { planClear(); renderPlan(); });
+}
+
+/* ---------- أهم الأفكار ---------- */
+function ideasOf(sub) { return (sub && sub.ideas) || []; }
+function allIdeas() {
+  var out = [];
+  (DATA.subjects || []).forEach(function (sub) {
+    ideasOf(sub).forEach(function (r) { out.push({ sub: sub, rule: r }); });
+  });
+  return out;
+}
+function ruleCard(sub, r, showSub) {
+  var html = '<article class="rule" data-id="' + esc(r.id) + '">';
+  html += '<button class="rulehead" type="button" aria-expanded="false">';
+  html += '<span class="rtitle" dir="auto">' + esc(r.title) + '</span>';
+  html += '<span class="chev" aria-hidden="true">+</span></button>';
+  if (showSub) html += '<div class="rsub">' + esc(sub.name) + (r.sec ? ' — ' + esc(r.sec) : '') + '</div>';
+  if (r.body) html += '<p class="rbody clamp" dir="auto">' + esc(r.body) + '</p>';
+  if (r.points && r.points.length) {
+    html += '<ul class="rpoints" hidden>';
+    r.points.forEach(function (p) { html += '<li dir="auto">' + esc(p) + '</li>'; });
+    html += '</ul>';
+  } else if (!r.body) {
+    html += '<p class="note">لسه مفيش تفاصيل للقاعدة دي في المحتوى.</p>';
+  }
+  html += '</article>';
+  return html;
+}
+function bindRuleToggles() {
+  Array.prototype.forEach.call(view.querySelectorAll('.rulehead'), function (btn) {
+    btn.addEventListener('click', function () {
+      var art = btn.parentNode;
+      var open = art.getAttribute('data-open') === '1';
+      art.setAttribute('data-open', open ? '0' : '1');
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      var body = art.querySelector('.rbody');
+      if (body) body.classList.toggle('clamp', open);
+      var pts = art.querySelector('.rpoints');
+      if (pts) pts.hidden = open;
+      var chev = art.querySelector('.chev');
+      if (chev) chev.textContent = open ? '+' : '−';
+    });
+  });
+}
+function renderIdeas(sid, secId) {
+  var sub = sid ? subjectById(sid) : null;
+  if (sid && !sub) { go('#/ideas'); return; }
+  var items = sid ? ideasOf(sub).map(function (r) { return { sub: sub, rule: r }; }) : allIdeas();
+  if (sid && secId && sub) {
+    var secObj = sectionById(sub, secId);
+    var secTitle = secObj ? sectionTitle(secObj) : '';
+    items = items.filter(function (it) { return it.rule.sec === secTitle; });
+  }
+  setTop(true, 'أهم الأفكار', sid ? (sub ? sub.name : '') : 'كل المواد');
+  var html = '<div class="card"><p class="note">القواعد الثابتة اللي متتغيرش، مجموعة من ملخصات الدروس وأهم أفكارها. دوس على أي قاعدة تتفتح لك بتفاصيلها.</p>';
+  html += '<div class="meta">' + metaLine([items.length + ' قاعدة', (DATA.subjects || []).length + ' مواد']) + '</div>';
+  if (!sid) {
+    html += '<div class="filters">';
+    html += '<a class="chip on" href="#/ideas">الكل</a>';
+    (DATA.subjects || []).forEach(function (s) {
+      html += '<a class="chip" href="#/ideas/' + esc(s.id) + '">' + esc(s.name) + ' <span class="cnt">(' + ideasOf(s).length + ')</span></a>';
+    });
+    html += '</div>';
+  } else {
+    html += '<div class="filters"><a class="chip" href="#/ideas">كل المواد</a>';
+    (DATA.subjects || []).forEach(function (s) {
+      html += '<a class="chip' + (s.id === sid && !secId ? ' on' : '') + '" href="#/ideas/' + esc(s.id) + '">' + esc(s.name) + '</a>';
+    });
+    html += '</div>';
+    if (sectionsOf(sub).length) {
+      html += '<div class="filters"><a class="chip' + (!secId ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '">كل الأقسام</a>';
+      sectionsOf(sub).forEach(function (sec) {
+        var n = ideasOf(sub).filter(function (r) { return r.sec === sectionTitle(sec); }).length;
+        html += '<a class="chip' + (secId === sec.id ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/se/' + esc(sec.id) + '">' + esc(sectionTitle(sec)) + ' <span class="cnt">(' + n + ')</span></a>';
+      });
+      html += '</div>';
+    }
+  }
+  html += '</div>';
+  if (!items.length) {
+    html += '<div class="card"><div class="empty"><div class="big">لسه مفيش قواعد</div>أهم أفكار المادة هتظهر هنا أول ما تتضاف.</div></div>';
+    view.innerHTML = html;
+    return;
+  }
+  var lastGroup = null;
+  items.forEach(function (it) {
+    var g = sid ? (it.rule.sec || '') : it.sub.name;
+    if (g !== lastGroup) {
+      html += '<h2 class="section">' + esc(g || it.sub.name) + '</h2>';
+      lastGroup = g;
+    }
+    html += ruleCard(it.sub, it.rule, false);
+  });
+  view.innerHTML = html;
+  bindRuleToggles();
 }
 
 /* ---------- install + offline ---------- */
