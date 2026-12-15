@@ -23,7 +23,7 @@ function esc(s) {
   });
 }
 function ar(n) {
-  return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[+d]; });
+  return String(n);
 }
 function metaLine(parts) {
   return parts.filter(Boolean).map(function (t) {
@@ -285,7 +285,7 @@ function renderSubjects() {
     (boxN ? '<div class="badge">' + ar(boxN) + '</div>' : '') + '</div></a>';
   html += '<a class="card subject" href="#/exam"><div class="glyph">⏱️</div><div class="body">' +
     '<div class="name">امتحان بالوقت</div>' +
-    '<div class="meta">' + metaLine(['٢٠ سؤال في ٣٠ دقيقة', examHistory().length ? ar(examHistory().length) + ' امتحان خلصته' : 'لسه ما عملتش امتحان']) + '</div></div></a>';
+    '<div class="meta">' + metaLine(['20 سؤال في 30 دقيقة', examHistory().length ? ar(examHistory().length) + ' امتحان خلصته' : 'لسه ما عملتش امتحان']) + '</div></div></a>';
   html += '</div>';
   html += '<h2 class="section">المواد</h2><div class="list">';
   (DATA.subjects || []).forEach(function (sub) {
