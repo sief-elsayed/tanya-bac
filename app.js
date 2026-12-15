@@ -1360,7 +1360,7 @@ function renderIdeas(sid, secId) {
   }
   setTop(true, 'أهم الأفكار', sid ? (sub ? sub.name : '') : 'كل المواد');
   var html = '<div class="card"><p class="note">القواعد الثابتة اللي متتغيرش، مجموعة من ملخصات الدروس وأهم أفكارها. دوس على أي قاعدة تتفتح لك بتفاصيلها.</p>';
-  html += '<div class="meta">' + metaLine([items.length + ' قاعدة', (DATA.subjects || []).length + ' مواد']) + '</div>';
+  html += '<div class="meta">' + metaLine([items.length + ' قاعدة', sid && sub ? sub.name : (DATA.subjects || []).length + ' مواد']) + '</div>';
   if (!sid) {
     html += '<div class="filters">';
     html += '<a class="chip on" href="#/ideas">الكل</a>';
