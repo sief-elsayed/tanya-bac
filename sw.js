@@ -1,9 +1,9 @@
-var CACHE = 'bac-shell-v22';
+var CACHE = 'bac-shell-v23';
 var ASSETS = [
   './',
   './index.html',
-  './styles.css?v=22',
-  './app.js?v=22',
+  './styles.css?v=23',
+  './app.js?v=23',
   './manifest.json',
   './data/content.json',
   './icons/icon-192.png',

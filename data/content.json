@@ -10531,6 +10531,84 @@
          "explain": "The sentence is a question asked for effect rather than for an answer, which is a rhetorical question.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "An account that shows only selected achievements and removes ordinary moments is best called:",
+         "options": [
+          "curated",
+          "honest",
+          "complete",
+          "random"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines a curated account as one built from carefully selected material.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Judging your ordinary day against an influencer's best moments is:",
+         "options": [
+          "self-efficacy",
+          "social comparison",
+          "mindful consumption",
+          "resilience"
+         ],
+         "answer": 1,
+         "explain": "The lesson names this habit social comparison.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which sentence uses neutral, hedged language?",
+         "options": [
+          "Everyone is always fooled by social media.",
+          "Only influencers care about image.",
+          "Some students may feel pressure from curated posts.",
+          "Nobody ever posts honestly."
+         ],
+         "answer": 2,
+         "explain": "Neutral language avoids absolutes (always, only, everyone) and uses hedges such as may and some.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A question asked for effect rather than for an answer is a:",
+         "options": [
+          "relative clause",
+          "modal verb",
+          "participle clause",
+          "rhetorical question"
+         ],
+         "answer": 3,
+         "explain": "The lesson defines the rhetorical question as a persuasive technique.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which of these is a persuasive technique named in the unit?",
+         "options": [
+          "intensifiers and absolute words",
+          "relative clauses",
+          "prepositional phrases",
+          "gerunds"
+         ],
+         "answer": 0,
+         "explain": "The unit lists intensifiers and absolute words among persuasive techniques.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The word «always» in a claim usually signals:",
+         "options": [
+          "a hedge",
+          "an absolute that weakens neutral reporting",
+          "a modal of possibility",
+          "a participle clause"
+         ],
+         "answer": 1,
+         "explain": "Absolutes such as always and everyone are the opposite of hedged, neutral wording.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
         }
        ]
       },
@@ -10548,12 +10626,12 @@
         {
          "q": "Doctors recommend regular exercise to counter the effects of a/an .......... routine.",
          "options": [
-          "sedentary",
           "active",
           "energetic",
+          "sedentary",
           "mindful"
          ],
-         "answer": 0,
+         "answer": 2,
          "explain": "A sedentary routine is one with very little physical movement, and exercise counters its effects.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10562,11 +10640,11 @@
          "q": "Mindful consumption includes being aware of ............",
          "options": [
           "only the amount of food on a plate",
-          "food, media, products, and information we take in",
           "only the number of hours spent studying",
-          "competitive sports results"
+          "competitive sports results",
+          "food, media, products, and information we take in"
          ],
-         "answer": 1,
+         "answer": 3,
          "explain": "Mindful consumption covers everything we take in, not food alone.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10574,13 +10652,104 @@
         {
          "q": "Maintaining physical health and mental balance is essential for achieving overall well-being. Based on the context, what does \"well-being\" mean?",
          "options": [
+          "A state of being healthy, comfortable, and happy",
           "The ability to succeed in difficult tasks",
           "The habit of following a strict daily routine",
-          "A state of being healthy, comfortable, and happy",
           "A feeling of excitement caused by achievement"
          ],
-         "answer": 2,
+         "answer": 0,
          "explain": "Well-being is a state of being healthy, comfortable and happy.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A routine with very little movement is described as:",
+         "options": [
+          "mindful",
+          "sedentary",
+          "authentic",
+          "resilient"
+         ],
+         "answer": 1,
+         "explain": "The lesson defines a sedentary routine as one involving very little movement.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Mindful consumption means:",
+         "options": [
+          "buying as much as possible",
+          "avoiding all media",
+          "being aware of the food, media, products and information we take in",
+          "exercising daily"
+         ],
+         "answer": 2,
+         "explain": "The lesson defines it as awareness of what we consume.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Well-being means:",
+         "options": [
+          "a strict diet",
+          "regular gym training",
+          "financial success",
+          "a state of being healthy, comfortable and happy"
+         ],
+         "answer": 3,
+         "explain": "That is the definition given in the lesson.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Students who sit for hours» — «who sit for hours» is:",
+         "options": [
+          "a relative clause",
+          "a participle clause",
+          "a gerund phrase",
+          "a prepositional phrase"
+         ],
+         "answer": 0,
+         "explain": "A relative clause begins with a relative pronoun such as who and describes the noun.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Working late, she forgot her meal» — «Working late» is:",
+         "options": [
+          "a relative clause",
+          "a participle clause",
+          "a modal verb",
+          "an absolute phrase"
+         ],
+         "answer": 1,
+         "explain": "A participle clause uses an -ing form to describe the subject.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The lesson's grammar focus is:",
+         "options": [
+          "conditionals",
+          "passive voice",
+          "relative clauses and participle clauses",
+          "reported speech"
+         ],
+         "answer": 2,
+         "explain": "The lesson practises these two clause types for describing habits and people.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which habit does the lesson recommend to counter a sedentary routine?",
+         "options": [
+          "more screen time",
+          "skipping meals",
+          "later bedtimes",
+          "regular exercise"
+         ],
+         "answer": 3,
+         "explain": "The lesson states that regular exercise is recommended to counter a sedentary routine.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -10601,12 +10770,12 @@
         {
          "q": "\"Actions can improve health, even if change takes time.\" This belief best shows ............",
          "options": [
+          "self-efficacy",
           "social comparison",
           "highlight-reel effect",
-          "sedentary behavior",
-          "self-efficacy"
+          "sedentary behavior"
          ],
-         "answer": 3,
+         "answer": 0,
          "explain": "Believing that your own actions can produce results is self-efficacy.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10614,12 +10783,12 @@
         {
          "q": "Which situation is a structural barrier?",
          "options": [
-          "A neighborhood has no safe pavement or affordable sports facility.",
           "A student chooses not to bring sneakers.",
+          "A neighborhood has no safe pavement or affordable sports facility.",
           "A teenager prefers reading to football.",
           "A family reminds a child to sleep earlier."
          ],
-         "answer": 0,
+         "answer": 1,
          "explain": "A structural barrier is an obstacle in the environment, not a personal choice or preference.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10628,12 +10797,103 @@
          "q": "Which example is a nudge?",
          "options": [
           "Banning every drink except water.",
-          "Placing free water stations beside school entrances.",
           "Punishing students who buy snacks.",
+          "Placing free water stations beside school entrances.",
           "Removing all choice from the cafeteria."
          ],
-         "answer": 1,
+         "answer": 2,
          "explain": "A nudge encourages a better choice without removing freedom, unlike a ban or a punishment.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Agency means:",
+         "options": [
+          "confidence in success",
+          "obstacles in the environment",
+          "recovery after difficulty",
+          "the ability to make your own decisions and take action"
+         ],
+         "answer": 3,
+         "explain": "The lesson defines agency as the ability to decide and act.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Self-efficacy is:",
+         "options": [
+          "confidence in your ability to succeed and achieve your goals",
+          "the ability to make decisions",
+          "a gentle push toward better choices",
+          "an obstacle in the environment"
+         ],
+         "answer": 0,
+         "explain": "Self-efficacy is confidence in one's own ability, as the lesson defines it.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Unsafe neighbourhoods and expensive facilities are examples of:",
+         "options": [
+          "nudges",
+          "structural barriers",
+          "resilience",
+          "agency"
+         ],
+         "answer": 1,
+         "explain": "The lesson defines structural barriers as obstacles in the environment.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A nudge is:",
+         "options": [
+          "a strict rule",
+          "a punishment",
+          "a gentle push that encourages better choices without removing freedom",
+          "a barrier"
+         ],
+         "answer": 2,
+         "explain": "A nudge keeps freedom intact while encouraging a better choice.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Resilience means:",
+         "options": [
+          "the ability to avoid all difficulty",
+          "confidence in success",
+          "making your own decisions",
+          "the ability to recover and adapt after difficulties"
+         ],
+         "answer": 3,
+         "explain": "The lesson defines resilience as recovery and adaptation after difficulty.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Whose Responsibility Is It?» points mainly at the balance between:",
+         "options": [
+          "individual agency and structural support",
+          "wealth and poverty",
+          "school and family",
+          "health and diet"
+         ],
+         "answer": 0,
+         "explain": "The lesson weighs personal agency against structural barriers.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«A gentle push that encourages better choices without removing freedom» defines:",
+         "options": [
+          "a barrier",
+          "a nudge",
+          "agency",
+          "resilience"
+         ],
+         "answer": 1,
+         "explain": "That is the lesson's definition of a nudge.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -10689,6 +10949,97 @@
          "explain": "Sedentary means involving little physical activity, that is, inactive.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A claim based on a school survey is weakened most by:",
+         "options": [
+          "a clearly described sample",
+          "a very small or unrepresentative sample",
+          "a large sample",
+          "a written questionnaire"
+         ],
+         "answer": 1,
+         "explain": "The lesson asks which factor weakens such a claim, and the answer is the sample.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Access to counselling matters because students need:",
+         "options": [
+          "a compulsory weekly session",
+          "a diagnosis",
+          "a realistic opportunity to seek guidance",
+          "a private tutor"
+         ],
+         "answer": 2,
+         "explain": "The lesson stresses that access means a realistic chance to seek help.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Sedentary» means:",
+         "options": [
+          "very active",
+          "well rested",
+          "well fed",
+          "inactive, with little physical movement"
+         ],
+         "answer": 3,
+         "explain": "Sedentary describes a lifestyle with little movement.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A nutritionist is:",
+         "options": [
+          "a health expert who advises on diet",
+          "a sports coach",
+          "a counsellor",
+          "a pharmacist"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines a nutritionist as an expert in diet and nutrition.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Students should talk to someone.» The modal «should» expresses:",
+         "options": [
+          "possibility",
+          "recommendation",
+          "certainty",
+          "prohibition"
+         ],
+         "answer": 1,
+         "explain": "Should is used for advice and recommendation, as the lesson practises.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«It might help to speak to a counsellor.» The modal «might» expresses:",
+         "options": [
+          "recommendation",
+          "obligation",
+          "possibility",
+          "prohibition"
+         ],
+         "answer": 2,
+         "explain": "Might signals possibility, not obligation.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which claim is the strongest because of its evidence?",
+         "options": [
+          "My friend says everyone is stressed.",
+          "Students are always tired.",
+          "Nobody uses the service.",
+          "A survey of 900 students across five schools found that most wanted counselling."
+         ],
+         "answer": 3,
+         "explain": "A large, clearly described sample supports a claim; small or unrepresentative samples weaken it.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
         }
        ]
       },
@@ -10707,12 +11058,12 @@
         {
          "q": "Leila has decided not to use a phone during meals or before bed. These rules are screen-time ............",
          "options": [
-          "rehearsals",
           "boundaries",
+          "rehearsals",
           "comparisons",
           "achievements"
          ],
-         "answer": 1,
+         "answer": 0,
          "explain": "Boundaries are limits a person sets on an activity, here screen time.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10721,11 +11072,11 @@
          "q": "A game that creates a very strong need to continue playing may be described as ............",
          "options": [
           "mindful",
-          "fulfilling",
           "addictive",
+          "fulfilling",
           "authentic"
          ],
-         "answer": 2,
+         "answer": 1,
          "explain": "Addictive describes something that creates a strong need to keep doing it.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10735,11 +11086,102 @@
          "options": [
           "Screens always destroy teenagers' social lives.",
           "Every young person must completely avoid gaming for good.",
-          "Only irresponsible students spend time online chatting carelessly.",
-          "A teenager may benefit from setting regular screen breaks."
+          "A teenager may benefit from setting regular screen breaks.",
+          "Only irresponsible students spend time online chatting carelessly."
+         ],
+         "answer": 2,
+         "explain": "The neutral sentence uses may and a limited subject instead of absolute claims.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Setting screen-time boundaries means:",
+         "options": [
+          "removing the phone completely",
+          "buying a new phone",
+          "counting hours of sleep",
+          "deciding on rules such as no phone during meals"
          ],
          "answer": 3,
-         "explain": "The neutral sentence uses may and a limited subject instead of absolute claims.",
+         "explain": "The lesson defines boundaries as agreed rules for when and where screens are used.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A game that creates a very strong need to keep playing is:",
+         "options": [
+          "addictive",
+          "mindful",
+          "authentic",
+          "sedentary"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines addictive in exactly these terms.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which sentence is neutral and hedged?",
+         "options": [
+          "All games are always harmful.",
+          "Some games may encourage long sessions.",
+          "Everyone plays too much.",
+          "Nobody stops playing."
+         ],
+         "answer": 1,
+         "explain": "Neutral wording uses hedges (may) and limited quantity (some) rather than absolutes.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Mindful means:",
+         "options": [
+          "distracted",
+          "addicted",
+          "attentive and aware of what you are doing",
+          "inactive"
+         ],
+         "answer": 2,
+         "explain": "The lesson defines mindful as attentive and aware.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A rhetorical question is asked:",
+         "options": [
+          "to get information",
+          "to test knowledge",
+          "to start an exam",
+          "for effect, not for an answer"
+         ],
+         "answer": 3,
+         "explain": "The lesson defines it as a persuasive device rather than a real question.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Leisure time in the unit is discussed mainly in relation to:",
+         "options": [
+          "how it is spent and how screens shape it",
+          "how much it costs",
+          "where it happens",
+          "who organises it"
+         ],
+         "answer": 0,
+         "explain": "The unit's leisure lessons examine habits, screens and well-being.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which is a screen-time boundary?",
+         "options": [
+          "buying a bigger screen",
+          "no phone during meals",
+          "playing more at night",
+          "ignoring notifications for a year"
+         ],
+         "answer": 1,
+         "explain": "The lesson gives no phone during meals as an example of a boundary.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -10765,12 +11207,12 @@
         {
          "q": "Ali has become completely absorbed in chess. This means Ali ............",
          "options": [
-          "is giving all his attention to chess",
           "is ignoring chess to focus on tennis",
           "is forced to play chess",
+          "is giving all his attention to chess",
           "rarely plays chess"
          ],
-         "answer": 0,
+         "answer": 2,
          "explain": "Absorbed means fully engaged, giving all your attention to the activity.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10779,11 +11221,11 @@
          "q": "A practice session held before a public performance is called a ............",
          "options": [
           "boundary",
-          "rehearsal",
           "pedal stroke",
-          "comparison"
+          "comparison",
+          "rehearsal"
          ],
-         "answer": 1,
+         "answer": 3,
          "explain": "A rehearsal is the practice held before a public performance.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10791,13 +11233,104 @@
         {
          "q": "The restaurant is known for its authentic Egyptian dishes, prepared from recipes that have been used by the same family for generations. Which meaning best matches \"authentic\" as used here?",
          "options": [
+          "genuine and true to its original character or source",
           "modern and changed to suit current popular tastes",
           "unusual and difficult for most people to recognize",
-          "genuine and true to its original character or source",
           "valuable mainly because it is expensive or difficult to find"
          ],
-         "answer": 2,
+         "answer": 0,
          "explain": "Authentic here means genuine and faithful to its original source, which fits recipes kept in one family.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Being completely absorbed in an activity means:",
+         "options": [
+          "doing it quickly",
+          "giving it all your attention",
+          "doing it for money",
+          "doing it with others"
+         ],
+         "answer": 1,
+         "explain": "The lesson defines absorption as giving full attention.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A rehearsal is:",
+         "options": [
+          "a final performance",
+          "a written script",
+          "a practice session before a public performance",
+          "an audience"
+         ],
+         "answer": 2,
+         "explain": "The lesson defines a rehearsal as practice before performance.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Authentic means:",
+         "options": [
+          "copied",
+          "modern",
+          "expensive",
+          "genuine and true to its original character or source"
+         ],
+         "answer": 3,
+         "explain": "Authentic means genuine, as the lesson states.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Cognitive flexibility is:",
+         "options": [
+          "the ability to adjust ideas and approaches when circumstances change",
+          "the ability to memorise facts",
+          "physical flexibility",
+          "the ability to work alone"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines it as adjusting thinking when circumstances change.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«enjoy creating» — the verb «creating» is a:",
+         "options": [
+          "participle clause",
+          "gerund",
+          "relative pronoun",
+          "modal"
+         ],
+         "answer": 1,
+         "explain": "The lesson practises verbs followed by gerunds, as in enjoy creating.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«flow» in the lesson on leisure means:",
+         "options": [
+          "moving water",
+          "a strict timetable",
+          "losing track of time while doing something challenging you feel able to do",
+          "a rehearsal"
+         ],
+         "answer": 2,
+         "explain": "Flow is the state of deep absorption described in the unit.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«She enjoys painting» — the verb after «enjoys» is:",
+         "options": [
+          "an infinitive",
+          "a participle",
+          "a modal",
+          "a gerund"
+         ],
+         "answer": 3,
+         "explain": "The lesson practises verbs followed by gerunds, as in enjoy + -ing.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -10817,12 +11350,12 @@
         {
          "q": "\"Many people now have access to computers and the internet.\" What does \"access\" mean in this context?",
          "options": [
+          "the opportunity or right to use something",
           "the responsibility for taking care of something",
           "the ability to repair or improve something",
-          "the ownership or possession of something",
-          "the opportunity or right to use something"
+          "the ownership or possession of something"
          ],
-         "answer": 3,
+         "answer": 0,
          "explain": "Access means having the opportunity or right to use something, not owning it.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10830,12 +11363,12 @@
         {
          "q": "A teenager loses track of time while painting, feels challenged but capable, and wants to continue. This state is best described as ............",
          "options": [
-          "flow",
           "withdrawal",
+          "flow",
           "bias",
           "sedentary behavior"
          ],
-         "answer": 0,
+         "answer": 1,
          "explain": "Flow is losing track of time in an activity that is challenging yet within your ability.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10844,12 +11377,103 @@
          "q": "A teenager who spends most of the day sitting and does very little exercise is described as ............",
          "options": [
           "flexible",
-          "inactive",
           "fulfilling",
+          "inactive",
           "competitive"
          ],
-         "answer": 1,
+         "answer": 2,
          "explain": "Sitting most of the day with very little exercise is an inactive lifestyle.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Access in this lesson means:",
+         "options": [
+          "the price of something",
+          "the quality of something",
+          "the size of something",
+          "the opportunity or right to use something"
+         ],
+         "answer": 3,
+         "explain": "The lesson defines access as the opportunity or right to use something.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Flow is the state of:",
+         "options": [
+          "losing track of time while doing something challenging that you feel capable of",
+          "resting after exercise",
+          "watching others compete",
+          "training without a goal"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines flow in exactly these terms.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Regular physical activity supports:",
+         "options": [
+          "physical health only",
+          "both physical health and mental balance",
+          "mental balance only",
+          "neither"
+         ],
+         "answer": 1,
+         "explain": "The lesson stresses both benefits.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "From «compete» the noun is:",
+         "options": [
+          "competing",
+          "competitive",
+          "competition",
+          "competitor"
+         ],
+         "answer": 2,
+         "explain": "The lesson practises word formation: compete → competition, compete → competitor, with the noun of the activity being competition.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«participation» is formed from:",
+         "options": [
+          "particular",
+          "partner",
+          "partly",
+          "participate"
+         ],
+         "answer": 3,
+         "explain": "The noun participation comes from the verb participate.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«significance» is formed from:",
+         "options": [
+          "significant",
+          "sign",
+          "signature",
+          "signify"
+         ],
+         "answer": 0,
+         "explain": "The lesson pairs significance with its adjective significant.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«flow» is most likely to happen when a task is:",
+         "options": [
+          "far too easy",
+          "challenging but within your ability",
+          "far too hard",
+          "done under pressure"
+         ],
+         "answer": 1,
+         "explain": "Flow arises when the challenge matches your sense of capability.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -10904,6 +11528,97 @@
          "explain": "A diary entry records personal experience and reflection, including feelings.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«as the morning wore on» — «wore on» means:",
+         "options": [
+          "stopped suddenly",
+          "passed gradually",
+          "became colder",
+          "ended early"
+         ],
+         "answer": 1,
+         "explain": "The lesson explains that «wore on» means passed gradually.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A pedal stroke is:",
+         "options": [
+          "a type of bicycle",
+          "a repair tool",
+          "a single push of a bicycle pedal",
+          "a racing track"
+         ],
+         "answer": 2,
+         "explain": "The lesson defines a pedal stroke as one push of the pedal.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A diary entry about a difficult day suits:",
+         "options": [
+          "a formal report",
+          "a laboratory record",
+          "a news bulletin",
+          "personal reflection on feelings and events"
+         ],
+         "answer": 3,
+         "explain": "The lesson links the diary form to personal reflection.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "An analytical essay:",
+         "options": [
+          "states a position and supports it with reasons and evidence",
+          "tells a story",
+          "lists vocabulary",
+          "describes a place"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines the analytical essay by its position plus support.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The tone of a diary entry is usually:",
+         "options": [
+          "impersonal and formal",
+          "personal and reflective",
+          "technical",
+          "persuasive"
+         ],
+         "answer": 1,
+         "explain": "The diary suits reflection on feelings and events.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Not Exactly a Relaxing Day» suggests that the day was:",
+         "options": [
+          "completely restful",
+          "short and easy",
+          "more tiring than expected",
+          "spent indoors"
+         ],
+         "answer": 2,
+         "explain": "The title signals a day that was not restful.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which form best suits a personal account of a difficult day?",
+         "options": [
+          "a formal report",
+          "a news bulletin",
+          "a laboratory record",
+          "a diary entry"
+         ],
+         "answer": 3,
+         "explain": "The lesson links the diary entry to personal reflection on feelings and events.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
         }
        ]
       },
@@ -10921,12 +11636,12 @@
         {
          "q": "A historical place that preserves collective memory and carries meaning for a community is called a ............",
          "options": [
-          "digital archive",
           "site of memory",
+          "digital archive",
           "viral claim",
           "news report"
          ],
-         "answer": 1,
+         "answer": 0,
          "explain": "A site of memory is a place that preserves collective memory and historical meaning.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10935,11 +11650,11 @@
          "q": "The columns in the Hypostyle Hall are massive. What is the antonym of \"massive\"?",
          "options": [
           "enormous",
-          "impressive",
           "tiny",
+          "impressive",
           "ancient"
          ],
-         "answer": 2,
+         "answer": 1,
          "explain": "Massive means very large, so its opposite is tiny.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10949,11 +11664,102 @@
          "options": [
           "Karnak Temple changed at the New Kingdom.",
           "Karnak Temple changed on the New Kingdom.",
-          "Karnak Temple changed along the New Kingdom.",
-          "Karnak Temple changed during the New Kingdom."
+          "Karnak Temple changed during the New Kingdom.",
+          "Karnak Temple changed along the New Kingdom."
+         ],
+         "answer": 2,
+         "explain": "During is used with a period of time such as an era; at and on do not fit a historical period here.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A site of memory is:",
+         "options": [
+          "a museum shop",
+          "a modern building",
+          "a library catalogue",
+          "a place that carries historical significance and collective memory"
          ],
          "answer": 3,
-         "explain": "During is used with a period of time such as an era; at and on do not fit a historical period here.",
+         "explain": "The lesson defines a site of memory by its historical significance and collective memory.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The antonym of «massive» is:",
+         "options": [
+          "tiny",
+          "huge",
+          "heavy",
+          "wide"
+         ],
+         "answer": 0,
+         "explain": "The lesson pairs massive with its antonym tiny.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«in 1919» uses the preposition:",
+         "options": [
+          "on",
+          "in",
+          "at",
+          "for"
+         ],
+         "answer": 1,
+         "explain": "The lesson practises prepositional phrases of time: in with years.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«on 23 July» uses the preposition:",
+         "options": [
+          "in",
+          "at",
+          "on",
+          "during"
+         ],
+         "answer": 2,
+         "explain": "On is used with a specific day or date.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«during the revolution» uses the preposition:",
+         "options": [
+          "in",
+          "on",
+          "at",
+          "during"
+         ],
+         "answer": 3,
+         "explain": "During is used with a period or an event.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Describing a historical place accurately requires:",
+         "options": [
+          "objective language and precise detail",
+          "emotional exaggeration",
+          "rhetorical questions",
+          "absolute claims"
+         ],
+         "answer": 0,
+         "explain": "The lesson asks for accurate, objective description of historical places.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which phrase correctly places an event in a year?",
+         "options": [
+          "on 1952",
+          "in 1952",
+          "at 1952",
+          "during 1952 the year"
+         ],
+         "answer": 1,
+         "explain": "In is used with years, as the lesson practises.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -10973,12 +11779,12 @@
         {
          "q": "A person responsible for selecting and presenting objects in a museum collection is a ............",
          "options": [
-          "curator",
           "representative",
           "journalist",
+          "curator",
           "visitor"
          ],
-         "answer": 0,
+         "answer": 2,
          "explain": "The curator selects and presents the collection.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10987,11 +11793,11 @@
          "q": "Objects arranged according to the order in which events happened are displayed in ............ order.",
          "options": [
           "selective",
-          "chronological",
           "remarkable",
-          "accessible"
+          "accessible",
+          "chronological"
          ],
-         "answer": 1,
+         "answer": 3,
          "explain": "Chronological order follows the order in which events happened.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -10999,12 +11805,12 @@
         {
          "q": "Which word describes something that is available in several different languages?",
          "options": [
+          "multilingual",
           "colossal",
           "interactive",
-          "multilingual",
           "breathtaking"
          ],
-         "answer": 2,
+         "answer": 0,
          "explain": "Multilingual means available in several languages.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11013,12 +11819,90 @@
          "q": "Which expression is most suitable for introducing an opposite perspective?",
          "options": [
           "In my opinion,",
+          "On the other hand,",
           "In conclusion,",
-          "For example,",
-          "On the other hand,"
+          "For example,"
+         ],
+         "answer": 1,
+         "explain": "On the other hand introduces a contrasting or opposite viewpoint.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A curator is a person responsible for:",
+         "options": [
+          "guarding the entrance",
+          "selling tickets",
+          "selecting and presenting a collection",
+          "repairing buildings"
+         ],
+         "answer": 2,
+         "explain": "The lesson defines a curator by selecting and presenting a collection.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Objects arranged in the order events happened are displayed in:",
+         "options": [
+          "random order",
+          "alphabetical order",
+          "reverse order",
+          "chronological order"
          ],
          "answer": 3,
-         "explain": "On the other hand introduces a contrasting or opposite viewpoint.",
+         "explain": "Chronological order follows the sequence of events.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Multilingual» describes something available in:",
+         "options": [
+          "several languages",
+          "one language",
+          "no language",
+          "sign language only"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines multilingual as available in several languages.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«On the other hand» introduces:",
+         "options": [
+          "an example",
+          "an opposite perspective",
+          "a conclusion",
+          "a definition"
+         ],
+         "answer": 1,
+         "explain": "The lesson lists it among linking phrases that mark contrast.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«In conclusion» introduces:",
+         "options": [
+          "a new topic",
+          "an example",
+          "the closing point",
+          "a quotation"
+         ],
+         "answer": 2,
+         "explain": "It is a concluding linker, as the lesson lists.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A museum acting as a storyteller suggests that it:",
+         "options": [
+          "only stores objects",
+          "sells souvenirs",
+          "avoids interpretation",
+          "shapes how visitors understand the past"
+         ],
+         "answer": 3,
+         "explain": "The lesson's title points to the museum's role in shaping understanding of the past.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11078,6 +11962,97 @@
          "explain": "Trivial means of little importance, that is, not serious.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A viral claim is a statement that:",
+         "options": [
+          "has been checked by experts",
+          "appears only in print",
+          "is always false",
+          "spreads quickly online, often before being verified"
+         ],
+         "answer": 3,
+         "explain": "The lesson defines a viral claim by its speed of spread before verification.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Significant» is closest in meaning to:",
+         "options": [
+          "great or important enough to be noticed",
+          "small and forgettable",
+          "quick",
+          "unclear"
+         ],
+         "answer": 0,
+         "explain": "The lesson pairs significant with great or important.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The opposite of «significant» in this lesson is:",
+         "options": [
+          "viral",
+          "trivial",
+          "accurate",
+          "remarkable"
+         ],
+         "answer": 1,
+         "explain": "Trivial means not serious or important, so it is the opposite of significant.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A claim is a statement that something is true and:",
+         "options": [
+          "needs no proof",
+          "cannot be checked",
+          "still needs evidence",
+          "is always a lie"
+         ],
+         "answer": 2,
+         "explain": "The lesson defines a claim as a statement that still needs evidence.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Before sharing a viral claim, the responsible step is to:",
+         "options": [
+          "share it quickly",
+          "add a comment",
+          "tag a friend",
+          "check it against a reliable source"
+         ],
+         "answer": 3,
+         "explain": "Verification is the point of the lesson: speed of spread is not evidence.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«often before being verified» tells us that viral claims:",
+         "options": [
+          "spread first and get checked later, if at all",
+          "are checked first",
+          "never spread",
+          "are always accurate"
+         ],
+         "answer": 0,
+         "explain": "The phrase describes the order: spread first, verification later or never.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which pair are opposites in the lesson?",
+         "options": [
+          "viral / online",
+          "significant / trivial",
+          "claim / statement",
+          "accurate / remarkable"
+         ],
+         "answer": 1,
+         "explain": "The lesson sets significant against trivial.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
         }
        ]
       },
@@ -11097,10 +12072,10 @@
          "options": [
           "parked safely on high ground",
           "washed and polished until bright",
-          "towed away by local authorities",
-          "covered or hidden under water"
+          "covered or hidden under water",
+          "towed away by local authorities"
          ],
-         "answer": 3,
+         "answer": 2,
          "explain": "Submerged means covered or hidden under water.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11108,12 +12083,12 @@
         {
          "q": "Photographs, maps, and notes provide ............ of discoveries.",
          "options": [
-          "documentation",
           "accuracy",
           "excavation",
-          "tradition"
+          "tradition",
+          "documentation"
          ],
-         "answer": 0,
+         "answer": 3,
          "explain": "Such records are documentation, the evidence of a discovery.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11121,13 +12096,104 @@
         {
          "q": "Workers started a/an ............ after buried stones were found near the site.",
          "options": [
-          "documentation",
           "excavation",
+          "documentation",
           "accuracy",
           "tradition"
          ],
-         "answer": 1,
+         "answer": 0,
          "explain": "An excavation is the digging work that follows the discovery of buried remains.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Submerged» means:",
+         "options": [
+          "raised above ground",
+          "covered or hidden under water",
+          "cleaned",
+          "photographed"
+         ],
+         "answer": 1,
+         "explain": "The lesson defines submerged as covered or hidden under water.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Documentation means the evidence provided by:",
+         "options": [
+          "opinions and guesses",
+          "rumours",
+          "records, photographs, maps and notes",
+          "advertisements"
+         ],
+         "answer": 2,
+         "explain": "The lesson defines documentation by records, photographs, maps and notes.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "An excavation is:",
+         "options": [
+          "the repair of a building",
+          "the writing of a report",
+          "the cleaning of a museum",
+          "the work of digging up buried remains"
+         ],
+         "answer": 3,
+         "explain": "The lesson defines an excavation as digging up buried remains.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Accurate» findings are:",
+         "options": [
+          "correct and reliable",
+          "interesting but doubtful",
+          "old",
+          "unfinished"
+         ],
+         "answer": 0,
+         "explain": "Accurate means correct and reliable, as the lesson pairs it.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Remarkable» findings are:",
+         "options": [
+          "ordinary",
+          "notable and worth attention",
+          "false",
+          "hidden"
+         ],
+         "answer": 1,
+         "explain": "Remarkable means notable, as the lesson states.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Social media can affect how historical events are understood because:",
+         "options": [
+          "it replaces all records",
+          "it stops excavations",
+          "it spreads claims faster than documentation can be checked",
+          "it hides water"
+         ],
+         "answer": 2,
+         "explain": "The lesson links the speed of social media to the slower work of documentation.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The strongest support for a historical claim is:",
+         "options": [
+          "a viral post",
+          "a popular opinion",
+          "a repeated rumour",
+          "documented evidence such as records, photographs and maps"
+         ],
+         "answer": 3,
+         "explain": "Documentation is the evidence the lesson names.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11152,12 +12218,12 @@
         {
          "q": "Food that remains after a meal and is often thrown away is called ............",
          "options": [
+          "leftover food",
           "storage",
           "brand loyalty",
-          "leftover food",
           "digital data"
          ],
-         "answer": 2,
+         "answer": 0,
          "explain": "Leftover food is what remains after a meal.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11166,11 +12232,11 @@
          "q": "In the formal report, \"significantly\" most nearly means ............",
          "options": [
           "without any change",
+          "in an important or noticeable way",
           "in a confusing way",
-          "only for a short time",
-          "in an important or noticeable way"
+          "only for a short time"
          ],
-         "answer": 3,
+         "answer": 1,
          "explain": "Significantly means to an important or noticeable degree.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11178,12 +12244,12 @@
         {
          "q": "Which sentence uses fronting correctly to emphasize a cause?",
          "options": [
-          "As a result of poor storage, bread goes bad quickly.",
           "Bread goes bad quickly as a result of poor storage.",
           "As a result poor storage, bread goes bad quickly.",
+          "As a result of poor storage, bread goes bad quickly.",
           "Bread as a result of poor storage goes bad quickly."
          ],
-         "answer": 0,
+         "answer": 2,
          "explain": "Fronting moves the cause phrase to the beginning of the sentence, followed by a comma.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11192,12 +12258,90 @@
          "q": "Ahmed's generosity was clear when he gave up several free afternoons to help. Generosity means ............",
          "options": [
           "being patient when a task is slow",
-          "being kind and willing to give to others",
           "being willing to follow instructions",
-          "being confident when making decisions"
+          "being confident when making decisions",
+          "being kind and willing to give to others"
+         ],
+         "answer": 3,
+         "explain": "Generosity is the quality of being kind and willing to give.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Leftover food is:",
+         "options": [
+          "food that remains after a meal and is often thrown away",
+          "food bought fresh",
+          "food cooked for a party",
+          "food given to animals"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines leftovers as what remains and is often wasted.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Significantly» means:",
+         "options": [
+          "slightly",
+          "in an important or noticeable way",
+          "rarely",
+          "secretly"
          ],
          "answer": 1,
-         "explain": "Generosity is the quality of being kind and willing to give.",
+         "explain": "The lesson defines significantly as in an important or noticeable way.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Fronting places a phrase at the start of a sentence in order to:",
+         "options": [
+          "shorten the sentence",
+          "hide the subject",
+          "emphasise it",
+          "change the tense"
+         ],
+         "answer": 2,
+         "explain": "The lesson defines fronting as emphasis by position.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«As a result of food waste, schools lose money.» The fronted phrase is:",
+         "options": [
+          "schools lose money",
+          "food waste",
+          "money",
+          "As a result of food waste"
+         ],
+         "answer": 3,
+         "explain": "The phrase placed first for emphasis is the fronted element.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Generosity means:",
+         "options": [
+          "being kind and willing to give time or things to others",
+          "saving money",
+          "eating little",
+          "working alone"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines generosity as willingness to give.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A realistic recommendation about food waste would be:",
+         "options": [
+          "buy more food",
+          "plan meals and reuse leftovers",
+          "throw away less often",
+          "ignore the problem"
+         ],
+         "answer": 1,
+         "explain": "The lesson's writing task asks for realistic recommendations, and planning meals is one.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11236,6 +12380,110 @@
          ],
          "answer": 3,
          "explain": "The statement means a brand carries feelings, values and trust beyond a visual mark.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Brand loyalty is:",
+         "options": [
+          "repeatedly buying the same brand because of a connection with it",
+          "buying the cheapest product",
+          "switching brands often",
+          "ignoring brands"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines brand loyalty by repeated buying and connection.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«A brand is more than a logo» means a brand:",
+         "options": [
+          "is only a picture",
+          "connects products with feelings, values and trust",
+          "has no meaning",
+          "is always expensive"
+         ],
+         "answer": 1,
+         "explain": "The lesson explains the phrase as connecting products with feelings, identity and belonging.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A strong preference for repeatedly buying from the same company is called brand:",
+         "options": [
+          "storage",
+          "urgency",
+          "loyalty",
+          "consumption"
+         ],
+         "answer": 2,
+         "explain": "The assessment item uses exactly this definition for brand loyalty.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«It was difficult to resist the offer because the price was very low.» The verb form needed is:",
+         "options": [
+          "resistance",
+          "resistant",
+          "resisted",
+          "resist"
+         ],
+         "answer": 3,
+         "explain": "After «difficult to» the base verb is used.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Good service can make customers more ... to a shop.» The correct form is:",
+         "options": [
+          "loyal",
+          "loyalty",
+          "loyally",
+          "loyalties"
+         ],
+         "answer": 0,
+         "explain": "The adjective loyal follows «more».",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«My brother ... simple designs.» The correct verb form is:",
+         "options": [
+          "preference",
+          "prefers",
+          "preferential",
+          "preferring"
+         ],
+         "answer": 1,
+         "explain": "A present simple verb is needed, so prefers.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Explaining meaning in context means:",
+         "options": [
+          "using a dictionary only",
+          "guessing randomly",
+          "working out a word's sense from the sentences around it",
+          "translating word for word"
+         ],
+         "answer": 2,
+         "explain": "The lesson practises explaining meaning from context.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The writer's point in a text is:",
+         "options": [
+          "the longest sentence",
+          "the first word",
+          "the number of paragraphs",
+          "the main idea the writer wants to convey"
+         ],
+         "answer": 3,
+         "explain": "Identifying the writer's point is the second skill the lesson practises.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11290,6 +12538,97 @@
          "explain": "A balanced review acknowledges both the usefulness and the limitations.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "To scroll is:",
+         "options": [
+          "to type quickly",
+          "to close an app",
+          "to charge a phone",
+          "to move through content on a screen, often for a long time"
+         ],
+         "answer": 3,
+         "explain": "The lesson defines scrolling as moving through screen content.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "An app is:",
+         "options": [
+          "a program used on a phone or device for a specific purpose",
+          "a type of screen",
+          "a network cable",
+          "a notification"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines an app by its purpose on a device.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A balanced review:",
+         "options": [
+          "lists only strengths",
+          "states both strengths and limitations before reaching a conclusion",
+          "lists only weaknesses",
+          "avoids any conclusion"
+         ],
+         "answer": 1,
+         "explain": "The lesson defines a balanced review by both sides plus a conclusion.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A notification is:",
+         "options": [
+          "a type of app",
+          "a screen setting",
+          "a message that alerts you to something on a device",
+          "a password"
+         ],
+         "answer": 2,
+         "explain": "Notifications alert the user, which the lesson's vocabulary covers.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Concentration in the lesson refers to:",
+         "options": [
+          "the size of a screen",
+          "the speed of a connection",
+          "the number of apps",
+          "the ability to keep attention on one thing"
+         ],
+         "answer": 3,
+         "explain": "The vocabulary of the lesson links notifications with concentration.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Access» in this lesson means:",
+         "options": [
+          "the ability or right to use something",
+          "the cost of something",
+          "the design of something",
+          "the age of something"
+         ],
+         "answer": 0,
+         "explain": "Access is the ability or right to use something.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A review that gives only benefits is:",
+         "options": [
+          "accurate",
+          "unbalanced",
+          "objective",
+          "complete"
+         ],
+         "answer": 1,
+         "explain": "Balance requires both strengths and limitations.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
         }
        ]
       },
@@ -11309,10 +12648,10 @@
          "options": [
           "He has write a report for the class.",
           "He have written a report for the class.",
-          "He has writing a report for the class.",
-          "He has written a report for the class."
+          "He has written a report for the class.",
+          "He has writing a report for the class."
          ],
-         "answer": 3,
+         "answer": 2,
          "explain": "The present perfect is has or have plus the past participle, so: He has written.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11320,12 +12659,12 @@
         {
          "q": "Which sentence is grammatically correct?",
          "options": [
-          "The local library has reopened this week.",
           "The local library have reopened this week.",
           "The local library has reopen this week.",
-          "The local library have reopening this week."
+          "The local library have reopening this week.",
+          "The local library has reopened this week."
          ],
-         "answer": 0,
+         "answer": 3,
          "explain": "A singular subject (the library) takes has plus the past participle reopened.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11333,13 +12672,104 @@
         {
          "q": "\"Only two left - sale ends in three minutes!\" mainly attempts to create ............",
          "options": [
-          "accuracy and patience",
           "urgency and loss aversion",
+          "accuracy and patience",
           "chronological order",
           "conservation awareness"
          ],
-         "answer": 1,
+         "answer": 0,
          "explain": "The wording presses the reader with time pressure and the fear of missing out.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The present perfect is formed with:",
+         "options": [
+          "did plus the base verb",
+          "has or have plus the past participle",
+          "is plus the -ing form",
+          "will plus the base verb"
+         ],
+         "answer": 1,
+         "explain": "The lesson defines the present perfect as has/have + past participle.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«He ... written a report.» The correct form is:",
+         "options": [
+          "have",
+          "is",
+          "has",
+          "did"
+         ],
+         "answer": 2,
+         "explain": "A singular subject takes has in the present perfect.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«They ... finished the project.» The correct form is:",
+         "options": [
+          "has",
+          "is",
+          "was",
+          "have"
+         ],
+         "answer": 3,
+         "explain": "A plural subject takes have in the present perfect.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Urgency as a persuasive technique works by:",
+         "options": [
+          "making the buyer feel the offer will end soon",
+          "explaining the product slowly",
+          "comparing prices fairly",
+          "giving full information"
+         ],
+         "answer": 0,
+         "explain": "The lesson names urgency among the persuasive techniques in sales messages.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Loss aversion works by:",
+         "options": [
+          "promising long-term quality",
+          "making people fear missing what they might lose",
+          "showing independent reviews",
+          "offering a guarantee"
+         ],
+         "answer": 1,
+         "explain": "Loss aversion plays on the fear of losing out, which the lesson identifies.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which sentence is accurate in the present perfect?",
+         "options": [
+          "She have bought three items today.",
+          "She has buy three items today.",
+          "She has bought three items today.",
+          "She has bought three items yesterday."
+         ],
+         "answer": 2,
+         "explain": "Has with a singular subject plus the past participle is correct; yesterday would need the past simple.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Sales messages use urgency and loss aversion in order to:",
+         "options": [
+          "help the buyer compare",
+          "reduce prices",
+          "explain the product",
+          "persuade quickly, sometimes before the buyer checks the facts"
+         ],
+         "answer": 3,
+         "explain": "These techniques speed up decisions, which is why the lesson asks readers to identify them.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11359,12 +12789,12 @@
         {
          "q": "The variety of plant and animal life in an area is called ...........",
          "options": [
+          "biodiversity",
           "intensity",
           "fraction",
-          "biodiversity",
           "consensus"
          ],
-         "answer": 2,
+         "answer": 0,
          "explain": "Biodiversity is the variety of plant and animal life in a given area.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11373,11 +12803,11 @@
          "q": "A general agreement among a group of people is a ............",
          "options": [
           "hurricane",
+          "consensus",
           "fraction",
-          "bleaching",
-          "consensus"
+          "bleaching"
          ],
-         "answer": 3,
+         "answer": 1,
          "explain": "Consensus means general agreement within a group.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11385,13 +12815,104 @@
         {
          "q": "Which connector is followed by a noun phrase?",
          "options": [
-          "due to",
           "because",
           "since",
+          "due to",
           "therefore"
          ],
-         "answer": 0,
+         "answer": 2,
          "explain": "Due to is followed by a noun phrase; because and since introduce a clause.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Biodiversity is:",
+         "options": [
+          "the amount of rainfall",
+          "the temperature of the sea",
+          "the number of people",
+          "the variety of plant and animal life in an area"
+         ],
+         "answer": 3,
+         "explain": "The lesson defines biodiversity as the variety of life in an area.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Consensus is:",
+         "options": [
+          "a general agreement among a group of people",
+          "a strong disagreement",
+          "a single opinion",
+          "a written law"
+         ],
+         "answer": 0,
+         "explain": "The lesson defines consensus as general agreement.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Due to» is followed by:",
+         "options": [
+          "a clause",
+          "a noun phrase",
+          "a verb",
+          "an adjective"
+         ],
+         "answer": 1,
+         "explain": "The lesson contrasts due to + noun phrase with because and since + clause.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Because» and «since» are followed by:",
+         "options": [
+          "a noun phrase",
+          "a single word",
+          "a clause",
+          "a preposition"
+         ],
+         "answer": 2,
+         "explain": "Because and since introduce a clause with a subject and verb.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Greenhouse gases matter because they:",
+         "options": [
+          "cool the atmosphere",
+          "block sunlight completely",
+          "create oxygen",
+          "trap heat, which drives the climate crisis"
+         ],
+         "answer": 3,
+         "explain": "The lesson explains that greenhouse gases trap heat.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«... the heavy rain, the match was cancelled.» The correct linker is:",
+         "options": [
+          "Due to",
+          "Because",
+          "Since",
+          "Although"
+         ],
+         "answer": 0,
+         "explain": "A noun phrase follows, so due to is required.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«... it rained heavily, the match was cancelled.» The correct linker is:",
+         "options": [
+          "Due to",
+          "Because",
+          "Despite",
+          "In spite of"
+         ],
+         "answer": 1,
+         "explain": "A clause follows, so because is required.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11412,11 +12933,11 @@
          "q": "Wind turbines harness the ............ energy of wind.",
          "options": [
           "chemical",
-          "kinetic",
           "nuclear",
+          "kinetic",
           "stored"
          ],
-         "answer": 1,
+         "answer": 2,
          "explain": "The moving air carries kinetic energy, which the turbines convert.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11426,10 +12947,10 @@
          "options": [
           "hydro",
           "solar",
-          "geothermal",
-          "wind"
+          "wind",
+          "geothermal"
          ],
-         "answer": 2,
+         "answer": 3,
          "explain": "Geothermal energy comes from the heat of the Earth.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11437,12 +12958,12 @@
         {
          "q": "Which modal best gives a recommendation?",
          "options": [
+          "should",
           "might",
           "could",
-          "can",
-          "should"
+          "can"
          ],
-         "answer": 3,
+         "answer": 0,
          "explain": "Should is used to give advice or a recommendation.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11450,13 +12971,91 @@
         {
          "q": "Which modal completes the sentence to show a weak possibility? \"It ............ rain later, but the sky is clear now.\"",
          "options": [
-          "might",
           "must",
+          "might",
           "should",
           "ought to"
          ],
-         "answer": 0,
+         "answer": 1,
          "explain": "Might expresses a weak possibility, unlike must or should.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Wind turbines harness:",
+         "options": [
+          "the heat of the Earth",
+          "the salt of the sea",
+          "the kinetic energy of wind",
+          "the light of the moon"
+         ],
+         "answer": 2,
+         "explain": "The lesson states that wind turbines use the kinetic energy of wind.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Geothermal energy uses:",
+         "options": [
+          "the wind",
+          "the sun",
+          "falling water",
+          "the Earth's heat"
+         ],
+         "answer": 3,
+         "explain": "The lesson defines geothermal energy by the Earth's heat.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Renewable sources replace:",
+         "options": [
+          "fossil fuels such as coal and oil",
+          "solar panels",
+          "wind turbines",
+          "hydro power"
+         ],
+         "answer": 0,
+         "explain": "The lesson lists solar, wind, hydro and geothermal as replacements for fossil fuels.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Should» in this lesson expresses:",
+         "options": [
+          "a weak possibility",
+          "a recommendation",
+          "a prohibition",
+          "a past habit"
+         ],
+         "answer": 1,
+         "explain": "Should gives a recommendation, as the lesson states.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Might» in this lesson expresses:",
+         "options": [
+          "a strong obligation",
+          "a recommendation",
+          "a weak possibility",
+          "a certainty"
+         ],
+         "answer": 2,
+         "explain": "Might shows a weak possibility, in contrast with should.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which of these is NOT a renewable source named in the lesson?",
+         "options": [
+          "Solar",
+          "Wind",
+          "Geothermal",
+          "Coal"
+         ],
+         "answer": 3,
+         "explain": "Coal is a fossil fuel; the renewable sources named are solar, wind, hydro and geothermal.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11477,12 +13076,12 @@
         {
          "q": "A plan or programme introduced to achieve a specific goal is an ............",
          "options": [
-          "emission",
           "initiative",
+          "emission",
           "frequency",
           "argument"
          ],
-         "answer": 1,
+         "answer": 0,
          "explain": "An initiative is a plan or programme launched to achieve a goal.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11491,11 +13090,11 @@
          "q": "Converting waste materials into new, reusable products is ...........",
          "options": [
           "bleaching",
-          "consumption",
           "recycling",
+          "consumption",
           "extraction"
          ],
-         "answer": 2,
+         "answer": 1,
          "explain": "Recycling turns waste into new reusable products.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11505,10 +13104,10 @@
          "options": [
           "urgency",
           "intensity",
-          "loyalty",
-          "sustainability"
+          "sustainability",
+          "loyalty"
          ],
-         "answer": 3,
+         "answer": 2,
          "explain": "Sustainability is meeting present needs without compromising future generations.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11516,13 +13115,91 @@
         {
          "q": "\"Regularly\" mainly shows ............",
          "options": [
-          "frequency",
           "cause",
           "contrast",
-          "result"
+          "result",
+          "frequency"
+         ],
+         "answer": 3,
+         "explain": "Regularly answers how often, so it shows frequency.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "An initiative is:",
+         "options": [
+          "a plan or programme introduced to achieve a specific goal",
+          "a type of waste",
+          "a natural resource",
+          "a measurement"
          ],
          "answer": 0,
-         "explain": "Regularly answers how often, so it shows frequency.",
+         "explain": "The lesson defines an initiative as a plan or programme with a goal.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Recycling is:",
+         "options": [
+          "burying waste",
+          "converting waste materials into new, reusable products",
+          "burning waste",
+          "storing waste"
+         ],
+         "answer": 1,
+         "explain": "The lesson defines recycling as converting waste into reusable products.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Sustainability is:",
+         "options": [
+          "using resources as fast as possible",
+          "avoiding all technology",
+          "the ability to meet present needs without harming future generations",
+          "increasing production"
+         ],
+         "answer": 2,
+         "explain": "That is the definition given in the lesson.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Adverbs of frequency such as «regularly» answer the question:",
+         "options": [
+          "to what extent?",
+          "where?",
+          "why?",
+          "how often?"
+         ],
+         "answer": 3,
+         "explain": "Frequency adverbs answer how often, as the lesson explains.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Degree adverbs such as «significantly» answer the question:",
+         "options": [
+          "to what extent?",
+          "how often?",
+          "when?",
+          "who?"
+         ],
+         "answer": 0,
+         "explain": "Degree adverbs answer to what extent, in contrast with frequency adverbs.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Community volunteers ... plant trees in the neighbourhood.» An adverb of frequency fits:",
+         "options": [
+          "significantly",
+          "regularly",
+          "suddenly",
+          "hardly ever so"
+         ],
+         "answer": 1,
+         "explain": "Regularly expresses frequency, which the assessment item asks for.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11543,11 +13220,11 @@
          "q": "Taking part in an activity or effort with others is ............",
          "options": [
           "determination",
-          "participation",
           "communication",
+          "participation",
           "innovation"
          ],
-         "answer": 1,
+         "answer": 2,
          "explain": "Participation is taking part in an activity or effort.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11557,10 +13234,10 @@
          "options": [
           "ignoring local waste problems",
           "increasing unnecessary consumption",
-          "organizing a community recycling campaign",
-          "avoiding all teamwork"
+          "avoiding all teamwork",
+          "organizing a community recycling campaign"
          ],
-         "answer": 2,
+         "answer": 3,
          "explain": "Eco-activism is organised action to protect the environment, such as a community recycling campaign.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11568,13 +13245,104 @@
         {
          "q": "Young environmental leaders can create change through ............",
          "options": [
+          "innovation and community action",
           "silence and isolation",
           "waste and overconsumption",
-          "avoiding evidence",
+          "avoiding evidence"
+         ],
+         "answer": 0,
+         "explain": "The lesson presents innovation combined with community action as the route to change.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Participation is:",
+         "options": [
+          "watching from a distance",
+          "taking part in an activity or effort",
+          "paying a fee",
+          "avoiding a problem"
+         ],
+         "answer": 1,
+         "explain": "The lesson defines participation as taking part.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Eco-activism means:",
+         "options": [
+          "reading about the environment",
+          "buying green products only",
+          "organised action to protect the environment",
+          "studying biology"
+         ],
+         "answer": 2,
+         "explain": "The lesson defines eco-activism as organised environmental action, such as running a community campaign.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Young environmental leaders create change through:",
+         "options": [
+          "waiting for governments",
+          "avoiding public campaigns",
+          "studying only",
           "innovation and community action"
          ],
          "answer": 3,
-         "explain": "The lesson presents innovation combined with community action as the route to change.",
+         "explain": "The lesson names innovation and community action.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The lesson links individual habits with:",
+         "options": [
+          "collective responsibility",
+          "private wealth",
+          "national law only",
+          "school grades"
+         ],
+         "answer": 0,
+         "explain": "The lesson's theme is the link between personal habits and collective responsibility.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which sentence uses a degree adverb correctly?",
+         "options": [
+          "The city has regularly improved waste management significantly often.",
+          "The city has significantly improved waste management.",
+          "The city improved degree waste management.",
+          "The city has significant improved waste management."
+         ],
+         "answer": 1,
+         "explain": "Significantly is a degree adverb modifying the verb, which is what the assessment item asks for.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which action is collective rather than individual?",
+         "options": [
+          "One person recycling a bottle",
+          "One person walking to work",
+          "A neighbourhood campaign to plant trees",
+          "One person turning off a light"
+         ],
+         "answer": 2,
+         "explain": "A campaign is organised group action, which is the collective side the lesson discusses.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The main claim of the lesson is that:",
+         "options": [
+          "only governments matter",
+          "only individuals matter",
+          "neither matters",
+          "individual choices and collective action both matter"
+         ],
+         "answer": 3,
+         "explain": "The lesson links individual habits with collective responsibility.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11666,6 +13434,71 @@
          "explain": "The assessment asks how Gladys's idea of courage changes Malone's plans: it is her view of courage that drives him to ask McArdle for a dangerous assignment.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Malone works as:",
+         "options": [
+          "a zoologist",
+          "a journalist",
+          "a doctor",
+          "a teacher"
+         ],
+         "answer": 1,
+         "explain": "The chapter opens with Malone as a young journalist unhappy with routine reporting.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Gladys's words about courage affect Malone by making him want to:",
+         "options": [
+          "leave his job and travel abroad",
+          "write a book about courage",
+          "prove himself through a dangerous assignment",
+          "join the army"
+         ],
+         "answer": 2,
+         "explain": "The assessment asks how Gladys's definition of courage shapes his decision to seek danger.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Mr McArdle's reaction to Malone's request shows that Malone:",
+         "options": [
+          "is afraid of the assignment",
+          "has no interest in reporting",
+          "wants a desk job",
+          "is eager for danger and impatient for a real story"
+         ],
+         "answer": 3,
+         "explain": "The assessment asks what McArdle's reaction reveals about Malone's attitude to danger.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The interview with Challenger is obtained through:",
+         "options": [
+          "a letter in which Malone pretends to understand Challenger's work",
+          "an official invitation",
+          "a friend at the university",
+          "a newspaper advertisement"
+         ],
+         "answer": 0,
+         "explain": "Malone writes to Challenger pretending to be a science student in order to get in.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "By the end of Chapter 1, Malone is best described as:",
+         "options": [
+          "an experienced explorer",
+          "a young reporter who wants a real challenge but has not yet faced one",
+          "a scientist with a theory",
+          "a man who has given up"
+         ],
+         "answer": 1,
+         "explain": "The chapter leaves him at the door of the adventure, not inside it.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
         }
        ]
       },
@@ -11684,11 +13517,11 @@
          "q": "Challenger's evidence includes a sketchbook, a damaged photograph and:",
          "options": [
           "a map of Africa",
-          "a wing fragment",
           "a dinosaur bone",
+          "a wing fragment",
           "a letter from Gladys"
          ],
-         "answer": 1,
+         "answer": 2,
          "explain": "These are the three pieces of evidence the chapter and the assessment name.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11698,10 +13531,10 @@
          "options": [
           "a deep ocean trench",
           "a cave near London",
-          "an isolated plateau",
-          "a desert in Egypt"
+          "a desert in Egypt",
+          "an isolated plateau"
          ],
-         "answer": 2,
+         "answer": 3,
          "explain": "The plateau's isolation is the core of his explanation.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11709,12 +13542,12 @@
         {
          "q": "Why does Challenger invite Malone back into the house after their fight?",
          "options": [
+          "To show him the evidence that supports his claim",
           "To apologise for the fight",
           "To offer him a job",
-          "To ask him to leave the country",
-          "To show him the evidence that supports his claim"
+          "To ask him to leave the country"
          ],
-         "answer": 3,
+         "answer": 0,
          "explain": "The invitation leads directly to the sketchbook, the photograph and the wing fragment.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11722,12 +13555,12 @@
         {
          "q": "The pieces of evidence are more convincing together than any one alone because:",
          "options": [
-          "each piece supports the others",
           "each piece is signed",
+          "each piece supports the others",
           "they are all photographs",
           "they come from Gladys"
          ],
-         "answer": 0,
+         "answer": 1,
          "explain": "The assessment asks this directly: the strength lies in how the pieces corroborate one another.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11736,12 +13569,77 @@
          "q": "Malone's attitude during the chapter moves from:",
          "options": [
           "belief to complete disbelief",
-          "scepticism to growing belief",
           "anger to revenge",
+          "scepticism to growing belief",
           "fear to boredom"
          ],
-         "answer": 1,
+         "answer": 2,
          "explain": "The chapter traces exactly this change in Malone.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Challenger's theory explains the survival of prehistoric animals by:",
+         "options": [
+          "the depth of an ocean trench",
+          "a change in climate",
+          "a hidden cave system",
+          "the isolation of a plateau"
+         ],
+         "answer": 3,
+         "explain": "Isolation is the core of his argument in the chapter.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The damaged photograph matters because:",
+         "options": [
+          "it supports the sketchbook and the wing fragment",
+          "it shows Challenger's family",
+          "it was taken in London",
+          "it proves Malone right"
+         ],
+         "answer": 0,
+         "explain": "The evidence works together: each piece corroborates the others.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Challenger refuses to reveal the exact location of the plateau because he:",
+         "options": [
+          "has forgotten it",
+          "wants to control who reaches it and when",
+          "is unsure it exists",
+          "was asked to keep it secret by the government"
+         ],
+         "answer": 1,
+         "explain": "The chapter shows him keeping the location to himself, and the assessment asks readers to judge that decision.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Malone's growing belief in the chapter comes from:",
+         "options": [
+          "Challenger's polite manner",
+          "Gladys's opinion",
+          "the evidence Challenger shows him",
+          "a newspaper report"
+         ],
+         "answer": 2,
+         "explain": "It is the evidence, not Challenger's personality, that changes Malone's view.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Challenger's violent behaviour is best judged as:",
+         "options": [
+          "proof that his claims are false",
+          "a reason to ignore the sketchbook",
+          "irrelevant to how he is seen",
+          "a flaw in his manner that does not settle the quality of his evidence"
+         ],
+         "answer": 3,
+         "explain": "The assessment asks readers to separate the scientist's behaviour from the quality of his evidence.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11761,12 +13659,12 @@
         {
          "q": "Professor Summerlee agrees to test Challenger's claims in person because he:",
          "options": [
+          "is a sceptic who wants to verify the claims himself",
           "believes Challenger completely",
           "wants the prize money",
-          "is a sceptic who wants to verify the claims himself",
           "was ordered to go by the government"
          ],
-         "answer": 2,
+         "answer": 0,
          "explain": "Summerlee's role in the novel is the sceptic who demands proof.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11775,11 +13673,11 @@
          "q": "The members of the expedition are:",
          "options": [
           "Challenger and Malone only",
+          "Challenger, Summerlee, Roxton and Malone",
           "Summerlee, Gladys and Malone",
-          "Roxton, McArdle and Gladys",
-          "Challenger, Summerlee, Roxton and Malone"
+          "Roxton, McArdle and Gladys"
          ],
-         "answer": 3,
+         "answer": 1,
          "explain": "These four make up the team that leaves for South America.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11787,12 +13685,12 @@
         {
          "q": "Challenger sends a blank sheet of paper and then appears in Manaos himself. This shows that he:",
          "options": [
-          "keeps the arrangements in his own hands and reveals them only in person",
           "has forgotten the address",
           "wants to cancel the journey",
+          "keeps the arrangements in his own hands and reveals them only in person",
           "cannot write"
          ],
-         "answer": 0,
+         "answer": 2,
          "explain": "The blank sheet and the personal appearance keep the route and the timing under his control.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11801,11 +13699,11 @@
          "q": "The contrast between Challenger and Summerlee is mainly a contrast between:",
          "options": [
           "two young journalists",
-          "a bold, aggressive believer and a cautious sceptic",
           "two hunters",
-          "a scientist and a journalist"
+          "a scientist and a journalist",
+          "a bold, aggressive believer and a cautious sceptic"
          ],
-         "answer": 1,
+         "answer": 3,
          "explain": "The assessment asks readers to analyse how their different personalities might affect the expedition.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11813,13 +13711,78 @@
         {
          "q": "Malone's final conversation with Gladys before leaving England shows:",
          "options": [
+          "a change in his motivation",
           "that he has given up the journey",
           "that Gladys joins the expedition",
-          "a change in his motivation",
           "that he no longer wants adventure"
          ],
-         "answer": 2,
+         "answer": 0,
          "explain": "The chapter marks a shift in why Malone is going, not a decision to stay.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The expedition is formed in order to:",
+         "options": [
+          "collect plants for a museum",
+          "test Challenger's claims in person",
+          "map the Amazon",
+          "settle a family dispute"
+         ],
+         "answer": 1,
+         "explain": "The team travels to check the claims on the spot.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Professor Summerlee's role in the team is that of:",
+         "options": [
+          "the funder of the journey",
+          "the guide",
+          "the sceptic who demands proof",
+          "the reporter"
+         ],
+         "answer": 2,
+         "explain": "Summerlee is the cautious scientist who wants verification.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Lord John Roxton brings to the expedition:",
+         "options": [
+          "a scientific theory",
+          "newspaper contacts",
+          "knowledge of languages",
+          "experience of exploration"
+         ],
+         "answer": 3,
+         "explain": "Roxton is the experienced traveller of the group.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The blank sheet of paper Challenger sends shows that he:",
+         "options": [
+          "keeps the arrangements in his own hands",
+          "has lost the address",
+          "wants to cancel the journey",
+          "cannot write"
+         ],
+         "answer": 0,
+         "explain": "He reveals the route only in person, keeping control of the plan.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The different personalities in the team matter because they:",
+         "options": [
+          "make the journey shorter",
+          "could help or harm the expedition",
+          "change Challenger's theory",
+          "end the dispute"
+         ],
+         "answer": 1,
+         "explain": "The assessment asks whether such a team was a wise decision and how the differences could help or harm.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11841,10 +13804,10 @@
          "options": [
           "by train",
           "by plane",
-          "by ship all the way",
-          "by canoe and later on foot"
+          "by canoe and later on foot",
+          "by ship all the way"
          ],
-         "answer": 3,
+         "answer": 2,
          "explain": "The chapter moves the expedition from the ship to the canoe and then to walking.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11852,12 +13815,12 @@
         {
          "q": "The explorers reach the plateau by:",
          "options": [
-          "using a tree on a rock tower as a bridge",
           "climbing a rope ladder",
           "digging a tunnel",
-          "flying a balloon"
+          "flying a balloon",
+          "using a tree on a rock tower as a bridge"
          ],
-         "answer": 0,
+         "answer": 3,
          "explain": "The tree across the gap is the way onto the plateau.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11865,12 +13828,12 @@
         {
          "q": "Gomez destroys the tree bridge. The immediate result is that:",
          "options": [
-          "the explorers return to the ship",
           "the explorers are trapped on the plateau with no way back",
+          "the explorers return to the ship",
           "the bridge is repaired",
           "the expedition ends"
          ],
-         "answer": 1,
+         "answer": 0,
          "explain": "Destroying the bridge cuts off the only route back.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11879,11 +13842,11 @@
          "q": "Zambo and Gomez are presented as contrasting examples of:",
          "options": [
           "strength and weakness",
-          "wealth and poverty",
           "loyalty and betrayal",
+          "wealth and poverty",
           "science and superstition"
          ],
-         "answer": 2,
+         "answer": 1,
          "explain": "The assessment names this contrast directly.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -11893,11 +13856,76 @@
          "options": [
           "has joined Gomez",
           "has left the country",
-          "has stopped helping",
-          "remains loyal to the explorers"
+          "remains loyal to the explorers",
+          "has stopped helping"
+         ],
+         "answer": 2,
+         "explain": "Zambo stays on the explorers' side when help is most needed.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "After leaving the Esmeralda the explorers travel:",
+         "options": [
+          "by train",
+          "by air",
+          "by ship to the plateau",
+          "by canoe and then on foot"
          ],
          "answer": 3,
-         "explain": "Zambo stays on the explorers' side when help is most needed.",
+         "explain": "The chapter moves them from the ship to the canoe and then to walking.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The tree on the rock tower is used as:",
+         "options": [
+          "a bridge onto the plateau",
+          "a shelter",
+          "a boat",
+          "a marker for the ship"
+         ],
+         "answer": 0,
+         "explain": "The tree across the gap is the only way up.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Gomez's act of destroying the bridge turns him into:",
+         "options": [
+          "the expedition's guide",
+          "the betrayer of the expedition",
+          "a second leader",
+          "a prisoner"
+         ],
+         "answer": 1,
+         "explain": "His act cuts the explorers off and marks him as the traitor.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Zambo's behaviour after the betrayal shows:",
+         "options": [
+          "that he has joined Gomez",
+          "that he has left the country",
+          "loyalty that survives the danger",
+          "that he no longer helps"
+         ],
+         "answer": 2,
+         "explain": "Zambo stays on the explorers' side when help matters most.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The chapter's main contrast is between:",
+         "options": [
+          "wealth and poverty",
+          "science and religion",
+          "age and youth",
+          "loyalty and betrayal"
+         ],
+         "answer": 3,
+         "explain": "Zambo and Gomez are set against each other on exactly this line.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -11978,6 +14006,71 @@
          "explain": "The assessment names this double presentation as the chapter's main idea.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The first proof that Challenger was right comes from:",
+         "options": [
+          "Challenger's sketchbook",
+          "the living prehistoric animals on the plateau",
+          "Malone's letter",
+          "the ship's log"
+         ],
+         "answer": 1,
+         "explain": "The animals seen on the plateau are the proof the expedition came for.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Summerlee's change in the chapter is a change from:",
+         "options": [
+          "believer to sceptic",
+          "guide to reporter",
+          "sceptic to believer",
+          "friend to enemy"
+         ],
+         "answer": 2,
+         "explain": "The expedition's sceptic accepts the evidence once he sees it.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The pterodactyl encounter is dangerous because:",
+         "options": [
+          "the birds are friendly",
+          "the swamp is dry",
+          "Summerlee is lost",
+          "the explorers are attacked and must escape quickly"
+         ],
+         "answer": 3,
+         "explain": "The encounter turns hostile and forces a fast retreat.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The damaged supplies at Fort Challenger point to:",
+         "options": [
+          "another danger on the plateau",
+          "carelessness of the explorers",
+          "bad weather",
+          "Zambo's arrival"
+         ],
+         "answer": 0,
+         "explain": "The damage warns of a threat beyond the animals already met.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The chapter presents the lost world as:",
+         "options": [
+          "purely beautiful",
+          "wonderful and dangerous at the same time",
+          "purely dangerous",
+          "an invention"
+         ],
+         "answer": 1,
+         "explain": "The assessment names this double presentation as the chapter's main idea.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
         }
        ]
       }
@@ -12001,11 +14094,11 @@
          "q": "Which sentence would work best as an introduction to an opinion article about daily fitness?",
          "options": [
           "First of all, regular workouts boost endurance.",
-          "Today, physical activity is a major public focus.",
           "However, keeping a workout routine is quite hard.",
+          "Today, physical activity is a major public focus.",
           "In short, small habits lead to major results."
          ],
-         "answer": 1,
+         "answer": 2,
          "explain": "This is item 3 of the Unit 4 weekly assessment (ص 51-52). The introduction sets the topic and the context; the other three sentences open a first point, mark a contrast, and close.",
          "origin": "ministry",
          "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
@@ -12015,10 +14108,10 @@
          "options": [
           "Overall, nutritious eating enhances daily energy levels.",
           "Some critics argue that organic foods are too expensive.",
-          "For instance, eating fresh vegetables strengthens the immune system.",
-          "Another factor is that proper hydration improves mental focus."
+          "Another factor is that proper hydration improves mental focus.",
+          "For instance, eating fresh vegetables strengthens the immune system."
          ],
-         "answer": 2,
+         "answer": 3,
          "explain": "This is item 4 on ص 52. «For instance» introduces the example that supports the reason; the others state a general claim, a counter-view and a separate factor.",
          "origin": "ministry",
          "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
@@ -12026,12 +14119,12 @@
         {
          "q": "Which sentence is most suitable for beginning the second supporting body paragraph of an essay on fitness?",
          "options": [
+          "Furthermore, getting enough hours of sleep enhances daily focus.",
           "To begin with, regular training builds physical strength.",
           "However, maintaining a steady gym routine can feel inconvenient.",
-          "In conclusion, healthy choices yield lasting benefits.",
-          "Furthermore, getting enough hours of sleep enhances daily focus."
+          "In conclusion, healthy choices yield lasting benefits."
          ],
-         "answer": 3,
+         "answer": 0,
          "explain": "This is item 5 on ص 52. A second body paragraph opens by adding a further point, which «Furthermore» does; «To begin with» belongs to the first body paragraph, «However» marks a contrast and «In conclusion» closes the essay.",
          "origin": "ministry",
          "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
@@ -12039,12 +14132,12 @@
         {
          "q": "«In conclusion, healthy choices yield lasting benefits.» Which part of the essay does this sentence belong to?",
          "options": [
-          "The conclusion",
           "The introduction",
+          "The conclusion",
           "The first body paragraph",
           "A concession"
          ],
-         "answer": 0,
+         "answer": 1,
          "explain": "The assessment offers this sentence as a distractor for a body-paragraph opening (ص 52), which shows its function: it closes the essay.",
          "origin": "ministry",
          "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
@@ -12053,14 +14146,79 @@
          "q": "«To begin with, regular training builds physical strength.» In an essay on fitness this sentence is suited to:",
          "options": [
           "closing the essay",
-          "opening the first supporting point in a body paragraph",
           "serving as the headline",
+          "opening the first supporting point in a body paragraph",
           "stating the opposing view"
          ],
-         "answer": 1,
+         "answer": 2,
          "explain": "The assessment uses this sentence as the distractor for a second body paragraph (ص 52): «To begin with» marks the first supporting point.",
          "origin": "ministry",
          "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+        },
+        {
+         "q": "A paragraph's unity is broken when:",
+         "options": [
+          "every sentence serves the main idea",
+          "the paragraph has a conclusion",
+          "the topic sentence comes first",
+          "one sentence serves a different idea"
+         ],
+         "answer": 3,
+         "explain": "Unity means every sentence serves the main idea.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which connector signals a contrasting point inside a paragraph?",
+         "options": [
+          "However",
+          "Furthermore",
+          "In addition",
+          "To begin with"
+         ],
+         "answer": 0,
+         "explain": "However marks contrast, while the others add or sequence.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which connector adds a further supporting point?",
+         "options": [
+          "However",
+          "Furthermore",
+          "In short",
+          "On the contrary"
+         ],
+         "answer": 1,
+         "explain": "Furthermore adds a point rather than contrasting it.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The concluding sentence should not:",
+         "options": [
+          "restate the main idea",
+          "round off the paragraph",
+          "introduce a completely new topic",
+          "link back to the topic sentence"
+         ],
+         "answer": 2,
+         "explain": "A new topic breaks unity and belongs in another paragraph.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The best order inside a paragraph is:",
+         "options": [
+          "conclusion, topic sentence, examples",
+          "examples, conclusion, topic sentence",
+          "any order",
+          "topic sentence, supporting sentences, concluding sentence"
+         ],
+         "answer": 3,
+         "explain": "This is the structure the assessment's sentence-function items test.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
         }
        ]
       },
@@ -12077,12 +14235,12 @@
         {
          "q": "The Unit 3 analytical paragraph asks the writer to choose:",
          "options": [
+          "an Egyptian historical site",
           "a foreign museum",
           "a modern shopping centre",
-          "an Egyptian historical site",
           "a school building"
          ],
-         "answer": 2,
+         "answer": 0,
          "explain": "The prompt names an Egyptian historical site and asks about its significance and memory.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12091,11 +14249,11 @@
          "q": "The paragraph must explain:",
          "options": [
           "only its appearance",
+          "where the site is, its significance, the memory it preserves, and why it matters today",
           "only its ticket price",
-          "only its opening hours",
-          "where the site is, its significance, the memory it preserves, and why it matters today"
+          "only its opening hours"
          ],
-         "answer": 3,
+         "answer": 1,
          "explain": "These four elements are the prompt's own requirements.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12103,12 +14261,12 @@
         {
          "q": "«At the foot of the plateau» is:",
          "options": [
-          "a prepositional phrase of place",
           "a prepositional phrase of time",
           "a topic sentence",
+          "a prepositional phrase of place",
           "a concluding sentence"
          ],
-         "answer": 0,
+         "answer": 2,
          "explain": "It begins with a preposition and answers the question «where?».",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12117,11 +14275,11 @@
          "q": "«In the third century BC» is:",
          "options": [
           "a prepositional phrase of place",
-          "a prepositional phrase of time",
           "a cause-and-effect connector",
-          "a concession"
+          "a concession",
+          "a prepositional phrase of time"
          ],
-         "answer": 1,
+         "answer": 3,
          "explain": "It answers the question «when?», so it is a phrase of time.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12129,13 +14287,78 @@
         {
          "q": "The task requires at least how many prepositional phrases of place and time?",
          "options": [
+          "Three",
           "One",
           "Five",
-          "Three",
           "None"
          ],
-         "answer": 2,
+         "answer": 0,
          "explain": "The prompt says «at least THREE prepositional phrases of place and time».",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "An analytical paragraph differs from a descriptive one because it:",
+         "options": [
+          "describes more detail",
+          "explains significance, not just appearance",
+          "uses no evidence",
+          "has no conclusion"
+         ],
+         "answer": 1,
+         "explain": "Analysis explains why something matters; description only reports what is there.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Near the temple of Karnak» answers the question:",
+         "options": [
+          "when?",
+          "why?",
+          "where?",
+          "how often?"
+         ],
+         "answer": 2,
+         "explain": "It is a prepositional phrase of place.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«During the New Kingdom» answers the question:",
+         "options": [
+          "where?",
+          "how?",
+          "who?",
+          "when?"
+         ],
+         "answer": 3,
+         "explain": "It is a prepositional phrase of time.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The prompt's word limit for the analytical paragraph is:",
+         "options": [
+          "150-180 words",
+          "50 words",
+          "250-300 words",
+          "no limit"
+         ],
+         "answer": 0,
+         "explain": "The prompt states 150-180 words.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Stating why a site «still matters today» requires:",
+         "options": [
+          "listing dates only",
+          "linking the past to the present",
+          "describing the weather",
+          "quoting a ticket price"
+         ],
+         "answer": 1,
+         "explain": "The prompt asks for present relevance, which means a link between past and present.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -12156,10 +14379,10 @@
          "options": [
           "at least three quotations",
           "a short headline",
-          "a list of vocabulary items",
-          "at least two cause-and-effect connectors"
+          "at least two cause-and-effect connectors",
+          "a list of vocabulary items"
          ],
-         "answer": 3,
+         "answer": 2,
          "explain": "The prompt on ص 70 asks for a clear claim, reasons/evidence, an acknowledgement of an opposing view, and at least two cause-and-effect connectors.",
          "origin": "ministry",
          "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
@@ -12167,12 +14390,12 @@
         {
          "q": "«Because», «as a result» and «therefore» are:",
          "options": [
-          "cause-and-effect connectors",
           "adverbs of frequency",
           "prepositional phrases of place",
-          "concluding sentences"
+          "concluding sentences",
+          "cause-and-effect connectors"
          ],
-         "answer": 0,
+         "answer": 3,
          "explain": "They link a cause to its result, which the climate-change task requires.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12180,12 +14403,12 @@
         {
          "q": "A concession in an argument means:",
          "options": [
-          "giving up your claim",
           "acknowledging the opposing view before answering it",
+          "giving up your claim",
           "repeating the claim",
           "adding an example"
          ],
-         "answer": 1,
+         "answer": 0,
          "explain": "A concession shows fairness and makes the argument stronger, and both Unit 5 tasks ask for one.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12194,11 +14417,11 @@
          "q": "«largely», «frequently», «to a great extent» are:",
          "options": [
           "connectors of contrast",
-          "prepositional phrases of time",
           "adverbials of degree and frequency",
+          "prepositional phrases of time",
           "topic sentences"
          ],
-         "answer": 2,
+         "answer": 1,
          "explain": "They express how much or how often. The Unit 5 weekly assessment asks for them directly: «Use an adverb of degree» and «Use an adverb of frequency» (ص 78).",
          "origin": "ministry",
          "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
@@ -12208,11 +14431,76 @@
          "options": [
           "climate change is not real",
           "individuals can do nothing",
-          "governments alone caused it",
-          "humans are mainly responsible for climate change"
+          "humans are mainly responsible for climate change",
+          "governments alone caused it"
+         ],
+         "answer": 2,
+         "explain": "That is the claim the prompt sets out to argue, with evidence and a concession.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A claim in an argumentative paragraph must be:",
+         "options": [
+          "hidden in the middle",
+          "a question",
+          "a quotation only",
+          "clear and open to support by evidence"
          ],
          "answer": 3,
-         "explain": "That is the claim the prompt sets out to argue, with evidence and a concession.",
+         "explain": "A claim is a clear statement that evidence can support.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Evidence in an argumentative paragraph should be:",
+         "options": [
+          "relevant and specific",
+          "long and general",
+          "emotional only",
+          "repeated"
+         ],
+         "answer": 0,
+         "explain": "Specific relevant evidence carries the claim.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Acknowledging an opposing view is valuable because it:",
+         "options": [
+          "weakens the claim",
+          "shows the writer has weighed the other side",
+          "replaces evidence",
+          "ends the paragraph"
+         ],
+         "answer": 1,
+         "explain": "The concession makes the argument fairer and stronger.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Therefore» signals:",
+         "options": [
+          "a contrast",
+          "an example",
+          "a result or conclusion",
+          "a definition"
+         ],
+         "answer": 2,
+         "explain": "Therefore introduces the result drawn from what precedes.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which sentence states a claim rather than an example?",
+         "options": [
+          "For example, Cairo introduced a recycling scheme.",
+          "In 2024 the city planted 5,000 trees.",
+          "According to the report, waste rose by 3%.",
+          "Governments bear most of the responsibility for protecting the environment."
+         ],
+         "answer": 3,
+         "explain": "Only the first is a position; the rest are evidence.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -12292,6 +14580,71 @@
          "explain": "A judgment is only as strong as the reasoning and evidence that carry it.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "An analytical essay's introduction should:",
+         "options": [
+          "list every example",
+          "state the position and signal the structure",
+          "give the conclusion",
+          "quote the prompt only"
+         ],
+         "answer": 1,
+         "explain": "The introduction announces the position and the line of the essay.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Each body paragraph in an analytical essay should:",
+         "options": [
+          "cover three unrelated points",
+          "repeat the introduction",
+          "develop one point with evidence",
+          "list vocabulary"
+         ],
+         "answer": 2,
+         "explain": "One point per paragraph with support is the standard structure.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A judgement in the conclusion must be:",
+         "options": [
+          "new and unsupported",
+          "the opposite of the body",
+          "left out",
+          "consistent with the reasoning in the body"
+         ],
+         "answer": 3,
+         "explain": "The conclusion's judgement must follow from what the essay argued.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Who should be responsible?» requires the writer to:",
+         "options": [
+          "name a responsible party and justify the choice",
+          "describe a place",
+          "tell a story",
+          "list prices"
+         ],
+         "answer": 0,
+         "explain": "The prompt asks for a decision on responsibility plus a justification.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Staying within 150-180 words means:",
+         "options": [
+          "adding padding to reach the limit",
+          "keeping the essay tight and fully supported",
+          "ignoring the limit",
+          "writing as much as possible"
+         ],
+         "answer": 1,
+         "explain": "The limit rewards concision, which the writing tasks test.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
         }
        ]
       },
@@ -12309,11 +14662,11 @@
          "q": "A discursive essay:",
          "options": [
           "argues one side only",
-          "discusses more than one view before reaching a conclusion",
           "describes a process",
+          "discusses more than one view before reaching a conclusion",
           "tells a story"
          ],
-         "answer": 1,
+         "answer": 2,
          "explain": "«Discursive» means the essay moves through more than one position before concluding.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12323,10 +14676,10 @@
          "options": [
           "food waste in schools",
           "a review of an app",
-          "how social media is bringing Egyptian discoveries to the world",
-          "climate change"
+          "climate change",
+          "how social media is bringing Egyptian discoveries to the world"
          ],
-         "answer": 2,
+         "answer": 3,
          "explain": "That is the topic the prompt names.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12334,12 +14687,12 @@
         {
          "q": "The Unit 4 discursive essay asks for examples from:",
          "options": [
+          "Unit 3 and Unit 4",
           "Unit 1 only",
           "no units",
-          "the novel only",
-          "Unit 3 and Unit 4"
+          "the novel only"
          ],
-         "answer": 3,
+         "answer": 0,
          "explain": "The prompt requires historical/media examples from Unit 3 and consumer examples from Unit 4.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12347,13 +14700,91 @@
         {
          "q": "A balanced conclusion:",
          "options": [
-          "weighs the views discussed and states a position",
           "repeats the introduction",
+          "weighs the views discussed and states a position",
           "introduces a new topic",
           "lists vocabulary"
          ],
-         "answer": 0,
+         "answer": 1,
          "explain": "Balance means the conclusion reflects what was discussed and still reaches a position.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A discursive essay differs from an argumentative one in that it:",
+         "options": [
+          "argues one side only",
+          "describes a process",
+          "examines more than one view before concluding",
+          "tells a story"
+         ],
+         "answer": 2,
+         "explain": "Discursive writing moves through several views before reaching a conclusion.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The balanced conclusion of a discursive essay should:",
+         "options": [
+          "introduce a new view",
+          "repeat the introduction",
+          "avoid any position",
+          "reflect the views discussed and still state a position"
+         ],
+         "answer": 3,
+         "explain": "Balance plus a position is what the task requires.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Using examples from two units means the writer should:",
+         "options": [
+          "draw evidence from both sources",
+          "use one unit twice",
+          "avoid examples",
+          "quote the units' titles"
+         ],
+         "answer": 0,
+         "explain": "The prompt requires examples from both, as in Unit 3 and Unit 4.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«On the one hand ... on the other hand» is used to:",
+         "options": [
+          "give one example",
+          "present two sides of a discussion",
+          "close the essay",
+          "define a term"
+         ],
+         "answer": 1,
+         "explain": "The pair signals two sides, which is the discursive pattern.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A weak discursive essay usually:",
+         "options": [
+          "discusses both sides",
+          "reaches a conclusion",
+          "lists opinions without weighing them",
+          "uses evidence"
+         ],
+         "answer": 2,
+         "explain": "Without weighing, the essay is a list rather than a discussion.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The Unit 4 discursive essay asks about:",
+         "options": [
+          "food waste in schools",
+          "a review of an app",
+          "museum design",
+          "whether people decide better when they slow down and verify"
+         ],
+         "answer": 3,
+         "explain": "That is the statement the prompt asks the writer to discuss.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -12372,12 +14803,12 @@
         {
          "q": "The Unit 4 formal report must identify:",
          "options": [
-          "one cause only",
           "two main causes and give two realistic recommendations",
+          "one cause only",
           "five causes and no recommendations",
           "a single opinion"
          ],
-         "answer": 1,
+         "answer": 0,
          "explain": "Two causes and two recommendations are the prompt's requirements.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12386,11 +14817,11 @@
          "q": "«Fronting» means:",
          "options": [
           "adding a title",
-          "writing a conclusion",
           "moving an element to the front of the sentence for emphasis",
+          "writing a conclusion",
           "using a quotation"
          ],
-         "answer": 2,
+         "answer": 1,
          "explain": "Fronting places a phrase at the start of the sentence to give it weight.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12400,10 +14831,10 @@
          "options": [
           "chatty and personal",
           "poetic",
-          "comic",
-          "formal and impersonal"
+          "formal and impersonal",
+          "comic"
          ],
-         "answer": 3,
+         "answer": 2,
          "explain": "A report addresses the reader impersonally and avoids colloquial language.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12411,13 +14842,91 @@
         {
          "q": "A formal report ends with:",
          "options": [
-          "a clear conclusion",
           "a new question",
           "a list of names",
-          "a joke"
+          "a joke",
+          "a clear conclusion"
+         ],
+         "answer": 3,
+         "explain": "The prompt asks for a clear conclusion after the recommendations.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A formal report should avoid:",
+         "options": [
+          "personal anecdotes and slang",
+          "clear headings",
+          "a conclusion",
+          "recommendations"
          ],
          "answer": 0,
-         "explain": "The prompt asks for a clear conclusion after the recommendations.",
+         "explain": "Formality excludes slang and personal anecdote.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Recommendations in a report must be:",
+         "options": [
+          "unrelated to the findings",
+          "realistic and connected to the causes identified",
+          "as many as possible",
+          "left out"
+         ],
+         "answer": 1,
+         "explain": "The prompt asks for realistic recommendations tied to the causes.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which sentence uses fronting?",
+         "options": [
+          "Food waste has risen sharply in schools across the city.",
+          "Food waste is a problem.",
+          "In schools across the city, food waste has risen sharply.",
+          "Schools waste food."
+         ],
+         "answer": 2,
+         "explain": "The fronted phrase «In schools across the city» opens the sentence for emphasis.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The report's conclusion should:",
+         "options": [
+          "introduce new data",
+          "tell a story",
+          "attack the reader",
+          "summarise the causes and recommendations"
+         ],
+         "answer": 3,
+         "explain": "A report's conclusion gathers what the report established.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A report on food waste should identify:",
+         "options": [
+          "two main causes",
+          "ten causes",
+          "no causes",
+          "only one cause"
+         ],
+         "answer": 0,
+         "explain": "The prompt requires two main causes.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«It is recommended that schools ...» is appropriate in a report because it is:",
+         "options": [
+          "personal and informal",
+          "impersonal and formal",
+          "poetic",
+          "humorous"
+         ],
+         "answer": 1,
+         "explain": "The passive impersonal form suits formal report writing.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -12437,11 +14946,11 @@
          "q": "The review must end with:",
          "options": [
           "a list of prices",
-          "a clear recommendation and who the app suits",
           "a definition",
+          "a clear recommendation and who the app suits",
           "a summary of the unit"
          ],
-         "answer": 1,
+         "answer": 2,
          "explain": "The prompt requires a recommendation and the suitable audience.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12451,10 +14960,10 @@
          "options": [
           "one benefit only",
           "no drawbacks",
-          "two benefits and two drawbacks",
-          "three drawbacks and no benefits"
+          "three drawbacks and no benefits",
+          "two benefits and two drawbacks"
          ],
-         "answer": 2,
+         "answer": 3,
          "explain": "Two benefits and two drawbacks are stated in the prompt.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12462,12 +14971,12 @@
         {
          "q": "The drawbacks must include:",
          "options": [
+          "how design features may affect time or attention",
           "the price of the phone",
           "the colour of the logo",
-          "the number of staff",
-          "how design features may affect time or attention"
+          "the number of staff"
          ],
-         "answer": 3,
+         "answer": 0,
          "explain": "The prompt singles out design features that affect time and attention.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12475,13 +14984,91 @@
         {
          "q": "The overall impression of the app should:",
          "options": [
-          "be stated clearly near the start",
           "be hidden until the last line",
+          "be stated clearly near the start",
           "be left out",
           "be replaced by a summary"
          ],
-         "answer": 0,
+         "answer": 1,
          "explain": "A review gives its overall impression early and then supports it with benefits and drawbacks.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A review's overall impression should come:",
+         "options": [
+          "only at the end",
+          "nowhere",
+          "near the start, then be supported",
+          "in the title only"
+         ],
+         "answer": 2,
+         "explain": "The impression is stated early and supported by benefits and drawbacks.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A review is balanced when it:",
+         "options": [
+          "gives benefits only",
+          "gives drawbacks only",
+          "avoids a recommendation",
+          "gives both benefits and drawbacks"
+         ],
+         "answer": 3,
+         "explain": "Balance means both sides are present.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The recommendation in a review should:",
+         "options": [
+          "say who the app suits",
+          "list the price",
+          "repeat the name",
+          "describe the logo"
+         ],
+         "answer": 0,
+         "explain": "The prompt requires a recommendation that names the suitable audience.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Design features matter in the review because they can:",
+         "options": [
+          "change the app's price",
+          "affect time and attention",
+          "alter the language",
+          "remove the benefits"
+         ],
+         "answer": 1,
+         "explain": "The prompt singles out design features that affect time and attention.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Two benefits, using specific examples» means:",
+         "options": [
+          "listing benefits without detail",
+          "describing drawbacks",
+          "naming what each benefit is and showing it in practice",
+          "quoting the app store"
+         ],
+         "answer": 2,
+         "explain": "Specific examples turn a claim about a benefit into evidence.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The review's tone should be:",
+         "options": [
+          "angry and personal",
+          "technical only",
+          "poetic",
+          "evaluative and clear"
+         ],
+         "answer": 3,
+         "explain": "A review evaluates clearly, giving reasons for its judgement.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
@@ -12500,12 +15087,12 @@
         {
          "q": "The Unit 4 opinion article must include:",
          "options": [
-          "a headline and a list of prices",
           "a short headline, a clear opinion, two reasons with examples or evidence, one concession and a strong conclusion",
+          "a headline and a list of prices",
           "two concessions and no opinion",
           "a summary of the unit"
          ],
-         "answer": 1,
+         "answer": 0,
          "explain": "These five requirements are the prompt's own list (ص 52).",
          "origin": "ministry",
          "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
@@ -12514,11 +15101,11 @@
          "q": "The topic set for the opinion article is:",
          "options": [
           "Is food waste a problem in schools?",
-          "How is social media changing museums?",
           "Do brand names influence teenagers more than product quality?",
+          "How is social media changing museums?",
           "Should schools ban mobile phones?"
          ],
-         "answer": 2,
+         "answer": 1,
          "explain": "That is the question printed in the Home Assessment on ص 52.",
          "origin": "ministry",
          "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
@@ -12528,10 +15115,10 @@
          "options": [
           "list every reason",
           "give the word count",
-          "quote a dictionary",
-          "signal the article's position briefly"
+          "signal the article's position briefly",
+          "quote a dictionary"
          ],
-         "answer": 3,
+         "answer": 2,
          "explain": "The prompt asks for a short headline alongside a clear opinion, so the headline announces the position rather than arguing it in full.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
@@ -12539,13 +15126,91 @@
         {
          "q": "«One concession» in the opinion article means:",
          "options": [
-          "acknowledging the opposite view once",
           "giving up the opinion",
           "repeating a reason",
-          "adding a second conclusion"
+          "adding a second conclusion",
+          "acknowledging the opposite view once"
+         ],
+         "answer": 3,
+         "explain": "A concession states the other side once, which is what the prompt requires.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "An opinion article needs a headline because it:",
+         "options": [
+          "signals the position briefly",
+          "replaces the introduction",
+          "gives the word count",
+          "lists the reasons"
          ],
          "answer": 0,
-         "explain": "A concession states the other side once, which is what the prompt requires.",
+         "explain": "The headline announces the position; the opening paragraph states it plainly.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "«Two reasons with examples or evidence» means the writer must:",
+         "options": [
+          "give two opinions",
+          "support each reason with something concrete",
+          "give two headlines",
+          "avoid examples"
+         ],
+         "answer": 1,
+         "explain": "Each reason needs support, which is what the prompt asks for.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A concession in an opinion article:",
+         "options": [
+          "gives up the opinion",
+          "adds a second conclusion",
+          "acknowledges the other side once",
+          "repeats a reason"
+         ],
+         "answer": 2,
+         "explain": "The prompt requires one concession, not a surrender of the position.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "A strong conclusion in an opinion article:",
+         "options": [
+          "introduces a new topic",
+          "lists vocabulary",
+          "asks a rhetorical question only",
+          "restates the position with force"
+         ],
+         "answer": 3,
+         "explain": "The conclusion closes by reinforcing the opinion.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "Which headline best fits an opinion article about brand names?",
+         "options": [
+          "Brand Names Sell a Feeling, Not a Better Product",
+          "A Study of Teenage Shopping Habits",
+          "Prices in Three Cities",
+          "How to Sew a Shirt"
+         ],
+         "answer": 0,
+         "explain": "An opinion headline signals a position, which the first does.",
+         "origin": "practice",
+         "source": "تدريب من عندنا على منهج المادة"
+        },
+        {
+         "q": "The opinion article's audience is:",
+         "options": [
+          "only economists",
+          "teenagers and general readers",
+          "only shop owners",
+          "no one in particular"
+         ],
+         "answer": 1,
+         "explain": "The topic concerns teenagers and brand influence, so the article addresses general readers.",
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
