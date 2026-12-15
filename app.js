@@ -225,6 +225,7 @@ function go(hash) { location.hash = hash; }
 
 function render() {
   if (!DATA) return;
+  stopExamClock();
   var p = parts();
   if (p[0] === 's' && p[2] === 'l' && p[4] === 'again') {
     var subA = subjectById(p[1]), lesA = lessonById(subA, p[3]);
@@ -243,6 +244,21 @@ function render() {
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'c' && p[5] === 'r') return renderCumResult(p[1], p[3]);
   if (p[0] === 's' && p[2] === 'se') return renderLessons(p[1], p[3]);
   if (p[0] === 's') return renderLessons(p[1]);
+  if (p[0] === 'mistakes') {
+    if (p[1] === 'again') { startBoxAttempt(); return go('#/mistakes/q/0'); }
+    if (p[1] === 'q') return renderBoxQuestion(parseInt(p[2], 10) || 0);
+    if (p[1] === 'r') return renderBoxResult();
+    return renderMistakes();
+  }
+  if (p[0] === 'plan') return renderPlan();
+  if (p[0] === 'exam') {
+    if (p[1] === 's' && p[2]) return renderExamScopes(p[2]);
+    if (p[1] === 'go' && p[2]) { startExam(p[2], p[3] || null); return go('#/exam/run/q/0'); }
+    if (p[1] === 'run' && p[2] === 'q') return renderExamQuestion(parseInt(p[3], 10) || 0);
+    if (p[1] === 'run' && p[2] === 'r') return renderExamResult();
+    if (p[1] === 'leave') { clearExam(); return go('#/exam'); }
+    return renderExamHome();
+  }
   return renderSubjects();
 }
 window.addEventListener('hashchange', function () { render(); window.scrollTo(0, 0); });
@@ -261,6 +277,16 @@ function renderSubjects() {
     html += '<div class="card"><p class="note">مفيش نت دلوقتي، وده المحتوى المحفوظ على جهازك.</p></div>';
   }
 
+  var boxN = mistakeList().length;
+  html += '<div class="list">';
+  html += '<a class="card subject" href="#/mistakes"><div class="glyph">🗂️</div><div class="body">' +
+    '<div class="name">صندوق الأخطاء</div>' +
+    '<div class="meta">' + metaLine([boxN ? ar(boxN) + ' سؤال محتاج مراجعة' : 'فاضي دلوقتي']) + '</div>' +
+    (boxN ? '<div class="badge">' + ar(boxN) + '</div>' : '') + '</div></a>';
+  html += '<a class="card subject" href="#/exam"><div class="glyph">⏱️</div><div class="body">' +
+    '<div class="name">امتحان بالوقت</div>' +
+    '<div class="meta">' + metaLine(['٢٠ سؤال في ٣٠ دقيقة', examHistory().length ? ar(examHistory().length) + ' امتحان خلصته' : 'لسه ما عملتش امتحان']) + '</div></div></a>';
+  html += '</div>';
   html += '<h2 class="section">المواد</h2><div class="list">';
   (DATA.subjects || []).forEach(function (sub) {
     var st = subjectStats(sub);
@@ -282,13 +308,21 @@ function renderSubjects() {
     var GLYPHS = { history: '📜', programming: '💻', arabic: '📖', english: '🔤' };
     html += '<div class="glyph">' + esc(GLYPHS[sub.id] || sub.name.slice(0, 1)) + '</div>';
     html += '<div class="body"><div class="name" dir="auto">' + esc(sub.name) + '</div>';
-    if (sub.kind === 'practice') html += '<div style="margin:2px 0 4px"><span class="chip">تدريب من إعدادنا</span></div>';
     html += '<div class="meta">' + meta + '</div>';
     if (st.totalQ) html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
     html += '</div></a>';
   });
   html += '</div>';
 
+  var pl = planGet();
+  if (pl) {
+    var pst = planState();
+    html += '<a class="card" href="#/plan" style="margin-top:14px"><div class="body"><div class="name">خطة المذاكرة</div><div class="meta">' +
+      metaLine([pst.today.length ? 'النهارده: ' + pst.today[0].sub.name + ' — ' + pst.today[0].lesson.title : 'مفيش دروس فاضلة',
+                daysWord(pst.daysLeft)]) + '</div></div></a>';
+  } else {
+    html += '<p class="planlink"><a href="#/plan">عايز خطة مذاكرة لتاريخ الامتحان؟</a></p>';
+  }
   if (DATA.meta && DATA.meta.note) {
     html += '<div class="card" style="margin-top:14px"><p class="note">' + esc(DATA.meta.note) + '</p></div>';
   }
@@ -504,7 +538,6 @@ function renderQuestion(sid, lid, pos) {
 
   setTop(true, 'السؤال ' + ar(pos + 1) + ' من ' + ar(a.qs.length), lesson.title);
   var html = '<div class="card">';
-  if (o.banner) html += '<p class="banner" dir="auto">' + o.banner + '</p>';
   var originChip = q.origin === 'practice'
     ? '<span class="chip">تدريب من عندنا</span>'
     : '<span class="chip gold">سؤال وزاري</span>';
@@ -548,6 +581,7 @@ function renderQuestion(sid, lid, pos) {
       if (!rr.attempt) return;
       rr.attempt.picks[qi] = oi;
       rr.answers[qi] = oi;
+      noteAnswer(sid, lesson.id, qi, oi, typeof q.answer === 'number' ? q.answer : null);
       saveProgress();
       renderQuestion(sid, lid, pos);
     });
@@ -665,6 +699,7 @@ function renderCumQuestion(sid, secId, pos) {
       recS.attempt.picks[key] = oi;
       var lr = rec(sub.id, it.lid);
       lr.answers[it.qi] = oi;
+      noteAnswer(sub.id, it.lid, it.qi, oi, typeof q.answer === 'number' ? q.answer : null);
       saveProgress();
       renderCumQuestion(sid, secId, pos);
     }
@@ -709,6 +744,496 @@ function renderCumResult(sid, secId) {
   html += '<div class="btnrow"><a class="btn ghost" href="#/s/' + esc(sid) + '/se/' + esc(secId) + '">رجوع للقسم</a></div>';
   html += '</div>';
   view.innerHTML = html;
+}
+
+/* ---------- mistakes box ---------- */
+function mistakesStore() {
+  if (!PROGRESS.mistakes || typeof PROGRESS.mistakes !== 'object') PROGRESS.mistakes = {};
+  return PROGRESS.mistakes;
+}
+function mk(sid, lid, qi) { return sid + '|' + lid + '|' + qi; }
+function addMistake(sid, lid, qi) { mistakesStore()[mk(sid, lid, qi)] = Date.now(); }
+function removeMistake(sid, lid, qi) { delete mistakesStore()[mk(sid, lid, qi)]; }
+function noteAnswer(sid, lid, qi, chosen, answer) {
+  if (answer === null || answer === undefined) return;
+  if (chosen !== answer) addMistake(sid, lid, qi);
+}
+function mistakeList(sidFilter) {
+  var st = mistakesStore(), out = [];
+  Object.keys(st).forEach(function (k) {
+    var p = k.split('|');
+    var sid = p[0], lid = p[1], qi = +p[2];
+    if (sidFilter && sid !== sidFilter) return;
+    var sub = subjectById(sid);
+    if (!sub) return;
+    var l = lessonById(sub, lid);
+    if (!l) return;
+    var q = questionsOf(l)[qi];
+    if (!q) return;
+    out.push({ sid: sid, lid: lid, qi: qi, q: q, lesson: l, sub: sub, at: st[k] });
+  });
+  out.sort(function (a, b) { return (b.at || 0) - (a.at || 0); });
+  return out;
+}
+function boxRec() {
+  if (!PROGRESS.box || typeof PROGRESS.box !== 'object') PROGRESS.box = {};
+  return PROGRESS.box;
+}
+function startBoxAttempt() {
+  var items = shuffle(mistakeList()).slice(0, 20);
+  if (!items.length) return null;
+  boxRec().attempt = {
+    items: items.map(function (it) { return { sid: it.sid, lid: it.lid, qi: it.qi }; }),
+    orders: items.map(function (it) {
+      return shuffle(it.q.options.map(function (_, oi) { return oi; }));
+    }),
+    picks: {}
+  };
+  saveProgress();
+  return boxRec().attempt;
+}
+function boxAttempt() { return (PROGRESS.box && PROGRESS.box.attempt) || null; }
+
+function renderMistakes(sidFilter) {
+  var all = mistakeList();
+  var list = sidFilter ? all.filter(function (x) { return x.sid === sidFilter; }) : all;
+  setTop(true, 'صندوق الأخطاء', 'الأسئلة اللي غلطت فيها');
+  var html = '';
+  if (!all.length) {
+    html += '<div class="card"><div class="empty"><div class="big">الصندوق فاضي</div>' +
+      'كل سؤال بتغلط فيه بيتحط هنا لوحده، وتقدر تراجعه بعدين. لسه ما غلطت في حاجة.</div></div>';
+    view.innerHTML = html;
+    return;
+  }
+  var subs = [];
+  all.forEach(function (x) { if (subs.indexOf(x.sid) < 0) subs.push(x.sid); });
+  html += '<div class="card"><div class="qhead"><span class="chip gold">' + ar(all.length) + ' سؤال في الصندوق</span></div>';
+  html += '<p class="note">الأسئلة بتخرج من الصندوق لما تحلها صح هنا. الغلط فيها تاني مش بيزوّد حاجة.</p>';
+  html += '<div class="filters">';
+  html += '<a class="chip' + (!sidFilter ? ' on' : '') + '" href="#/mistakes">الكل</a>';
+  subs.forEach(function (sid) {
+    var sub = subjectById(sid);
+    if (!sub) return;
+    var n = all.filter(function (x) { return x.sid === sid; }).length;
+    html += '<a class="chip' + (sidFilter === sid ? ' on' : '') + '" href="#/mistakes/f/' + esc(sid) + '">' + esc(sub.name) + ' <span class="cnt">' + ar(n) + ' سؤال</span></a>';
+  });
+  html += '</div>';
+  if (list.length) {
+    html += '<div class="btnrow"><a class="btn" href="#/mistakes/again">ابدأ تدريب على ' + (list.length === all.length ? 'كل اللي في الصندوق' : 'الأسئلة دي') + '</a></div>';
+  } else {
+    html += '<p class="note">مفيش أسئلة في الفلتر ده.</p>';
+  }
+  html += '</div>';
+  html += '<ul class="review">';
+  list.slice(0, 40).forEach(function (x) {
+    var short = String(x.q.q || '').slice(0, 80);
+    html += '<li><span class="mark bad">✗</span><span dir="auto">' + esc(short) + (String(x.q.q || '').length > 80 ? '…' : '') +
+      '</span><span class="src">' + esc(x.sub.name) + ' — ' + esc(x.lesson.title) + '</span></li>';
+  });
+  html += '</ul>';
+  view.innerHTML = html;
+}
+
+function renderBoxQuestion(pos) {
+  var a = boxAttempt();
+  if (!a || !a.items || !a.items.length) { go('#/mistakes'); return; }
+  if (pos >= a.items.length) { go('#/mistakes/r'); return; }
+  var it = a.items[pos];
+  var sub = subjectById(it.sid), l = sub ? lessonById(sub, it.lid) : null;
+  var q = l ? questionsOf(l)[it.qi] : null;
+  if (!q) { go('#/mistakes'); return; }
+  var key = pos;
+  attemptView({
+    q: q, pos: pos, total: a.items.length,
+    banner: 'صندوق الأخطاء — ' + esc(l.title),
+    topSub: 'صندوق الأخطاء',
+    order: (a.orders && a.orders[pos]) || q.options.map(function (_, i) { return i; }),
+    chosen: a.picks[key],
+    nextHref: pos + 1 < a.items.length ? '#/mistakes/q/' + (pos + 1) : '#/mistakes/r',
+    nextLabel: pos + 1 < a.items.length ? 'السؤال اللي بعده' : 'شوف نتيجة المراجعة',
+    onPick: function (oi) {
+      var aa = boxAttempt();
+      if (!aa) return;
+      aa.picks[key] = oi;
+      var right = typeof q.answer === 'number';
+      if (right && oi === q.answer) removeMistake(it.sid, it.lid, it.qi);
+      var lr = rec(it.sid, it.lid);
+      lr.answers[it.qi] = oi;
+      saveProgress();
+      renderBoxQuestion(pos);
+    }
+  });
+}
+
+function renderBoxResult() {
+  var a = boxAttempt();
+  setTop(true, 'نتيجة المراجعة', 'صندوق الأخطاء');
+  var total = a ? a.items.length : 0;
+  var right = 0, wrong = 0;
+  if (a) {
+    a.items.forEach(function (it, pos) {
+      var sub = subjectById(it.sid), l = sub ? lessonById(sub, it.lid) : null;
+      var q = l ? questionsOf(l)[it.qi] : null;
+      var v = a.picks[pos];
+      if (v === undefined || v === null) return;
+      if (q && typeof q.answer === 'number' && v === q.answer) right++; else wrong++;
+    });
+  }
+  var html = '<div class="card"><div class="score"><div class="num">' + ar(right) + ' من ' + ar(total) + '</div>';
+  html += '<div class="lbl">' + ar(right) + ' طلعوا من الصندوق، ' + ar(wrong) + ' لسه فيه</div></div>';
+  html += '<p class="note">اللي جاوبته صح هنا خرج من الصندوق خلاص. اللي غلطت فيه فضل مكانه.</p>';
+  html += '<div class="btnrow"><a class="btn" href="#/mistakes/again">مراجعة تانية بترتيب جديد</a></div>';
+  html += '<div class="btnrow"><a class="btn ghost" href="#/mistakes">رجوع للصندوق</a></div></div>';
+  view.innerHTML = html;
+}
+
+/* ---------- timed exam ---------- */
+var EXAM_N = 20, EXAM_MIN = 30;
+var examTimer = null;
+function stopExamClock() { if (examTimer) { clearInterval(examTimer); examTimer = null; } }
+function examHistory() {
+  if (!Array.isArray(PROGRESS.exams)) PROGRESS.exams = [];
+  return PROGRESS.exams;
+}
+function examPool(sid, secId) {
+  var sub = subjectById(sid);
+  if (!sub) return [];
+  var lessons = secId ? ((sectionById(sub, secId) || {}).lessons || []) : allLessons(sub);
+  var out = [];
+  lessons.forEach(function (l) {
+    questionsOf(l).forEach(function (q, qi) { out.push({ sid: sid, lid: l.id, qi: qi, q: q, lesson: l }); });
+  });
+  return out;
+}
+function startExam(sid, secId) {
+  var pool = examPool(sid, secId);
+  if (!pool.length) return null;
+  var picked = shuffle(pool).slice(0, Math.min(EXAM_N, pool.length));
+  PROGRESS.exam = {
+    sid: sid, sec: secId || null,
+    items: picked.map(function (x) { return { sid: x.sid, lid: x.lid, qi: x.qi }; }),
+    orders: picked.map(function (x) { return shuffle(x.q.options.map(function (_, oi) { return oi; })); }),
+    picks: {},
+    startedAt: Date.now(),
+    endsAt: Date.now() + EXAM_MIN * 60000,
+    dur: EXAM_MIN * 60000
+  };
+  saveProgress();
+  return PROGRESS.exam;
+}
+function clearExam() { PROGRESS.exam = null; saveProgress(); stopExamClock(); }
+function examLeftMs() {
+  var e = PROGRESS.exam;
+  if (!e || !e.endsAt) return 0;
+  return Math.max(0, e.endsAt - Date.now());
+}
+function fmtClock(ms) {
+  var s = Math.max(0, Math.round(ms / 1000));
+  var m = Math.floor(s / 60), r = s % 60;
+  return ar((m < 10 ? '0' : '') + m) + ':' + ar((r < 10 ? '0' : '') + r);
+}
+function examScopeLabel(sid, secId) {
+  var sub = subjectById(sid);
+  if (!sub) return '';
+  if (!secId) return sub.name;
+  var sec = sectionById(sub, secId);
+  return sub.name + ' — ' + (sec ? sectionTitle(sec) : '');
+}
+
+function renderExamHome() {
+  setTop(true, 'امتحان بالوقت', 'بدون تصحيح لحد ما تسلّم');
+  var html = '<div class="card"><p class="note">امتحان من غير تصحيح ولا شرح أثناء الحل. الساعة شغالة، ولما الوقت يخلص بيتسلّم لوحده.</p>';
+  html += '<div class="list">';
+  (DATA.subjects || []).forEach(function (sub) {
+    var n = examPool(sub.id, null).length;
+    html += '<a class="card subject" href="#/exam/s/' + esc(sub.id) + '"><div class="body">' +
+      '<div class="name" dir="auto">' + esc(sub.name) + '</div>' +
+      '<div class="meta">' + metaLine([ar(n) + ' سؤال متاح', 'امتحان ' + ar(Math.min(EXAM_N, n)) + ' سؤال']) + '</div></div></a>';
+  });
+  html += '</div></div>';
+  var hist = examHistory();
+  html += '<h2 class="section">امتحاناتك اللي فاتت</h2>';
+  if (!hist.length) {
+    html += '<div class="card"><div class="empty"><div class="big">لسه ما عملتش امتحان</div>أول ما تخلّص امتحان، نتيجته هتتحفظ هنا على جهازك.</div></div>';
+  } else {
+    html += '<ul class="review">';
+    hist.slice().reverse().forEach(function (h) {
+      var pct = h.total ? Math.round(h.right / h.total * 100) : 0;
+      html += '<li><span class="mark ' + (pct >= 50 ? 'ok' : 'bad') + '">' + ar(h.right) + '</span>' +
+        '<span dir="auto">' + esc(h.scope) + '</span>' +
+        '<span class="src">' + ar(h.right) + ' من ' + ar(h.total) + '، ' + fmtClock(h.seconds * 1000) + ' دقيقة، ' + esc(h.when) + '</span></li>';
+    });
+    html += '</ul>';
+  }
+  view.innerHTML = html;
+}
+
+function renderExamScopes(sid) {
+  var sub = subjectById(sid);
+  if (!sub) { go('#/exam'); return; }
+  setTop(true, 'امتحان — ' + sub.name, 'اختار المدى');
+  var html = '<div class="card"><p class="note">الامتحان ' + ar(EXAM_N) + ' سؤال في ' + ar(EXAM_MIN) + ' دقيقة، عشوائي من البنك كله.</p>';
+  var nAll = examPool(sid, null).length;
+  html += '<div class="list">';
+  html += '<a class="card" href="#/exam/go/' + esc(sid) + '"><div class="body"><div class="name">المادة كلها</div>' +
+    '<div class="meta">' + metaLine([ar(Math.min(EXAM_N, nAll)) + ' سؤال من ' + ar(nAll)]) + '</div></div></a>';
+  sectionsOf(sub).forEach(function (sec) {
+    var n = examPool(sid, sec.id).length;
+    html += '<a class="card" href="#/exam/go/' + esc(sid) + '/' + esc(sec.id) + '"><div class="body">' +
+      '<div class="name" dir="auto">' + esc(sectionTitle(sec)) + '</div>' +
+      '<div class="meta">' + metaLine([ar(Math.min(EXAM_N, n)) + ' سؤال من ' + ar(n)]) + '</div></div></a>';
+  });
+  html += '</div></div>';
+  html += '<div class="btnrow"><a class="btn ghost" href="#/exam">رجوع</a></div>';
+  view.innerHTML = html;
+}
+
+function renderExamQuestion(pos) {
+  var e = PROGRESS.exam;
+  if (!e || !e.items || !e.items.length) { go('#/exam'); return; }
+  if (pos >= e.items.length) { finishExam(); return; }
+  e.pos = pos;
+  saveProgress();
+  var it = e.items[pos];
+  var sub = subjectById(it.sid), l = sub ? lessonById(sub, it.lid) : null;
+  var q = l ? questionsOf(l)[it.qi] : null;
+  if (!q) { finishExam(); return; }
+  var chosen = e.picks[pos];
+  var hasChosen = chosen !== undefined && chosen !== null;
+  var order = (e.orders && e.orders[pos]) || q.options.map(function (_, i) { return i; });
+  setTop(true, 'السؤال ' + ar(pos + 1) + ' من ' + ar(e.items.length), examScopeLabel(e.sid, e.sec));
+  var html = '<div class="card">';
+  html += '<div class="qhead"><span class="clock" id="clock">' + fmtClock(examLeftMs()) + '</span>' +
+    '<span>' + ar(pos + 1) + '/' + ar(e.items.length) + '</span></div>';
+  html += '<p class="qtext" dir="auto">' + esc(q.q) + '</p><ul class="opts">';
+  order.forEach(function (oi, di) {
+    var cls = 'opt' + (hasChosen && oi === chosen ? ' picked' : '');
+    html += '<li><button class="' + cls + '" type="button" data-oi="' + oi + '">' +
+      '<span class="letter">' + esc(LETTERS[di] || (di + 1)) + '</span><span dir="auto">' + esc(q.options[oi]) + '</span></button></li>';
+  });
+  html += '</ul>';
+  html += '<p class="note">' + (hasChosen ? 'إجابتك اتسجلت. لو مشيت للسؤال اللي بعده مش هتقدر تغيّرها.' : 'اختار إجابة، وبعد كده امشي للسؤال اللي بعده.') + '</p>';
+  html += '<div class="btnrow"><button class="btn" type="button" id="examNext"' + (hasChosen ? '' : ' disabled') + '>' +
+    (pos + 1 < e.items.length ? 'السؤال اللي بعده' : 'سلّم الامتحان') + '</button></div>';
+  html += '<div class="btnrow"><a class="btn ghost" href="#/exam/leave" id="examQuit">انسحاب من الامتحان</a></div>';
+  html += '</div>';
+  view.innerHTML = html;
+
+  Array.prototype.forEach.call(view.querySelectorAll('.opt'), function (btn) {
+    btn.addEventListener('click', function () {
+      if (hasChosen) return;
+      var ee = PROGRESS.exam;
+      if (!ee) return;
+      ee.picks[pos] = +btn.getAttribute('data-oi');
+      saveProgress();
+      renderExamQuestion(pos);
+    });
+  });
+  var nb = document.getElementById('examNext');
+  if (nb) nb.addEventListener('click', function () {
+    if (pos + 1 < e.items.length) go('#/exam/run/q/' + (pos + 1)); else finishExam();
+  });
+  var qb = document.getElementById('examQuit');
+  if (qb) qb.addEventListener('click', function (ev) {
+    ev.preventDefault();
+    if (window.confirm('تسيب الامتحان ده؟ مش هيتحسب في سجلك.')) { clearExam(); go('#/exam'); }
+  });
+  stopExamClock();
+  examTimer = setInterval(function () {
+    var el = document.getElementById('clock');
+    var left = examLeftMs();
+    if (el) el.textContent = fmtClock(left);
+    if (left <= 0) { stopExamClock(); finishExam(); }
+  }, 1000);
+}
+
+function finishExam() {
+  stopExamClock();
+  var e = PROGRESS.exam;
+  if (!e) { go('#/exam'); return; }
+  var right = 0, total = e.items.length;
+  e.items.forEach(function (it, pos) {
+    var sub = subjectById(it.sid), l = sub ? lessonById(sub, it.lid) : null;
+    var q = l ? questionsOf(l)[it.qi] : null;
+    var v = e.picks[pos];
+    var ok = q && typeof q.answer === 'number' && v === q.answer;
+    if (ok) right++;
+    if (v !== undefined && v !== null) {
+      var lr = rec(it.sid, it.lid);
+      lr.answers[it.qi] = v;
+      if (q) noteAnswer(it.sid, it.lid, it.qi, v, typeof q.answer === 'number' ? q.answer : null);
+    }
+  });
+  var used = Math.min(e.dur, Date.now() - e.startedAt);
+  e.finished = true;
+  e.right = right;
+  e.seconds = Math.round(used / 1000);
+  PROGRESS.lastExam = { items: e.items, picks: e.picks, orders: e.orders, sid: e.sid, sec: e.sec, right: right, total: total, seconds: e.seconds };
+  var hist = examHistory();
+  var d = new Date();
+  hist.push({
+    scope: examScopeLabel(e.sid, e.sec), right: right, total: total,
+    seconds: Math.round(used / 1000), when: ar(d.getDate()) + '/' + ar(d.getMonth() + 1)
+  });
+  if (hist.length > 30) hist.splice(0, hist.length - 30);
+  saveProgress();
+  go('#/exam/run/r');
+}
+
+function renderExamResult() {
+  var last = PROGRESS.lastExam;
+  setTop(true, 'نتيجة الامتحان', last ? examScopeLabel(last.sid, last.sec) : '');
+  if (!last) { go('#/exam'); return; }
+  var pct = last.total ? Math.round(last.right / last.total * 100) : 0;
+  var html = '<div class="card"><div class="score"><div class="num">' + ar(last.right) + ' من ' + ar(last.total) + '</div>';
+  html += '<div class="lbl">' + ar(pct) + '٪ صح، خلّصت في ' + fmtClock(last.seconds * 1000) + ' من ' + ar(EXAM_MIN) + ' دقيقة</div></div>';
+  html += '<p class="note">تحت كل سؤال: إجابتك، والإجابة الصح، والشرح لو موجود.</p></div>';
+  last.items.forEach(function (it, pos) {
+    var sub = subjectById(it.sid), l = sub ? lessonById(sub, it.lid) : null;
+    var q = l ? questionsOf(l)[it.qi] : null;
+    if (!q) return;
+    var v = last.picks[pos];
+    var hasKey = typeof q.answer === 'number';
+    var ok = hasKey && v === q.answer;
+    var order = (last.orders && last.orders[pos]) || q.options.map(function (_, i) { return i; });
+    html += '<div class="card"><div class="qhead"><span class="chip ' + (ok ? 'gold' : '') + '">' +
+      (v === undefined || v === null ? 'ماسبتش إجابة' : (ok ? 'صح' : 'غلط')) + '</span><span>' + ar(pos + 1) + '/' + ar(last.items.length) + '</span></div>';
+    html += '<p class="qtext" dir="auto">' + esc(q.q) + '</p>';
+    html += '<div class="feedback ' + (ok ? 'ok' : 'bad') + '">';
+    if (v !== undefined && v !== null) html += '<div class="verdict">إجابتك: <span dir="auto">' + esc(q.options[v]) + '</span></div>';
+    if (hasKey) html += '<div class="verdict ' + (ok ? 'ok' : 'bad') + '">الصح: <span dir="auto">' + esc(q.options[q.answer]) + '</span></div>';
+    if (q.explain) html += '<p dir="auto">' + esc(q.explain) + '</p>';
+    if (q.source) html += '<div class="src">' + esc(q.source) + '</div>';
+    html += '</div></div>';
+  });
+  html += '<div class="btnrow"><a class="btn" href="#/exam/s/' + esc(last.sid) + '">امتحان تاني</a></div>';
+  html += '<div class="btnrow"><a class="btn ghost" href="#/exam">رجوع للامتحانات</a></div>';
+  view.innerHTML = html;
+  clearExam();
+}
+
+/* ---------- study plan ---------- */
+function pad2(n) { return (n < 10 ? '0' : '') + n; }
+function isoOf(d) { return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
+function todayMid() { var d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+function planGet() {
+  var p = PROGRESS.plan;
+  if (!p || typeof p !== 'object' || !p.date) return null;
+  return p;
+}
+function planSet(dateISO) {
+  if (!dateISO) return;
+  PROGRESS.plan = { date: dateISO, setAt: Date.now() };
+  saveProgress();
+}
+function planClear() { PROGRESS.plan = null; saveProgress(); }
+function planLessons() {
+  var out = [];
+  (DATA.subjects || []).forEach(function (sub) {
+    allLessons(sub).forEach(function (l) {
+      var bank = questionsOf(l).length;
+      if (!bank) return;
+      var r = PROGRESS[sub.id + '/' + l.id];
+      var done = r && r.answers ? answeredKeys(r).length : 0;
+      out.push({ sub: sub, lesson: l, bank: bank, done: Math.min(done, bank), finished: done >= bank });
+    });
+  });
+  return out;
+}
+function planState() {
+  var p = planGet();
+  var all = planLessons();
+  var remaining = all.filter(function (x) { return !x.finished; });
+  var st = { set: !!p, all: all, remaining: remaining, daysLeft: null, totalDays: null, perDay: 0, today: [], behind: 0 };
+  if (!p) return st;
+  var target = new Date(p.date + 'T00:00:00');
+  var ms = target - todayMid();
+  st.daysLeft = Math.round(ms / 86400000);
+  st.overdue = st.daysLeft < 0;
+  st.totalDays = Math.max(1, Math.ceil((target - new Date(p.setAt || Date.now())) / 86400000));
+  var days = Math.max(1, st.daysLeft + (st.overdue ? 0 : 1));
+  st.days = days;
+  st.perDay = remaining.length ? Math.ceil(remaining.length / days) : 0;
+  st.today = remaining.slice(0, st.perDay);
+  var elapsed = Math.max(0, st.totalDays - days);
+  var expectedDone = Math.min(all.length, Math.round(all.length * elapsed / st.totalDays));
+  var doneCount = all.length - remaining.length;
+  st.doneCount = doneCount;
+  st.behind = Math.max(0, expectedDone - doneCount);
+  return st;
+}
+function daysWord(n) {
+  if (n < 0) return 'الموعد فات';
+  if (n === 0) return 'النهارده آخر يوم';
+  if (n === 1) return 'باقي يوم واحد';
+  if (n === 2) return 'باقي يومين';
+  if (n <= 10) return 'باقي ' + ar(n) + ' أيام';
+  return 'باقي ' + ar(n) + ' يوم';
+}
+function doneWord(n, total) {
+  if (!n) return 'لسه ما خلصتش حاجة من ' + ar(total);
+  return 'خلصت ' + ar(n) + ' من ' + ar(total);
+}
+function renderPlan() {
+  setTop(true, 'خطة المذاكرة', 'اختيارية — تقدر تمسحها في أي وقت');
+  var st = planState();
+  var html = '';
+  if (!st.set) {
+    html += '<div class="card"><p class="note">حدد تاريخ امتحانك، والتطبيق هيوزّع الدروس اللي لسه ما خلصتهاش على الأيام الباقية. لو مش عايز، مفيش حاجة هتفضل تفكّرك.</p>';
+    html += '<label class="note" for="planDate">تاريخ الامتحان</label>';
+    html += '<input id="planDate" type="date" dir="ltr" style="font:inherit;padding:10px;border-radius:10px;border:1px solid #ddd;width:100%;margin:6px 0 10px">';
+    html += '<div class="btnrow"><button class="btn" type="button" id="planSave">احسب الخطة</button></div>';
+    html += '<div class="btnrow"><a class="btn ghost" href="#/">رجوع</a></div></div>';
+    view.innerHTML = html;
+    var sv = document.getElementById('planSave');
+    if (sv) sv.addEventListener('click', function () {
+      var v = document.getElementById('planDate').value;
+      if (!v) return;
+      planSet(v);
+      renderPlan();
+    });
+    return;
+  }
+  var p = planGet();
+  var d = new Date(p.date + 'T00:00:00');
+  html += '<div class="card"><div class="qhead"><span class="chip gold">الامتحان ' + ar(d.getDate()) + '/' + ar(d.getMonth() + 1) + '</span></div>';
+  var bits = [];
+  bits.push(daysWord(st.daysLeft));
+  bits.push(st.remaining.length === 1 ? 'باقي درس واحد' : 'باقي ' + ar(st.remaining.length) + ' درس');
+  bits.push(doneWord(st.doneCount, st.all.length));
+  html += '<div class="meta">' + metaLine(bits) + '</div>';
+  html += '<p class="note">' + (st.behind > 0
+    ? 'متأخر بحوالي ' + ar(st.behind) + ' درس عن الخطة. الباقي اتوزّع من جديد على الأيام اللي فاضلة.'
+    : 'ماشي في الخطة.') + '</p></div>';
+
+  if (!st.remaining.length) {
+    html += '<div class="card"><div class="empty"><div class="big">خلصت كل الدروس</div>مفيش حاجة فاضلة قبل الامتحان. راجع من صندوق الأخطاء أو اعمل امتحان بالوقت.</div></div>';
+  } else {
+    var t = st.today[0];
+    html += '<div class="card"><h2 class="section" style="margin-top:0">النهارده</h2>';
+    html += '<p class="qtext" dir="auto">النهارده: ' + esc(t.sub.name) + ' — ' + esc(t.lesson.title) + '</p>';
+    if (st.today.length > 1) {
+      html += '<p class="note">وكمان النهارده (' + ar(st.today.length - 1) + '):</p><ul class="review">';
+      st.today.slice(1).forEach(function (x) {
+        html += '<li><span dir="auto">' + esc(x.sub.name) + ' — ' + esc(x.lesson.title) + '</span></li>';
+      });
+      html += '</ul>';
+    }
+    html += '<div class="btnrow"><a class="btn" href="#/s/' + esc(t.sub.id) + '/l/' + esc(t.lesson.id) + '">افتح الدرس</a></div>';
+    html += '<p class="note">فاضل ' + ar(st.remaining.length) + ' درس على الامتحان.</p></div>';
+
+    html += '<div class="card"><h2 class="section" style="margin-top:0">بعد كده</h2><ul class="review">';
+    var upto = Math.min(st.remaining.length, st.perDay * 4);
+    st.remaining.slice(st.perDay, upto).forEach(function (x) {
+      html += '<li><span dir="auto">' + esc(x.sub.name) + ' — ' + esc(x.lesson.title) + '</span></li>';
+    });
+    if (st.remaining.length > upto) html += '<li><span class="src">وبعدهم ' + ar(st.remaining.length - upto) + ' درس كمان</span></li>';
+    html += '</ul></div>';
+  }
+  html += '<div class="card"><div class="btnrow"><button class="btn ghost" type="button" id="planReset">غيّر التاريخ أو امسح الخطة</button></div></div>';
+  view.innerHTML = html;
+  var rs = document.getElementById('planReset');
+  if (rs) rs.addEventListener('click', function () { planClear(); renderPlan(); });
 }
 
 /* ---------- install + offline ---------- */
