@@ -1975,6 +1975,8 @@ function renderIdeas(sid, secId, skillId) {
   if (sid && !sub) { go('#/ideas'); return; }
   var skills = sub ? ideaSkills(sub) : [];
   var useSkills = skills.length > 1;
+  var secDriven = !!(sub && sub.id === 'arabic' && sectionsOf(sub).length);
+  var showSkills = useSkills && !(secDriven && !skillId);
   var years = sub ? ideaYears(sub) : [];
   var items = sid ? ideasOf(sub).map(function (r) { return { sub: sub, rule: r }; }) : allIdeas();
   items = items.filter(function (it) {
@@ -1992,7 +1994,16 @@ function renderIdeas(sid, secId, skillId) {
   if (skillId) {
     items = items.filter(function (it) { return it.rule.skill === skillId; });
   }
-  if (useSkills) {
+  if (secDriven && !showSkills) {
+    var secOrder = {};
+    sectionsOf(sub).forEach(function (x, i) { secOrder[x.id] = i; });
+    items = items.map(function (it, i) { return { it: it, i: i }; }).sort(function (a, b) {
+      var x = secOrder[ideaSectionId(sub, a.it.rule)], y = secOrder[ideaSectionId(sub, b.it.rule)];
+      x = (x === undefined ? 99 : x); y = (y === undefined ? 99 : y);
+      if (x !== y) return x - y;
+      return a.i - b.i;
+    }).map(function (x) { return x.it; });
+  } else if (useSkills) {
     var skOrder = {};
     skills.forEach(function (sk, i) { skOrder[sk] = i; });
     items = items.map(function (it, i) { return { it: it, i: i }; }).sort(function (a, b) {
@@ -2028,7 +2039,7 @@ function renderIdeas(sid, secId, skillId) {
       html += '<a class="chip' + (s.id === sid && !secId ? ' on' : '') + '" href="#/ideas/' + esc(s.id) + '">' + esc(s.name) + '</a>';
     });
     html += '</div>';
-    if (useSkills) {
+    if (showSkills) {
       html += '<div class="filters"><a class="chip' + (!skillId ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '">كل المهارات</a>';
       skills.forEach(function (sk) {
         var n = ideasOf(sub).filter(function (r) { return r.skill === sk; }).length;
@@ -2071,11 +2082,21 @@ function renderIdeas(sid, secId, skillId) {
   }
   var lastGroup = null, lastUnit = null;
   items.forEach(function (it) {
-    var g = sid ? (useSkills && it.rule.skill ? skillLabel(it.rule.skill) : (it.rule.sec || '')) : it.sub.name;
+    var g, gN = 0;
+    if (!sid) {
+      g = it.sub.name;
+    } else if (showSkills && it.rule.skill) {
+      g = skillLabel(it.rule.skill);
+      gN = ideasOf(sub).filter(function (r) { return r.skill === it.rule.skill; }).length;
+    } else if (sectionsOf(sub).length) {
+      var sId = ideaSectionId(sub, it.rule);
+      var sObj = sId ? sectionById(sub, sId) : null;
+      g = sObj ? sectionTitle(sObj) : 'مش مقسم';
+      gN = sId ? yearItems.filter(function (x) { return ideaSectionId(sub, x.rule) === sId; }).length : 0;
+    } else {
+      g = it.rule.sec || '';
+    }
     if (g !== lastGroup) {
-      var gN = sid && useSkills && it.rule.skill
-        ? ideasOf(sub).filter(function (r) { return r.skill === it.rule.skill; }).length
-        : 0;
       html += '<h2 class="section">' + esc(g || it.sub.name) + (gN ? ' <span class="cnt">(' + ar(gN) + ')</span>' : '') + '</h2>';
       lastGroup = g;
       lastUnit = null;
