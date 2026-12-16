@@ -376,7 +376,11 @@ function cumCardHtml(sub, scope, base, isSubject) {
                : 'تدريب تراكمي — أسئلة من كل دروس ' + esc(sectionTitle(scope) || 'القسم')) + '</h2>';
   var pool = scopePool(sub, scope);
   if (!pool.length) {
-    return head + '<p class="note">مفيش دروس مختارة للتدريب التراكمي في ' + label + ' ده. اختار الدروس اللي عايز تراجعها.</p>' +
+    var selNow = pickedIds(sub.id, scope.id);
+    var emptyMsg = (selNow && selNow.length)
+      ? 'الدروس اللي اخترتها للتدريب التراكمي مش في السنة اللي معروضة دلوقتي. غيّر فلتر السنة أو اختار دروس من السنة دي.'
+      : 'مفيش دروس مختارة للتدريب التراكمي في ' + label + ' ده. اختار الدروس اللي عايز تراجعها.';
+    return head + '<p class="note">' + emptyMsg + '</p>' +
       '<div class="btnrow"><a class="btn" href="' + base + '/pick">اختار الدروس</a></div></div>';
   }
   var recA = sectionRec(sub.id, scope.id).attempt;
