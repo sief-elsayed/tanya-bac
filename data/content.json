@@ -18088,7 +18088,10 @@
          "answer": 0,
          "explain": "Curated means carefully selected and arranged, which matches an account that shows only chosen highlights.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "curated معناها مختار ومرتب بعناية، والحساب اللي بيوري أفضل اللحظات بس هو حساب منمّق.",
+         "lesson_id": "e1"
         },
         {
          "q": "Hind begins to judge her ordinary school day against influencers' holiday photographs. This is an example of ............",
@@ -18101,7 +18104,10 @@
          "answer": 1,
          "explain": "Comparing your own ordinary life with the selected best moments of others is social comparison.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "إنك تقارن يومك العادي بأحسن لحظات الآخرين دي اسمها المقارنة الاجتماعية.",
+         "lesson_id": "e1"
         },
         {
          "q": "Which sentence is the most neutral?",
@@ -18114,7 +18120,10 @@
          "answer": 2,
          "explain": "The neutral sentence uses a hedge (may) and a limited quantity (some) instead of absolutes.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الجملة المحايدة بتستخدم تخفيف (may) وكمية محدودة (some) بدل الكلمات المطلقة.",
+         "lesson_id": "e1"
         },
         {
          "q": "Which persuasive technique is used in \"Can any teenager realistically maintain this routine every day?\"",
@@ -18127,7 +18136,10 @@
          "answer": 3,
          "explain": "The sentence is a question asked for effect rather than for an answer, which is a rhetorical question.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الجملة سؤال بيتسأل للتأثير مش لإجابة، وده السؤال البلاغي.",
+         "lesson_id": "e1"
         },
         {
          "q": "An account that shows only selected achievements and removes ordinary moments is best called:",
@@ -18140,7 +18152,10 @@
          "answer": 0,
          "explain": "The lesson defines a curated account as one built from carefully selected material.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيعرّف الحساب المنمّق إنه مبني على مادة مختارة بعناية.",
+         "lesson_id": "e1"
         },
         {
          "q": "Judging your ordinary day against an influencer's best moments is:",
@@ -18153,7 +18168,10 @@
          "answer": 1,
          "explain": "The lesson names this habit social comparison.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيسمّي العادة دي المقارنة الاجتماعية.",
+         "lesson_id": "e1"
         },
         {
          "q": "Which sentence uses neutral, hedged language?",
@@ -18166,7 +18184,10 @@
          "answer": 2,
          "explain": "Neutral language avoids absolutes (always, only, everyone) and uses hedges such as may and some.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "اللغة المحايدة بتتجنب المطلق (always، only، everyone) وبتستخدم تخفيف زي may وsome.",
+         "lesson_id": "e1"
         },
         {
          "q": "A question asked for effect rather than for an answer is a:",
@@ -18179,7 +18200,10 @@
          "answer": 3,
          "explain": "The lesson defines the rhetorical question as a persuasive technique.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "السؤال البلاغي أداة إقناع معرّفة في الدرس، وبيتسأل للتأثير مش للإجابة.",
+         "lesson_id": "e1"
         },
         {
          "q": "Which of these is a persuasive technique named in the unit?",
@@ -18192,7 +18216,10 @@
          "answer": 0,
          "explain": "The unit lists intensifiers and absolute words among persuasive techniques.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الوحدة بتعدّد أدوات التوكيد والكلمات المطلقة ضمن أدوات الإقناع.",
+         "lesson_id": "e1"
         },
         {
          "q": "The word «always» in a claim usually signals:",
@@ -18205,10 +18232,23 @@
          "answer": 1,
          "explain": "Absolutes such as always and everyone are the opposite of hedged, neutral wording.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "always كلمة مطلقة، وهي عكس الأسلوب المحايد المتحوّط.",
+         "lesson_id": "e1"
         }
        ],
-       "page": 2
+       "page": 2,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس بيتكلم عن إزاي السوشيال ميديا بتشكّل صورة الإنسان عن نفسه: الحساب المنمّق بيوري أفضل اللحظات بس، والمقارنة بين يومك العادي وأحسن لحظات الآخرين بتضرّ بالإحساس بالذات. الدرس كمان بيعرّف اللغة المحايدة (may، some) وضدها الكلمات المطلقة، والسؤال البلاغي كأداة إقناع.",
+       "ideas_ar": [
+        "الحساب المنمّق (curated) بيوري لحظات مختارة بس وبيشيل اليوم العادي.",
+        "مقارنة يومك العادي بأحسن لحظات المؤثرين اسمها المقارنة الاجتماعية (social comparison).",
+        "اللغة المحايدة بتتجنب الكلمات المطلقة (always، only، everyone) وبتستخدم تخفيف زي may وsome.",
+        "السؤال البلاغي سؤال بيتسأل للتأثير مش لإجابة.",
+        "من أدوات الإقناع في الوحدة: أدوات التوكيد والكلمات المطلقة."
+       ]
       },
       {
        "id": "e2",
@@ -18232,7 +18272,10 @@
          "answer": 2,
          "explain": "A sedentary routine is one with very little physical movement, and exercise counters its effects.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الروتين قليل الحركة اسمه sedentary، والتمرين المنتظم بيعاكس تأثيره.",
+         "lesson_id": "e2"
         },
         {
          "q": "Mindful consumption includes being aware of ............",
@@ -18245,7 +18288,10 @@
          "answer": 3,
          "explain": "Mindful consumption covers everything we take in, not food alone.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الاستهلاك الواعي بيشمل كل اللي بناخده: الأكل والمحتوى والمنتجات والمعلومات، مش الأكل بس.",
+         "lesson_id": "e2"
         },
         {
          "q": "Maintaining physical health and mental balance is essential for achieving overall well-being. Based on the context, what does \"well-being\" mean?",
@@ -18258,7 +18304,10 @@
          "answer": 0,
          "explain": "Well-being is a state of being healthy, comfortable and happy.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الرفاهية (well-being) حالة إنك تكون صحيح ومرتاح وسعيد.",
+         "lesson_id": "e2"
         },
         {
          "q": "A routine with very little movement is described as:",
@@ -18271,7 +18320,10 @@
          "answer": 1,
          "explain": "The lesson defines a sedentary routine as one involving very little movement.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيعرّف الروتين قليل الحركة إنه sedentary.",
+         "lesson_id": "e2"
         },
         {
          "q": "Mindful consumption means:",
@@ -18284,7 +18336,10 @@
          "answer": 2,
          "explain": "The lesson defines it as awareness of what we consume.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الاستهلاك الواعي معناه الوعي بالأكل والمحتوى والمنتجات والمعلومات اللي بتاخدها.",
+         "lesson_id": "e2"
         },
         {
          "q": "Well-being means:",
@@ -18297,7 +18352,10 @@
          "answer": 3,
          "explain": "That is the definition given in the lesson.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "ده التعريف اللي في الدرس للرفاهية: صحة وراحة وسعادة.",
+         "lesson_id": "e2"
         },
         {
          "q": "«Students who sit for hours» — «who sit for hours» is:",
@@ -18310,7 +18368,10 @@
          "answer": 0,
          "explain": "A relative clause begins with a relative pronoun such as who and describes the noun.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "«who sit for hours» جملة وصل بتبدأ بضمير وصل who وبتوصف الاسم.",
+         "lesson_id": "e2"
         },
         {
          "q": "«Working late, she forgot her meal» — «Working late» is:",
@@ -18323,7 +18384,10 @@
          "answer": 1,
          "explain": "A participle clause uses an -ing form to describe the subject.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "«Working late» عبارة وصفية بالفعل بـ ing بتوصف الفاعل، وده participle clause.",
+         "lesson_id": "e2"
         },
         {
          "q": "The lesson's grammar focus is:",
@@ -18336,7 +18400,10 @@
          "answer": 2,
          "explain": "The lesson practises these two clause types for describing habits and people.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيتمرّن على جمل الوصل وجمل المشاركة لوصف العادات والناس.",
+         "lesson_id": "e2"
         },
         {
          "q": "Which habit does the lesson recommend to counter a sedentary routine?",
@@ -18349,10 +18416,22 @@
          "answer": 3,
          "explain": "The lesson states that regular exercise is recommended to counter a sedentary routine.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيقول إن التمرين المنتظم هو اللي بيعاكس الروتين قليل الحركة.",
+         "lesson_id": "e2"
         }
        ],
-       "page": 3
+       "page": 3,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس بيتكلم عن أنماط الحياة الحديثة: الروتين قليل الحركة، والاستهلاك الواعي، ومعنى الصحة والرفاهية. وفيه قواعد الجمل الوصلية وجمل المشاركة اللي بتوصف العادات والناس.",
+       "ideas_ar": [
+        "الروتين اللي فيه حركة قليلة اسمه sedentary، والتمرين المنتظم هو المطلوب.",
+        "الاستهلاك الواعي معناه إنك تكون مدرك للأكل والمحتوى والمنتجات والمعلومات اللي بتاخدها.",
+        "الرفاهية (well-being) حالة إنك تكون صحيح ومرتاح وسعيد.",
+        "قواعد الدرس: الجمل الوصلية (relative clauses) وجمل المشاركة (participle clauses) لوصف العادات والناس."
+       ]
       },
       {
        "id": "e3",
@@ -18377,7 +18456,10 @@
          "answer": 0,
          "explain": "Believing that your own actions can produce results is self-efficacy.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الإيمان إن أفعالك هي اللي بتحقق النتايج دي الثقة بالقدرة (self-efficacy).",
+         "lesson_id": "e3"
         },
         {
          "q": "Which situation is a structural barrier?",
@@ -18390,7 +18472,10 @@
          "answer": 1,
          "explain": "A structural barrier is an obstacle in the environment, not a personal choice or preference.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "العائق البنيوي عقبة في البيئة زي حي من غير رصيف آمن أو مرافق غالية، مش اختيار شخصي.",
+         "lesson_id": "e3"
         },
         {
          "q": "Which example is a nudge?",
@@ -18403,7 +18488,10 @@
          "answer": 2,
          "explain": "A nudge encourages a better choice without removing freedom, unlike a ban or a punishment.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدفعة اللطيفة بتشجع اختيار أحسن من غير ما تسلب الحرية، وده اللي بيحصل مع محطات المية المجانية.",
+         "lesson_id": "e3"
         },
         {
          "q": "Agency means:",
@@ -18416,7 +18504,10 @@
          "answer": 3,
          "explain": "The lesson defines agency as the ability to decide and act.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "قدرة القرار (agency) هي قدرتك إنك تقرر وتتصرف بنفسك.",
+         "lesson_id": "e3"
         },
         {
          "q": "Self-efficacy is:",
@@ -18429,7 +18520,10 @@
          "answer": 0,
          "explain": "Self-efficacy is confidence in one's own ability, as the lesson defines it.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الثقة بالقدرة هي ثقتك في قدرتك على النجاح وتحقيق أهدافك.",
+         "lesson_id": "e3"
         },
         {
          "q": "Unsafe neighbourhoods and expensive facilities are examples of:",
@@ -18442,7 +18536,10 @@
          "answer": 1,
          "explain": "The lesson defines structural barriers as obstacles in the environment.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الحي غير الآمن والمرافق الغالية أمثلة على عوائق بيئية، يعني عوائق بنيوية.",
+         "lesson_id": "e3"
         },
         {
          "q": "A nudge is:",
@@ -18455,7 +18552,10 @@
          "answer": 2,
          "explain": "A nudge keeps freedom intact while encouraging a better choice.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدفعة اللطيفة بتشجع اختيار أحسن وبتسيب الحرية زي ما هي.",
+         "lesson_id": "e3"
         },
         {
          "q": "Resilience means:",
@@ -18468,7 +18568,10 @@
          "answer": 3,
          "explain": "The lesson defines resilience as recovery and adaptation after difficulty.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المرونة هي القدرة على التعافي والتكيّف بعد الصعوبات.",
+         "lesson_id": "e3"
         },
         {
          "q": "«Whose Responsibility Is It?» points mainly at the balance between:",
@@ -18481,7 +18584,10 @@
          "answer": 0,
          "explain": "The lesson weighs personal agency against structural barriers.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيوازن بين قدرة الفرد على القرار وبين العوائق اللي في البيئة.",
+         "lesson_id": "e3"
         },
         {
          "q": "«A gentle push that encourages better choices without removing freedom» defines:",
@@ -18494,10 +18600,23 @@
          "answer": 1,
          "explain": "That is the lesson's definition of a nudge.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "ده تعريف الدرس للدفعة اللطيفة (nudge).",
+         "lesson_id": "e3"
         }
        ],
-       "page": 7
+       "page": 7,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس بيسأل: المسؤولية مسؤولية مين؟ وبيعرض الفرق بين قدرة الإنسان على القرار وإمكانياته، وبين العوائق اللي في البيئة حواليه. وفيه كلمات مفتاحية زي agency وself-efficacy وresilience.",
+       "ideas_ar": [
+        "الـagency هي قدرة الإنسان إنه ياخد قراره ويتصرف بنفسه.",
+        "الـself-efficacy هي ثقته في قدرته على النجاح وتحقيق أهدافه.",
+        "العوائق البنيوية (structural barriers) عقبات في البيئة زي حي غير آمن أو مرافق غالية.",
+        "الـnudge دفعة لطيفة بتشجع على اختيار أحسن من غير ما تسلب الحرية.",
+        "المرونة (resilience) القدرة على التعافي والتكيّف بعد الصعوبات."
+       ]
       },
       {
        "id": "e4",
@@ -18522,7 +18641,10 @@
          "answer": 2,
          "explain": "A small or unrepresentative sample makes the results unreliable, so the claim is weaker.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "reading",
+         "explain_ar": "العينة الصغيرة أو غير الممثلة بتخلي النتايج غير موثوقة، فالادعاء بيضعف.",
+         "lesson_id": "e4"
         },
         {
          "q": "Why might access to counselling affect mental health outcomes?",
@@ -18535,7 +18657,10 @@
          "answer": 3,
          "explain": "What matters is a realistic opportunity to get help when a problem appears.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "reading",
+         "explain_ar": "المهم هو إن الطالب يلاقي فرصة حقيقية إنه يطلب مساعدة لما تظهر مشكلة.",
+         "lesson_id": "e4"
         },
         {
          "q": "A sedentary lifestyle with little physical movement can harm health. The word \"sedentary\" means \"............\".",
@@ -18548,7 +18673,10 @@
          "answer": 0,
          "explain": "Sedentary means involving little physical activity, that is, inactive.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "reading",
+         "explain_ar": "sedentary معناها حركة قليلة جدًّا، يعني غير نشط.",
+         "lesson_id": "e4"
         },
         {
          "q": "A claim based on a school survey is weakened most by:",
@@ -18561,7 +18689,10 @@
          "answer": 1,
          "explain": "The lesson asks which factor weakens such a claim, and the answer is the sample.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "reading",
+         "explain_ar": "العامل اللي بيضعّف ادعاء مبني على استبيان مدرسي هو حجم العينة أو عدم تمثيلها.",
+         "lesson_id": "e4"
         },
         {
          "q": "Access to counselling matters because students need:",
@@ -18574,7 +18705,10 @@
          "answer": 2,
          "explain": "The lesson stresses that access means a realistic chance to seek help.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "reading",
+         "explain_ar": "الوصول للإرشاد معناه فرصة واقعية إن الطالب يطلب مساعدة.",
+         "lesson_id": "e4"
         },
         {
          "q": "«Sedentary» means:",
@@ -18587,7 +18721,10 @@
          "answer": 3,
          "explain": "Sedentary describes a lifestyle with little movement.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "reading",
+         "explain_ar": "sedentary بتوصف نمط حياة فيه حركة قليلة.",
+         "lesson_id": "e4"
         },
         {
          "q": "A nutritionist is:",
@@ -18600,7 +18737,10 @@
          "answer": 0,
          "explain": "The lesson defines a nutritionist as an expert in diet and nutrition.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "reading",
+         "explain_ar": "أخصائي التغذية خبير صحة بيدي نصائح في الأكل والتغذية.",
+         "lesson_id": "e4"
         },
         {
          "q": "«Students should talk to someone.» The modal «should» expresses:",
@@ -18613,7 +18753,10 @@
          "answer": 1,
          "explain": "Should is used for advice and recommendation, as the lesson practises.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "reading",
+         "explain_ar": "should بتستخدم للنصيحة والتوصية.",
+         "lesson_id": "e4"
         },
         {
          "q": "«It might help to speak to a counsellor.» The modal «might» expresses:",
@@ -18626,7 +18769,10 @@
          "answer": 2,
          "explain": "Might signals possibility, not obligation.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "reading",
+         "explain_ar": "might بتوري احتمال، مش إلزام.",
+         "lesson_id": "e4"
         },
         {
          "q": "Which claim is the strongest because of its evidence?",
@@ -18639,10 +18785,23 @@
          "answer": 3,
          "explain": "A large, clearly described sample supports a claim; small or unrepresentative samples weaken it.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "reading",
+         "explain_ar": "العينة الكبيرة الموصوفة بوضوح بتدعم الادعاء، والصغيرة أو غير الممثلة بتضعفه.",
+         "lesson_id": "e4"
         }
        ],
-       "page": 8
+       "page": 8,
+       "skill": "reading",
+       "skill_ar": "قراءة",
+       "summary_ar": "الدرس عن الصحة النفسية: إزاي دراسة صغيرة أو غير ممثلة بتضعّف أي ادعاء، وليه الوصول للإرشاد النفسي مهم، وكلمات زي sedentary وnutritionist، وأفعال الكيفية للاحتمال والتوصية.",
+       "ideas_ar": [
+        "العينة الصغيرة أو غير الممثلة بتضعّف أي ادعاء مبني على استبيان مدرسي.",
+        "الوصول للإرشاد مهم لأن الطالب محتاج فرصة حقيقية إنه يطلب مساعدة.",
+        "sedentary معناها غير نشط: نمط حياة فيه حركة قليلة.",
+        "nutritionist خبير صحة بيدي نصائح في التغذية.",
+        "الدرس بيتمرّن على أفعال الكيفية للاحتمال والتوصية (may، might، should)."
+       ]
       },
       {
        "id": "e5",
@@ -18667,7 +18826,10 @@
          "answer": 0,
          "explain": "Boundaries are limits a person sets on an activity, here screen time.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الحدود هي قواعد الشخص لنفسه في استخدام حاجة، وهنا وقت الشاشة.",
+         "lesson_id": "e5"
         },
         {
          "q": "A game that creates a very strong need to continue playing may be described as ............",
@@ -18680,7 +18842,10 @@
          "answer": 1,
          "explain": "Addictive describes something that creates a strong need to keep doing it.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "اللعبة اللي بتخلق حاجة قوية جدًّا للاستمرار اسمها addictive.",
+         "lesson_id": "e5"
         },
         {
          "q": "Which sentence is the most neutral?",
@@ -18693,7 +18858,10 @@
          "answer": 2,
          "explain": "The neutral sentence uses may and a limited subject instead of absolute claims.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الجملة المحايدة بتستخدم may وفاعل محدود بدل التأكيد المطلق.",
+         "lesson_id": "e5"
         },
         {
          "q": "Setting screen-time boundaries means:",
@@ -18706,7 +18874,10 @@
          "answer": 3,
          "explain": "The lesson defines boundaries as agreed rules for when and where screens are used.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "تحديد حدود وقت الشاشة معناه قواعد متفق عليها زي من غير موبايل وقت الأكل.",
+         "lesson_id": "e5"
         },
         {
          "q": "A game that creates a very strong need to keep playing is:",
@@ -18719,7 +18890,10 @@
          "answer": 0,
          "explain": "The lesson defines addictive in exactly these terms.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيعرّف addictive بنفس التعبير ده.",
+         "lesson_id": "e5"
         },
         {
          "q": "Which sentence is neutral and hedged?",
@@ -18732,7 +18906,10 @@
          "answer": 1,
          "explain": "Neutral wording uses hedges (may) and limited quantity (some) rather than absolutes.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الصياغة المحايدة بتستخدم تخفيف (may) وكمية محدودة (some) بدل المطلق.",
+         "lesson_id": "e5"
         },
         {
          "q": "Mindful means:",
@@ -18745,7 +18922,10 @@
          "answer": 2,
          "explain": "The lesson defines mindful as attentive and aware.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "mindful معناها منتبه وواعي باللي بتعمله.",
+         "lesson_id": "e5"
         },
         {
          "q": "A rhetorical question is asked:",
@@ -18758,7 +18938,10 @@
          "answer": 3,
          "explain": "The lesson defines it as a persuasive device rather than a real question.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "السؤال البلاغي بيتسأل للتأثير مش لإجابة.",
+         "lesson_id": "e5"
         },
         {
          "q": "Leisure time in the unit is discussed mainly in relation to:",
@@ -18771,7 +18954,10 @@
          "answer": 0,
          "explain": "The unit's leisure lessons examine habits, screens and well-being.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "دروس وقت الفراغ بتتكلم عن إزاي بيتقضى وإزاي الشاشات بتشكله.",
+         "lesson_id": "e5"
         },
         {
          "q": "Which is a screen-time boundary?",
@@ -18784,10 +18970,23 @@
          "answer": 1,
          "explain": "The lesson gives no phone during meals as an example of a boundary.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيدي «من غير موبايل وقت الأكل» كمثال على حد من حدود وقت الشاشة.",
+         "lesson_id": "e5"
         }
        ],
-       "page": 16
+       "page": 16,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن وقت الفراغ: إزاي تحدد حدود لوقت الشاشة، وإيه معنى إن لعبة تكون addictive، وإزاي تكتب جملة محايدة مش مطلقة. وفيه السؤال البلاغي ومعنى mindful.",
+       "ideas_ar": [
+        "تحديد حدود وقت الشاشة معناه قواعد زي من غير موبايل وقت الأكل.",
+        "اللعبة اللي بتخلق حاجة قوية جدًّا للاستمرار اسمها addictive.",
+        "الجملة المحايدة بتستخدم تخفيف (may) وكمية محدودة (some) بدل المطلق (always، everyone).",
+        "السؤال البلاغي بيتسأل للتأثير مش للإجابة.",
+        "mindful معناها منتبه وواعي باللي بيعمله."
+       ]
       },
       {
        "id": "e6",
@@ -18817,7 +19016,10 @@
          "answer": 2,
          "explain": "Absorbed means fully engaged, giving all your attention to the activity.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "absorbed معناها مندمج تمامًا، يعني بيدي كل انتباهه للشطرنج.",
+         "lesson_id": "e6"
         },
         {
          "q": "A practice session held before a public performance is called a ............",
@@ -18830,7 +19032,10 @@
          "answer": 3,
          "explain": "A rehearsal is the practice held before a public performance.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "البروفة (rehearsal) تدريب بيتعمل قبل عرض علني.",
+         "lesson_id": "e6"
         },
         {
          "q": "The restaurant is known for its authentic Egyptian dishes, prepared from recipes that have been used by the same family for generations. Which meaning best matches \"authentic\" as used here?",
@@ -18843,7 +19048,10 @@
          "answer": 0,
          "explain": "Authentic here means genuine and faithful to its original source, which fits recipes kept in one family.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "authentic هنا معناها أصلي وصادق ومطابق لأصله، وده يناسب وصف الأكل المطبوخ من وصفات قديمة.",
+         "lesson_id": "e6"
         },
         {
          "q": "Being completely absorbed in an activity means:",
@@ -18856,7 +19064,10 @@
          "answer": 1,
          "explain": "The lesson defines absorption as giving full attention.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيعرّف الاندماج إنه إدّاء كل الانتباه للنشاط.",
+         "lesson_id": "e6"
         },
         {
          "q": "A rehearsal is:",
@@ -18869,7 +19080,10 @@
          "answer": 2,
          "explain": "The lesson defines a rehearsal as practice before performance.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "البروفة تدريب قبل العرض، زي ما الدرس بيقول.",
+         "lesson_id": "e6"
         },
         {
          "q": "Authentic means:",
@@ -18882,7 +19096,10 @@
          "answer": 3,
          "explain": "Authentic means genuine, as the lesson states.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "authentic معناها أصلي وحقيقي ومطابق لأصله.",
+         "lesson_id": "e6"
         },
         {
          "q": "Cognitive flexibility is:",
@@ -18895,7 +19112,10 @@
          "answer": 0,
          "explain": "The lesson defines it as adjusting thinking when circumstances change.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المرونة الذهنية هي القدرة على تعديل الأفكار والأساليب لما الظروف تتغير.",
+         "lesson_id": "e6"
         },
         {
          "q": "«enjoy creating» — the verb «creating» is a:",
@@ -18908,7 +19128,10 @@
          "answer": 1,
          "explain": "The lesson practises verbs followed by gerunds, as in enjoy creating.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الفعل بعد enjoy بيبقى مصدر بـ ing، وده اسمه gerund.",
+         "lesson_id": "e6"
         },
         {
          "q": "«flow» in the lesson on leisure means:",
@@ -18921,7 +19144,10 @@
          "answer": 2,
          "explain": "Flow is the state of deep absorption described in the unit.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "flow هي حالة الاندماج العميق اللي بتفقد فيها الإحساس بالوقت.",
+         "lesson_id": "e6"
         },
         {
          "q": "«She enjoys painting» — the verb after «enjoys» is:",
@@ -18934,10 +19160,23 @@
          "answer": 3,
          "explain": "The lesson practises verbs followed by gerunds, as in enjoy + -ing.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "بعد enjoy الفعل بياخد ing، يعني gerund مش to + فعل.",
+         "lesson_id": "e6"
         }
        ],
-       "page": 17
+       "page": 17,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن الفنون كوقت فراغ: معنى الاندماج الكامل في نشاط، والبروفة، والأصالة، والمرونة الذهنية. وقاعدته أفعال بعدها gerund زي enjoy creating.",
+       "ideas_ar": [
+        "الاندماج الكامل في نشاط معناه إنك تديه كل انتباهك.",
+        "البروفة (rehearsal) تدريب قبل عرض علني.",
+        "authentic معناها أصلي وصادق ومطابق لأصله.",
+        "المرونة الذهنية (cognitive flexibility) القدرة على تعديل أفكارك وأساليبك لما الظروف تتغير.",
+        "قاعدة الدرس: أفعال بعدها gerund زي enjoy creating."
+       ]
       },
       {
        "id": "e7",
@@ -18961,7 +19200,10 @@
          "answer": 0,
          "explain": "Access means having the opportunity or right to use something, not owning it.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "access معناها الفرصة أو الحق في استخدام حاجة، مش الملكية.",
+         "lesson_id": "e7"
         },
         {
          "q": "A teenager loses track of time while painting, feels challenged but capable, and wants to continue. This state is best described as ............",
@@ -18974,7 +19216,10 @@
          "answer": 1,
          "explain": "Flow is losing track of time in an activity that is challenging yet within your ability.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "اللي بيفقد الإحساس بالوقت في نشاط صعب لكنه قادر عليه بيبقى في حالة flow.",
+         "lesson_id": "e7"
         },
         {
          "q": "A teenager who spends most of the day sitting and does very little exercise is described as ............",
@@ -18987,7 +19232,10 @@
          "answer": 2,
          "explain": "Sitting most of the day with very little exercise is an inactive lifestyle.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "اللي بيقعد معظم اليوم وبيتحرك قليل جدًّا نمط حياته غير نشط (inactive).",
+         "lesson_id": "e7"
         },
         {
          "q": "Access in this lesson means:",
@@ -19000,7 +19248,10 @@
          "answer": 3,
          "explain": "The lesson defines access as the opportunity or right to use something.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيعرّف access إنها الفرصة أو الحق في الاستخدام.",
+         "lesson_id": "e7"
         },
         {
          "q": "Flow is the state of:",
@@ -19013,7 +19264,10 @@
          "answer": 0,
          "explain": "The lesson defines flow in exactly these terms.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "flow = فقدان الإحساس بالوقت في نشاط صعب وفي نفس الوقت في قدرتك.",
+         "lesson_id": "e7"
         },
         {
          "q": "Regular physical activity supports:",
@@ -19026,7 +19280,10 @@
          "answer": 1,
          "explain": "The lesson stresses both benefits.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "النشاط البدني المنتظم بيدعم الصحة البدنية والتوازن النفسي مع بعض.",
+         "lesson_id": "e7"
         },
         {
          "q": "From «compete» the noun is:",
@@ -19039,7 +19296,10 @@
          "answer": 2,
          "explain": "The lesson practises word formation: compete → competition, compete → competitor, with the noun of the activity being competition.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "من الفعل compete الاسم بيبقى competition.",
+         "lesson_id": "e7"
         },
         {
          "q": "«participation» is formed from:",
@@ -19052,7 +19312,10 @@
          "answer": 3,
          "explain": "The noun participation comes from the verb participate.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الاسم participation بيتكون من الفعل participate.",
+         "lesson_id": "e7"
         },
         {
          "q": "«significance» is formed from:",
@@ -19065,7 +19328,10 @@
          "answer": 0,
          "explain": "The lesson pairs significance with its adjective significant.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "significance الصفة بتاعتها significant.",
+         "lesson_id": "e7"
         },
         {
          "q": "«flow» is most likely to happen when a task is:",
@@ -19078,10 +19344,22 @@
          "answer": 1,
          "explain": "Flow arises when the challenge matches your sense of capability.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "flow بتحصل لما التحدي يكون في مستوى قدرتك.",
+         "lesson_id": "e7"
         }
        ],
-       "page": 21
+       "page": 21,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن الرياضة والنشاط البدني كوقت فراغ: معنى access وflow، وإن النشاط المنتظم بيدعم الصحة البدنية والتوازن النفسي، مع تدريب على تكوين الكلمات من نفس العائلة.",
+       "ideas_ar": [
+        "access معناها الفرصة أو الحق في استخدام حاجة.",
+        "flow هي حالة إنك تفقد الإحساس بالوقت وإنت بتعمل حاجة صعبة وحاسس إنك قادر عليها.",
+        "النشاط البدني المنتظم بيدعم الصحة البدنية والتوازن النفسي مع بعض.",
+        "الدرس بيتمرّن على تكوين الكلمات من نفس العائلة: significance، participation، compete."
+       ]
       },
       {
        "id": "e8",
@@ -19105,7 +19383,10 @@
          "answer": 2,
          "explain": "Wore on means time passed gradually, often slowly or wearily.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "wore on معناها مرّ بالتدريج، وغالبًا بتوري إن الوقت عدّى ببطء أو بتعب.",
+         "lesson_id": "e8"
         },
         {
          "q": "With each pedal stroke, Hady pushed the bicycle farther up the hill. A \"pedal stroke\" means ............",
@@ -19118,7 +19399,10 @@
          "answer": 3,
          "explain": "A stroke here is one complete push of the pedal.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "pedal stroke معناها دفعة واحدة كاملة على الدوّاسة.",
+         "lesson_id": "e8"
         },
         {
          "q": "Which feature is most appropriate in a diary entry about a difficult leisure day?",
@@ -19131,7 +19415,10 @@
          "answer": 0,
          "explain": "A diary entry records personal experience and reflection, including feelings.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "اليوميات بتسجل تجربة شخصية وتأمل في اللي حصل وفي المشاعر، فده اللي يناسبها.",
+         "lesson_id": "e8"
         },
         {
          "q": "«as the morning wore on» — «wore on» means:",
@@ -19144,7 +19431,10 @@
          "answer": 1,
          "explain": "The lesson explains that «wore on» means passed gradually.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيشرح إن «wore on» معناها مرّ بالتدريج.",
+         "lesson_id": "e8"
         },
         {
          "q": "A pedal stroke is:",
@@ -19157,7 +19447,10 @@
          "answer": 2,
          "explain": "The lesson defines a pedal stroke as one push of the pedal.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "pedal stroke = دفعة واحدة على الدوّاسة.",
+         "lesson_id": "e8"
         },
         {
          "q": "A diary entry about a difficult day suits:",
@@ -19170,7 +19463,10 @@
          "answer": 3,
          "explain": "The lesson links the diary form to personal reflection.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "اليوميات عن يوم صعب بتميل للتأمل في المشاعر والأحداث.",
+         "lesson_id": "e8"
         },
         {
          "q": "An analytical essay:",
@@ -19183,7 +19479,10 @@
          "answer": 0,
          "explain": "The lesson defines the analytical essay by its position plus support.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المقال التحليلي بيعلن موقفًا ويدعمه بأسباب وأدلة.",
+         "lesson_id": "e8"
         },
         {
          "q": "The tone of a diary entry is usually:",
@@ -19196,7 +19495,10 @@
          "answer": 1,
          "explain": "The diary suits reflection on feelings and events.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "نبرة اليوميات شخصية وتأملية.",
+         "lesson_id": "e8"
         },
         {
          "q": "«Not Exactly a Relaxing Day» suggests that the day was:",
@@ -19209,7 +19511,10 @@
          "answer": 2,
          "explain": "The title signals a day that was not restful.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "العنوان بيقول إن اليوم مكنش مريح زي المتوقع، يعني أتعب من التوقع.",
+         "lesson_id": "e8"
         },
         {
          "q": "Which form best suits a personal account of a difficult day?",
@@ -19222,10 +19527,22 @@
          "answer": 3,
          "explain": "The lesson links the diary entry to personal reflection on feelings and events.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الشكل اللي يناسب حكاية شخصية عن يوم صعب هو اليوميات.",
+         "lesson_id": "e8"
         }
        ],
-       "page": 22
+       "page": 22,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس نص عن يوم متعب: تعبير wore on بمعنى مرّ بالتدريج، ومعنى pedal stroke، وإزاي يوميات (diary entry) تناسب التأمل الشخصي، وإن المقال التحليلي بيعلن موقفًا ويدعمه بأدلة.",
+       "ideas_ar": [
+        "«as the morning wore on» معناها إن الصبح مرّ بالتدريج.",
+        "pedal stroke دفعة واحدة على دوّاسة الدراجة.",
+        "يوميات عن يوم صعب تناسب التأمل الشخصي في المشاعر والأحداث.",
+        "المقال التحليلي بيعلن موقفًا ويدعمه بأسباب وأدلة."
+       ]
       },
       {
        "id": "e9",
@@ -19249,7 +19566,10 @@
          "answer": 0,
          "explain": "A site of memory is a place that preserves collective memory and historical meaning.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "موقع الذاكرة مكان بيحفظ ذاكرة جماعية وليه معنى للمجتمع.",
+         "lesson_id": "e9"
         },
         {
          "q": "The columns in the Hypostyle Hall are massive. What is the antonym of \"massive\"?",
@@ -19262,7 +19582,10 @@
          "answer": 1,
          "explain": "Massive means very large, so its opposite is tiny.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "massive معناها ضخم جدًّا، فالعكس tiny.",
+         "lesson_id": "e9"
         },
         {
          "q": "Which sentence uses a prepositional phrase of time correctly?",
@@ -19275,7 +19598,10 @@
          "answer": 2,
          "explain": "During is used with a period of time such as an era; at and on do not fit a historical period here.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "during بتستخدم مع فترة أو عصر زي العصر الحديث، أما at وon فمش مناسبين لعصر تاريخي.",
+         "lesson_id": "e9"
         },
         {
          "q": "A site of memory is:",
@@ -19288,7 +19614,10 @@
          "answer": 3,
          "explain": "The lesson defines a site of memory by its historical significance and collective memory.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "موقع الذاكرة = مكان ليه أهمية تاريخية وذاكرة جماعية.",
+         "lesson_id": "e9"
         },
         {
          "q": "The antonym of «massive» is:",
@@ -19301,7 +19630,10 @@
          "answer": 0,
          "explain": "The lesson pairs massive with its antonym tiny.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيقابل massive بضدها tiny.",
+         "lesson_id": "e9"
         },
         {
          "q": "«in 1919» uses the preposition:",
@@ -19314,7 +19646,10 @@
          "answer": 1,
          "explain": "The lesson practises prepositional phrases of time: in with years.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "بنستخدم in مع السنوات، فبنقول in 1919.",
+         "lesson_id": "e9"
         },
         {
          "q": "«on 23 July» uses the preposition:",
@@ -19327,7 +19662,10 @@
          "answer": 2,
          "explain": "On is used with a specific day or date.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "بنستخدم on مع يوم أو تاريخ محدد زي on 23 July.",
+         "lesson_id": "e9"
         },
         {
          "q": "«during the revolution» uses the preposition:",
@@ -19340,7 +19678,10 @@
          "answer": 3,
          "explain": "During is used with a period or an event.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "بنستخدم during مع فترة أو حدث زي during the revolution.",
+         "lesson_id": "e9"
         },
         {
          "q": "Describing a historical place accurately requires:",
@@ -19353,7 +19694,10 @@
          "answer": 0,
          "explain": "The lesson asks for accurate, objective description of historical places.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الوصف الدقيق للمكان التاريخي محتاج لغة موضوعية وتفاصيل مضبوطة.",
+         "lesson_id": "e9"
         },
         {
          "q": "Which phrase correctly places an event in a year?",
@@ -19366,10 +19710,22 @@
          "answer": 1,
          "explain": "In is used with years, as the lesson practises.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "in 1952 هي الصيغة الصح لوضع حدث في سنة.",
+         "lesson_id": "e9"
         }
        ],
-       "page": 35
+       "page": 35,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن مواقع الذاكرة: المكان اللي بيحمل أهمية تاريخية وذاكرة جماعية، مع كلمات زي massive وضدها tiny، وحروف الجر الزمنية (in، on، during، for) واستخدامها الصح.",
+       "ideas_ar": [
+        "موقع الذاكرة (site of memory) مكان بيحمل أهمية تاريخية وذاكرة جماعية.",
+        "massive معناها ضخم جدًّا، وضدها tiny.",
+        "حروف الجر الزمنية: in مع السنوات، وon مع الأيام والتواريخ، وduring مع الفترة، وfor مع المدة.",
+        "الدرس بيتمرّن على وصف الأماكن التاريخية بدقة وموضوعية."
+       ]
       },
       {
        "id": "e10",
@@ -19393,7 +19749,10 @@
          "answer": 2,
          "explain": "The curator selects and presents the collection.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الـcurator هو المسؤول عن اختيار المجموعة وعرضها.",
+         "lesson_id": "e10"
         },
         {
          "q": "Objects arranged according to the order in which events happened are displayed in ............ order.",
@@ -19406,7 +19765,10 @@
          "answer": 3,
          "explain": "Chronological order follows the order in which events happened.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الترتيب الزمني (chronological) معناه ترتيب حسب حصول الأحداث.",
+         "lesson_id": "e10"
         },
         {
          "q": "Which word describes something that is available in several different languages?",
@@ -19419,7 +19781,10 @@
          "answer": 0,
          "explain": "Multilingual means available in several languages.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "multilingual معناها متاح بعدة لغات.",
+         "lesson_id": "e10"
         },
         {
          "q": "Which expression is most suitable for introducing an opposite perspective?",
@@ -19432,7 +19797,10 @@
          "answer": 1,
          "explain": "On the other hand introduces a contrasting or opposite viewpoint.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "«On the other hand» بتقدم رأيًا مخالفًا.",
+         "lesson_id": "e10"
         },
         {
          "q": "A curator is a person responsible for:",
@@ -19445,7 +19813,10 @@
          "answer": 2,
          "explain": "The lesson defines a curator by selecting and presenting a collection.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الـcurator مسؤول عن اختيار المجموعة وعرضها.",
+         "lesson_id": "e10"
         },
         {
          "q": "Objects arranged in the order events happened are displayed in:",
@@ -19458,7 +19829,10 @@
          "answer": 3,
          "explain": "Chronological order follows the sequence of events.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الأشياء المرتبة حسب حصول الأحداث معروضة بترتيب زمني.",
+         "lesson_id": "e10"
         },
         {
          "q": "«Multilingual» describes something available in:",
@@ -19471,7 +19845,10 @@
          "answer": 0,
          "explain": "The lesson defines multilingual as available in several languages.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "multilingual معناها متاح بعدة لغات.",
+         "lesson_id": "e10"
         },
         {
          "q": "«On the other hand» introduces:",
@@ -19484,7 +19861,10 @@
          "answer": 1,
          "explain": "The lesson lists it among linking phrases that mark contrast.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "«On the other hand» بتقدم رأيًا مخالفًا.",
+         "lesson_id": "e10"
         },
         {
          "q": "«In conclusion» introduces:",
@@ -19497,7 +19877,10 @@
          "answer": 2,
          "explain": "It is a concluding linker, as the lesson lists.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "«In conclusion» بتقدم نقطة الخاتمة.",
+         "lesson_id": "e10"
         },
         {
          "q": "A museum acting as a storyteller suggests that it:",
@@ -19510,10 +19893,22 @@
          "answer": 3,
          "explain": "The lesson's title points to the museum's role in shaping understanding of the past.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المتحف كراوي حكاية معناه إنه بيشكّل فهم الزائر للماضي.",
+         "lesson_id": "e10"
         }
        ],
-       "page": 36
+       "page": 36,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن المتحف كراوي حكاية: مين الـcurator، ومعنى الترتيب الزمني، والـmultilingual، وروابط زي on the other hand وin conclusion.",
+       "ideas_ar": [
+        "الـcurator هو المسؤول عن اختيار المجموعة وعرضها.",
+        "الأشياء المرتبة بترتيب حدوث الأحداث اسمها ترتيب زمني (chronological order).",
+        "multilingual معناها متاح بعدة لغات.",
+        "«on the other hand» بتقدم رأيًا مخالفًا، و«in my opinion» و«in conclusion» و«for example» لكل واحدة وظيفتها."
+       ]
       },
       {
        "id": "e11",
@@ -19542,7 +19937,10 @@
          "answer": 0,
          "explain": "A viral claim spreads quickly online, often before verification.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الادعاء الفيروسي بينتشر بسرعة على الإنترنت وغالبًا قبل التحقق منه.",
+         "lesson_id": "e11"
         },
         {
          "q": "The new exhibition was a significant addition to the museum. What does \"significant\" mean here?",
@@ -19555,7 +19953,10 @@
          "answer": 1,
          "explain": "Significant means important enough to be noticed.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "significant معناها مهم أو كبير بما يكفي إنه يتلاحظ.",
+         "lesson_id": "e11"
         },
         {
          "q": "The word \"trivial\" in \"The dispute was a trivial matter\" means ............",
@@ -19568,7 +19969,10 @@
          "answer": 2,
          "explain": "Trivial means of little importance, that is, not serious.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "trivial معناها مش خطير ومش مهم، فالخلاف كان تافه.",
+         "lesson_id": "e11"
         },
         {
          "q": "A viral claim is a statement that:",
@@ -19581,7 +19985,10 @@
          "answer": 3,
          "explain": "The lesson defines a viral claim by its speed of spread before verification.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الادعاء الفيروسي بينتشر بسرعة قبل التحقق منه.",
+         "lesson_id": "e11"
         },
         {
          "q": "«Significant» is closest in meaning to:",
@@ -19594,7 +20001,10 @@
          "answer": 0,
          "explain": "The lesson pairs significant with great or important.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "significant معناها كبير أو مهم بما يكفي إنه يتلاحظ.",
+         "lesson_id": "e11"
         },
         {
          "q": "The opposite of «significant» in this lesson is:",
@@ -19607,7 +20017,10 @@
          "answer": 1,
          "explain": "Trivial means not serious or important, so it is the opposite of significant.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "عكس significant في الدرس هو trivial.",
+         "lesson_id": "e11"
         },
         {
          "q": "A claim is a statement that something is true and:",
@@ -19620,7 +20033,10 @@
          "answer": 2,
          "explain": "The lesson defines a claim as a statement that still needs evidence.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الادعاء كلام بيقول إن حاجة صح ولسه محتاج دليل.",
+         "lesson_id": "e11"
         },
         {
          "q": "Before sharing a viral claim, the responsible step is to:",
@@ -19633,7 +20049,10 @@
          "answer": 3,
          "explain": "Verification is the point of the lesson: speed of spread is not evidence.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "قبل نشر ادعاء فيروسي لازم تتحقق منه من مصدر موثوق.",
+         "lesson_id": "e11"
         },
         {
          "q": "«often before being verified» tells us that viral claims:",
@@ -19646,7 +20065,10 @@
          "answer": 0,
          "explain": "The phrase describes the order: spread first, verification later or never.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "«before being verified» بتقول إن الانتشار بيحصل الأول والتحقق بعدين، لو حصل.",
+         "lesson_id": "e11"
         },
         {
          "q": "Which pair are opposites in the lesson?",
@@ -19659,10 +20081,22 @@
          "answer": 1,
          "explain": "The lesson sets significant against trivial.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيقابل significant بـ trivial كأضداد.",
+         "lesson_id": "e11"
         }
        ],
-       "page": 40
+       "page": 40,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن الادعاءات الفيروسية: الخبر اللي بينتشر بسرعة قبل التحقق منه، والفرق بين significant وtrivial، ومعنى claim.",
+       "ideas_ar": [
+        "الادعاء الفيروسي (viral claim) كلام بينتشر بسرعة على الإنترنت وغالبًا قبل التحقق منه.",
+        "significant معناها مهم أو كبير بما يكفي إنه يتلاحظ.",
+        "trivial معناها مش خطير ومش مهم، وضدها significant.",
+        "الـclaim كلام بيقول إن حاجة صح ولسه محتاج دليل."
+       ]
       },
       {
        "id": "e12",
@@ -19686,7 +20120,10 @@
          "answer": 2,
          "explain": "Submerged means covered or hidden under water.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "submerged معناها مغطى أو مستخبي تحت الماء.",
+         "lesson_id": "e12"
         },
         {
          "q": "Photographs, maps, and notes provide ............ of discoveries.",
@@ -19699,7 +20136,10 @@
          "answer": 3,
          "explain": "Such records are documentation, the evidence of a discovery.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الصور والخرايط والملاحظات بتقدم توثيق (documentation) للاكتشافات.",
+         "lesson_id": "e12"
         },
         {
          "q": "Workers started a/an ............ after buried stones were found near the site.",
@@ -19712,7 +20152,10 @@
          "answer": 0,
          "explain": "An excavation is the digging work that follows the discovery of buried remains.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الحفر (excavation) هو الشغل اللي بيبدأ بعد اكتشاف بقايا مدفونة.",
+         "lesson_id": "e12"
         },
         {
          "q": "«Submerged» means:",
@@ -19725,7 +20168,10 @@
          "answer": 1,
          "explain": "The lesson defines submerged as covered or hidden under water.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيعرّف submerged إنها مغطاة أو مستخبية تحت الماء.",
+         "lesson_id": "e12"
         },
         {
          "q": "Documentation means the evidence provided by:",
@@ -19738,7 +20184,10 @@
          "answer": 2,
          "explain": "The lesson defines documentation by records, photographs, maps and notes.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "التوثيق هو الدليل اللي بتقدمه السجلات والصور والخرايط والملاحظات.",
+         "lesson_id": "e12"
         },
         {
          "q": "An excavation is:",
@@ -19751,7 +20200,10 @@
          "answer": 3,
          "explain": "The lesson defines an excavation as digging up buried remains.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الحفر = شغل استخراج البقايا المدفونة.",
+         "lesson_id": "e12"
         },
         {
          "q": "«Accurate» findings are:",
@@ -19764,7 +20216,10 @@
          "answer": 0,
          "explain": "Accurate means correct and reliable, as the lesson pairs it.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "accurate معناها صحيح وموثوق.",
+         "lesson_id": "e12"
         },
         {
          "q": "«Remarkable» findings are:",
@@ -19777,7 +20232,10 @@
          "answer": 1,
          "explain": "Remarkable means notable, as the lesson states.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "remarkable معناها جدير بالانتباه.",
+         "lesson_id": "e12"
         },
         {
          "q": "Social media can affect how historical events are understood because:",
@@ -19790,7 +20248,10 @@
          "answer": 2,
          "explain": "The lesson links the speed of social media to the slower work of documentation.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "السوشيال ميديا بتنشر الادعاءات أسرع من قدرة التوثيق على التحقق.",
+         "lesson_id": "e12"
         },
         {
          "q": "The strongest support for a historical claim is:",
@@ -19803,10 +20264,22 @@
          "answer": 3,
          "explain": "Documentation is the evidence the lesson names.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "أقوى دعم لادعاء تاريخي هو دليل موثق من سجلات وصور وخرايط.",
+         "lesson_id": "e12"
         }
        ],
-       "page": 41
+       "page": 41,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن السوشيال ميديا والأحداث التاريخية: معنى submerged، والتوثيق (documentation)، والحفر (excavation)، والفرق بين accurate وremarkable.",
+       "ideas_ar": [
+        "submerged معناها مغطى أو مستخبي تحت الماء.",
+        "التوثيق هو الدليل اللي بتقدمه السجلات والصور والخرايط والملاحظات.",
+        "الحفر (excavation) هو العمل في استخراج البقايا المدفونة.",
+        "accurate معناها صحيح وموثوق، وremarkable معناها جدير بالانتباه."
+       ]
       },
       {
        "id": "e13",
@@ -19835,7 +20308,10 @@
          "answer": 0,
          "explain": "Leftover food is what remains after a meal.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الأكل اللي بيفضل بعد الوجبة وغالبًا بيتشال اسمه leftover food.",
+         "lesson_id": "e13"
         },
         {
          "q": "In the formal report, \"significantly\" most nearly means ............",
@@ -19848,7 +20324,10 @@
          "answer": 1,
          "explain": "Significantly means to an important or noticeable degree.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "significantly معناها بشكل مهم أو ملحوظ.",
+         "lesson_id": "e13"
         },
         {
          "q": "Which sentence uses fronting correctly to emphasize a cause?",
@@ -19861,7 +20340,10 @@
          "answer": 2,
          "explain": "Fronting moves the cause phrase to the beginning of the sentence, followed by a comma.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "التقديم بينقل عبارة السبب لأول الجملة: «As a result of poor storage».",
+         "lesson_id": "e13"
         },
         {
          "q": "Ahmed's generosity was clear when he gave up several free afternoons to help. Generosity means ............",
@@ -19874,7 +20356,10 @@
          "answer": 3,
          "explain": "Generosity is the quality of being kind and willing to give.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الكرم (generosity) إنك تكون طيب ومستعد تدّي وقتك للناس.",
+         "lesson_id": "e13"
         },
         {
          "q": "Leftover food is:",
@@ -19887,7 +20372,10 @@
          "answer": 0,
          "explain": "The lesson defines leftovers as what remains and is often wasted.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "بقايا الأكل هي اللي بتفضل بعد الوجبة وبتتشال.",
+         "lesson_id": "e13"
         },
         {
          "q": "«Significantly» means:",
@@ -19900,7 +20388,10 @@
          "answer": 1,
          "explain": "The lesson defines significantly as in an important or noticeable way.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "significantly = بشكل مهم أو ملحوظ.",
+         "lesson_id": "e13"
         },
         {
          "q": "Fronting places a phrase at the start of a sentence in order to:",
@@ -19913,7 +20404,10 @@
          "answer": 2,
          "explain": "The lesson defines fronting as emphasis by position.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "التقديم بيحط العبارة في أول الجملة عشان يوكّدها.",
+         "lesson_id": "e13"
         },
         {
          "q": "«As a result of food waste, schools lose money.» The fronted phrase is:",
@@ -19926,7 +20420,10 @@
          "answer": 3,
          "explain": "The phrase placed first for emphasis is the fronted element.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "العبارة اللي انتقلت لأول الجملة هي «As a result of food waste».",
+         "lesson_id": "e13"
         },
         {
          "q": "Generosity means:",
@@ -19939,7 +20436,10 @@
          "answer": 0,
          "explain": "The lesson defines generosity as willingness to give.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الكرم = الاستعداد إنك تدّي وقتك أو حاجتك للناس.",
+         "lesson_id": "e13"
         },
         {
          "q": "A realistic recommendation about food waste would be:",
@@ -19952,10 +20452,22 @@
          "answer": 1,
          "explain": "The lesson's writing task asks for realistic recommendations, and planning meals is one.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "التوصية الواقعية هي تخطيط الوجبات وإعادة استخدام البقايا.",
+         "lesson_id": "e13"
         }
        ],
-       "page": 49
+       "page": 49,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن هدر الطعام: بقايا الأكل، ومعنى significantly، وأسلوب التقديم (fronting) اللي بيحط عبارة في أول الجملة للتوكيد، ومعنى generosity.",
+       "ideas_ar": [
+        "بقايا الأكل (leftover) هي اللي بيفضل بعد الوجبة وغالبًا بيتشال.",
+        "significantly معناها بشكل مهم أو ملحوظ.",
+        "التقديم (fronting) بيحط عبارة في أول الجملة عشان يوكّدها: «As a result of food waste, schools lose money».",
+        "generosity معناها الكرم والاستعداد إنك تدّي وقتك أو حاجتك للناس."
+       ]
       },
       {
        "id": "e14",
@@ -19978,7 +20490,10 @@
          "answer": 2,
          "explain": "Repeated buying of the same brand because of an emotional connection is brand loyalty.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الشراء المتكرر لنفس العلامة بسبب ارتباط عاطفي اسمه الولاء للعلامة.",
+         "lesson_id": "e14"
         },
         {
          "q": "\"A brand is more than a logo.\" This means it ............",
@@ -19991,7 +20506,10 @@
          "answer": 3,
          "explain": "The statement means a brand carries feelings, values and trust beyond a visual mark.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "«العلامة أكتر من لوجو» معناها إنها بتربط المنتج بمشاعر وقيم وثقة.",
+         "lesson_id": "e14"
         },
         {
          "q": "Brand loyalty is:",
@@ -20004,7 +20522,10 @@
          "answer": 0,
          "explain": "The lesson defines brand loyalty by repeated buying and connection.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الولاء للعلامة = شراء متكرر بسبب ارتباط.",
+         "lesson_id": "e14"
         },
         {
          "q": "«A brand is more than a logo» means a brand:",
@@ -20017,7 +20538,10 @@
          "answer": 1,
          "explain": "The lesson explains the phrase as connecting products with feelings, identity and belonging.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "العبارة معناها إن العلامة بتربط المنتج بمشاعر وقيم وهوية وثقة.",
+         "lesson_id": "e14"
         },
         {
          "q": "A strong preference for repeatedly buying from the same company is called brand:",
@@ -20030,7 +20554,10 @@
          "answer": 2,
          "explain": "The assessment item uses exactly this definition for brand loyalty.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الشراء المتكرر من نفس الشركة اسمه brand loyalty.",
+         "lesson_id": "e14"
         },
         {
          "q": "«It was difficult to resist the offer because the price was very low.» The verb form needed is:",
@@ -20043,7 +20570,10 @@
          "answer": 3,
          "explain": "After «difficult to» the base verb is used.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "بعد «difficult to» بنستخدم الفعل الأساسي، فبنقول resist.",
+         "lesson_id": "e14"
         },
         {
          "q": "«Good service can make customers more ... to a shop.» The correct form is:",
@@ -20056,7 +20586,10 @@
          "answer": 0,
          "explain": "The adjective loyal follows «more».",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "بعد more بنستخدم الصفة، فبنقول loyal.",
+         "lesson_id": "e14"
         },
         {
          "q": "«My brother ... simple designs.» The correct verb form is:",
@@ -20069,7 +20602,10 @@
          "answer": 1,
          "explain": "A present simple verb is needed, so prefers.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المطلوب مضارع بسيط، فبنقول prefers.",
+         "lesson_id": "e14"
         },
         {
          "q": "Explaining meaning in context means:",
@@ -20082,7 +20618,10 @@
          "answer": 2,
          "explain": "The lesson practises explaining meaning from context.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "تفسير المعنى من السياق معناه استنتاج معنى الكلمة من الجمل حوالينها.",
+         "lesson_id": "e14"
         },
         {
          "q": "The writer's point in a text is:",
@@ -20095,10 +20634,21 @@
          "answer": 3,
          "explain": "Identifying the writer's point is the second skill the lesson practises.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "نقطة الكاتب هي الفكرة الأساسية اللي عايز يوصلها.",
+         "lesson_id": "e14"
         }
        ],
-       "page": 50
+       "page": 50,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن العلامات التجارية: معنى الولاء للعلامة، وإن العلامة أكتر من لوجو، وتدريب على تفسير المعنى من السياق وتحديد نقطة الكاتب.",
+       "ideas_ar": [
+        "الولاء للعلامة (brand loyalty) إنك تفضل تشتري نفس العلامة بسبب ارتباط بيها.",
+        "«العلامة أكتر من لوجو» معناها إنها بتربط المنتج بمشاعر وقيم وانتماء.",
+        "الدرس بيتمرّن على تفسير المعنى من السياق وتحديد نقطة الكاتب."
+       ]
       },
       {
        "id": "e15",
@@ -20122,7 +20672,10 @@
          "answer": 0,
          "explain": "Scroll means moving through on-screen content for a long time, which fits the sentence.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "scroll معناها تتحرك في المحتوى على الشاشة لفترة طويلة، وده يناسب الجملة.",
+         "lesson_id": "e15"
         },
         {
          "q": "I use a fitness ............ to count my steps every day.",
@@ -20135,7 +20688,10 @@
          "answer": 1,
          "explain": "An app is the program that performs the counting.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "app هي البرنامج اللي بيعد الخطوات على الجهاز.",
+         "lesson_id": "e15"
         },
         {
          "q": "Which conclusion is most suitable for a balanced review?",
@@ -20148,7 +20704,10 @@
          "answer": 2,
          "explain": "A balanced review acknowledges both the usefulness and the limitations.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المراجعة المتوازنة بتعترف بالمزايا والقيود مع بعض قبل النتيجة.",
+         "lesson_id": "e15"
         },
         {
          "q": "To scroll is:",
@@ -20161,7 +20720,10 @@
          "answer": 3,
          "explain": "The lesson defines scrolling as moving through screen content.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "scroll = تتحرك في محتوى الشاشة وغالبًا لفترة طويلة.",
+         "lesson_id": "e15"
         },
         {
          "q": "An app is:",
@@ -20174,7 +20736,10 @@
          "answer": 0,
          "explain": "The lesson defines an app by its purpose on a device.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "app برنامج على الموبايل أو الجهاز لغرض معين.",
+         "lesson_id": "e15"
         },
         {
          "q": "A balanced review:",
@@ -20187,7 +20752,10 @@
          "answer": 1,
          "explain": "The lesson defines a balanced review by both sides plus a conclusion.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المراجعة المتوازنة بتعرض القوة والقيود قبل ما توصل لنتيجة.",
+         "lesson_id": "e15"
         },
         {
          "q": "A notification is:",
@@ -20200,7 +20768,10 @@
          "answer": 2,
          "explain": "Notifications alert the user, which the lesson's vocabulary covers.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الإشعار رسالة بتنبهك لحاجة على الجهاز.",
+         "lesson_id": "e15"
         },
         {
          "q": "Concentration in the lesson refers to:",
@@ -20213,7 +20784,10 @@
          "answer": 3,
          "explain": "The vocabulary of the lesson links notifications with concentration.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "التركيز هو القدرة على تثبيت الانتباه على حاجة واحدة.",
+         "lesson_id": "e15"
         },
         {
          "q": "«Access» in this lesson means:",
@@ -20226,7 +20800,10 @@
          "answer": 0,
          "explain": "Access is the ability or right to use something.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "access هنا معناها القدرة أو الحق في استخدام حاجة.",
+         "lesson_id": "e15"
         },
         {
          "q": "A review that gives only benefits is:",
@@ -20239,10 +20816,22 @@
          "answer": 1,
          "explain": "Balance requires both strengths and limitations.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المراجعة اللي بتعرض المزايا بس تبقى غير متوازنة.",
+         "lesson_id": "e15"
         }
        ],
-       "page": 54
+       "page": 54,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن الاستهلاك الرقمي: معنى scroll وapp، وإن المراجعة المتوازنة بتعرض القوة والقيود قبل ما توصل لنتيجة، ومفردات الإشعارات والتركيز والوصول.",
+       "ideas_ar": [
+        "الـscroll هو إنك تتحرك في المحتوى على الشاشة وغالبًا لفترة طويلة.",
+        "الـapp برنامج على الموبايل أو الجهاز لغرض معين.",
+        "المراجعة المتوازنة بتعرض المزايا والقيود مع بعض قبل النتيجة.",
+        "الدرس بيتمرّن على مفردات الإشعارات والتركيز والوصول."
+       ]
       },
       {
        "id": "e16",
@@ -20266,7 +20855,10 @@
          "answer": 2,
          "explain": "The present perfect is has or have plus the past participle, so: He has written.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "grammar",
+         "explain_ar": "المضارع التام = has أو have + التصريف التالت، فالصح He has written.",
+         "lesson_id": "e16"
         },
         {
          "q": "Which sentence is grammatically correct?",
@@ -20279,7 +20871,10 @@
          "answer": 3,
          "explain": "A singular subject (the library) takes has plus the past participle reopened.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "grammar",
+         "explain_ar": "الفاعل مفرد (the library) فبياخد has + التصريف التالت reopened.",
+         "lesson_id": "e16"
         },
         {
          "q": "\"Only two left - sale ends in three minutes!\" mainly attempts to create ............",
@@ -20292,7 +20887,10 @@
          "answer": 0,
          "explain": "The wording presses the reader with time pressure and the fear of missing out.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "grammar",
+         "explain_ar": "الصياغة بتضغط على القارئ بضيق الوقت والخوف من الفوات، يعني استعجال وخوف من الخسارة.",
+         "lesson_id": "e16"
         },
         {
          "q": "The present perfect is formed with:",
@@ -20305,7 +20903,10 @@
          "answer": 1,
          "explain": "The lesson defines the present perfect as has/have + past participle.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "grammar",
+         "explain_ar": "الدرس بيعرّف المضارع التام إنه has/have + التصريف التالت.",
+         "lesson_id": "e16"
         },
         {
          "q": "«He ... written a report.» The correct form is:",
@@ -20318,7 +20919,10 @@
          "answer": 2,
          "explain": "A singular subject takes has in the present perfect.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "grammar",
+         "explain_ar": "الفاعل مفرد (He) فبياخد has.",
+         "lesson_id": "e16"
         },
         {
          "q": "«They ... finished the project.» The correct form is:",
@@ -20331,7 +20935,10 @@
          "answer": 3,
          "explain": "A plural subject takes have in the present perfect.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "grammar",
+         "explain_ar": "الفاعل جمع (They) فبياخد have.",
+         "lesson_id": "e16"
         },
         {
          "q": "Urgency as a persuasive technique works by:",
@@ -20344,7 +20951,10 @@
          "answer": 0,
          "explain": "The lesson names urgency among the persuasive techniques in sales messages.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "grammar",
+         "explain_ar": "الاستعجال بيخلي المشتري حاسس إن العرض هيخلص قريب.",
+         "lesson_id": "e16"
         },
         {
          "q": "Loss aversion works by:",
@@ -20357,7 +20967,10 @@
          "answer": 1,
          "explain": "Loss aversion plays on the fear of losing out, which the lesson identifies.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "grammar",
+         "explain_ar": "الخوف من الفوات بيلعب على الخوف من إنك تخسر حاجة.",
+         "lesson_id": "e16"
         },
         {
          "q": "Which sentence is accurate in the present perfect?",
@@ -20370,7 +20983,10 @@
          "answer": 2,
          "explain": "Has with a singular subject plus the past participle is correct; yesterday would need the past simple.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "grammar",
+         "explain_ar": "has مع الفاعل المفرد + التصريف التالت صح، لكن yesterday كانت هتخليها ماضي بسيط.",
+         "lesson_id": "e16"
         },
         {
          "q": "Sales messages use urgency and loss aversion in order to:",
@@ -20383,10 +20999,22 @@
          "answer": 3,
          "explain": "These techniques speed up decisions, which is why the lesson asks readers to identify them.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "grammar",
+         "explain_ar": "الأدوات دي بتسرّع القرار، وأحيانًا قبل ما المشتري يتحقق من العرض.",
+         "lesson_id": "e16"
         }
        ],
-       "page": 55
+       "page": 55,
+       "skill": "grammar",
+       "skill_ar": "جرامر",
+       "summary_ar": "الدرس عن الجمعة البيضاء وثقافة التخفيضات: تكوين المضارع التام، ومتى has ومتى have، وأدوات الإقناع زي الاستعجال والخوف من الفوات، وتحديد اللغة الإقناعية.",
+       "ideas_ar": [
+        "المضارع التام = has أو have + التصريف الثالث.",
+        "الفاعل المفرد بياخد has والجمع بياخد have.",
+        "الاستعجال (urgency) والخوف من الفوات (loss aversion) أدوات إقناع في رسائل البيع.",
+        "الدرس بيتمرّن على تحديد اللغة الإقناعية وكتابة جمل صحيحة."
+       ]
       },
       {
        "id": "e17",
@@ -20410,7 +21038,10 @@
          "answer": 0,
          "explain": "Biodiversity is the variety of plant and animal life in a given area.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "تنوع النبات والحيوان في منطقة اسمه biodiversity.",
+         "lesson_id": "e17"
         },
         {
          "q": "A general agreement among a group of people is a ............",
@@ -20423,7 +21054,10 @@
          "answer": 1,
          "explain": "Consensus means general agreement within a group.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الاتفاق العام بين مجموعة ناس اسمه consensus.",
+         "lesson_id": "e17"
         },
         {
          "q": "Which connector is followed by a noun phrase?",
@@ -20436,7 +21070,10 @@
          "answer": 2,
          "explain": "Due to is followed by a noun phrase; because and since introduce a clause.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "due to بعدها عبارة اسمية، أما because وsince فبعدهم جملة كاملة.",
+         "lesson_id": "e17"
         },
         {
          "q": "Biodiversity is:",
@@ -20449,7 +21086,10 @@
          "answer": 3,
          "explain": "The lesson defines biodiversity as the variety of life in an area.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "biodiversity = تنوع الحياة النباتية والحيوانية في منطقة.",
+         "lesson_id": "e17"
         },
         {
          "q": "Consensus is:",
@@ -20462,7 +21102,10 @@
          "answer": 0,
          "explain": "The lesson defines consensus as general agreement.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "consensus = اتفاق عام بين مجموعة.",
+         "lesson_id": "e17"
         },
         {
          "q": "«Due to» is followed by:",
@@ -20475,7 +21118,10 @@
          "answer": 1,
          "explain": "The lesson contrasts due to + noun phrase with because and since + clause.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "due to بعدها عبارة اسمية.",
+         "lesson_id": "e17"
         },
         {
          "q": "«Because» and «since» are followed by:",
@@ -20488,7 +21134,10 @@
          "answer": 2,
          "explain": "Because and since introduce a clause with a subject and verb.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "because وsince بعدهم جملة فيها فاعل وفعل.",
+         "lesson_id": "e17"
         },
         {
          "q": "Greenhouse gases matter because they:",
@@ -20501,7 +21150,10 @@
          "answer": 3,
          "explain": "The lesson explains that greenhouse gases trap heat.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "غازات الدفيئة بتحبس الحرارة، وده اللي بيحرك أزمة المناخ.",
+         "lesson_id": "e17"
         },
         {
          "q": "«... the heavy rain, the match was cancelled.» The correct linker is:",
@@ -20514,7 +21166,10 @@
          "answer": 0,
          "explain": "A noun phrase follows, so due to is required.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "بعدها عبارة اسمية (the heavy rain) فبنستخدم Due to.",
+         "lesson_id": "e17"
         },
         {
          "q": "«... it rained heavily, the match was cancelled.» The correct linker is:",
@@ -20527,10 +21182,22 @@
          "answer": 1,
          "explain": "A clause follows, so because is required.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "بعدها جملة كاملة (it rained heavily) فبنستخدم Because.",
+         "lesson_id": "e17"
         }
        ],
-       "page": 68
+       "page": 68,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن أزمة المناخ: التنوع البيولوجي، والتوافق، والفرق بين due to (بعدها اسم) وbecause (بعدها جملة)، وإن غازات الدفيئة بتحبس الحرارة.",
+       "ideas_ar": [
+        "التنوع البيولوجي (biodiversity) تنوع النبات والحيوان في منطقة.",
+        "التوافق (consensus) اتفاق عام بين مجموعة.",
+        "due to بعدها عبارة اسمية، وbecause وsince بعدهم جملة كاملة.",
+        "غازات الدفيئة بتحبس الحرارة وده اللي بيحرك أزمة المناخ."
+       ]
       },
       {
        "id": "e18",
@@ -20554,7 +21221,10 @@
          "answer": 2,
          "explain": "The moving air carries kinetic energy, which the turbines convert.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الهوا المتحرك بيحمل طاقة حركية (kinetic)، والتوربينات بتحولها.",
+         "lesson_id": "e18"
         },
         {
          "q": "Which source uses the Earth's heat?",
@@ -20567,7 +21237,10 @@
          "answer": 3,
          "explain": "Geothermal energy comes from the heat of the Earth.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الطاقة الجوفية (geothermal) بتيجي من حرارة الأرض.",
+         "lesson_id": "e18"
         },
         {
          "q": "Which modal best gives a recommendation?",
@@ -20580,7 +21253,10 @@
          "answer": 0,
          "explain": "Should is used to give advice or a recommendation.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "should بتستخدم للتوصية.",
+         "lesson_id": "e18"
         },
         {
          "q": "Which modal completes the sentence to show a weak possibility? \"It ............ rain later, but the sky is clear now.\"",
@@ -20593,7 +21269,10 @@
          "answer": 1,
          "explain": "Might expresses a weak possibility, unlike must or should.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "might بتوري احتمال ضعيف، عكس must وshould.",
+         "lesson_id": "e18"
         },
         {
          "q": "Wind turbines harness:",
@@ -20606,7 +21285,10 @@
          "answer": 2,
          "explain": "The lesson states that wind turbines use the kinetic energy of wind.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيقول إن التوربينات بتستغل الطاقة الحركية للرياح.",
+         "lesson_id": "e18"
         },
         {
          "q": "Geothermal energy uses:",
@@ -20619,7 +21301,10 @@
          "answer": 3,
          "explain": "The lesson defines geothermal energy by the Earth's heat.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "geothermal = استخدام حرارة الأرض.",
+         "lesson_id": "e18"
         },
         {
          "q": "Renewable sources replace:",
@@ -20632,7 +21317,10 @@
          "answer": 0,
          "explain": "The lesson lists solar, wind, hydro and geothermal as replacements for fossil fuels.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المصادر المتجددة بتحل محل الوقود الأحفوري زي الفحم والبترول.",
+         "lesson_id": "e18"
         },
         {
          "q": "«Should» in this lesson expresses:",
@@ -20645,7 +21333,10 @@
          "answer": 1,
          "explain": "Should gives a recommendation, as the lesson states.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "should هنا توصية.",
+         "lesson_id": "e18"
         },
         {
          "q": "«Might» in this lesson expresses:",
@@ -20658,7 +21349,10 @@
          "answer": 2,
          "explain": "Might shows a weak possibility, in contrast with should.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "might هنا احتمال ضعيف، وده اللي بيفرقها عن should.",
+         "lesson_id": "e18"
         },
         {
          "q": "Which of these is NOT a renewable source named in the lesson?",
@@ -20671,10 +21365,22 @@
          "answer": 3,
          "explain": "Coal is a fossil fuel; the renewable sources named are solar, wind, hydro and geothermal.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الفحم وقود أحفوري مش متجدد، والمصادر المتجددة المذكورة هي الشمس والرياح والمياه والحرارة الجوفية.",
+         "lesson_id": "e18"
         }
        ],
-       "page": 69
+       "page": 69,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن الطاقة المتجددة: توربينات الرياح والطاقة الحرارية الجوفية، وإن المصادر المتجددة بتحل محل الوقود الأحفوري، والفرق بين should (توصية) وmight (احتمال ضعيف).",
+       "ideas_ar": [
+        "توربينات الرياح بتستغل الطاقة الحركية للرياح.",
+        "الطاقة الجوفية (geothermal) بتستخدم حرارة الأرض.",
+        "المصادر المتجددة زي الشمس والرياح والمياه والحرارة الجوفية بتحل محل الفحم والبترول.",
+        "should للتوصية، وmight لاحتمال ضعيف."
+       ]
       },
       {
        "id": "e19",
@@ -20699,7 +21405,10 @@
          "answer": 0,
          "explain": "An initiative is a plan or programme launched to achieve a goal.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المبادرة خطة أو برنامج بيتقدم لتحقيق هدف معين.",
+         "lesson_id": "e19"
         },
         {
          "q": "Converting waste materials into new, reusable products is ...........",
@@ -20712,7 +21421,10 @@
          "answer": 1,
          "explain": "Recycling turns waste into new reusable products.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "إعادة التدوير تحويل المخلفات لمنتجات جديدة قابلة للاستخدام.",
+         "lesson_id": "e19"
         },
         {
          "q": "The ability to meet present needs without harming future generations is ............",
@@ -20725,7 +21437,10 @@
          "answer": 2,
          "explain": "Sustainability is meeting present needs without compromising future generations.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الاستدامة إنك تلبي احتياجات الحاضر من غير ما تضر الأجيال الجاية.",
+         "lesson_id": "e19"
         },
         {
          "q": "\"Regularly\" mainly shows ............",
@@ -20738,7 +21453,10 @@
          "answer": 3,
          "explain": "Regularly answers how often, so it shows frequency.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "regularly بترد على «كام مرة»، فهي ظرف تكرار.",
+         "lesson_id": "e19"
         },
         {
          "q": "An initiative is:",
@@ -20751,7 +21469,10 @@
          "answer": 0,
          "explain": "The lesson defines an initiative as a plan or programme with a goal.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المبادرة = خطة أو برنامج لهدف معين.",
+         "lesson_id": "e19"
         },
         {
          "q": "Recycling is:",
@@ -20764,7 +21485,10 @@
          "answer": 1,
          "explain": "The lesson defines recycling as converting waste into reusable products.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "إعادة التدوير = تحويل المخلفات لمنتجات جديدة.",
+         "lesson_id": "e19"
         },
         {
          "q": "Sustainability is:",
@@ -20777,7 +21501,10 @@
          "answer": 2,
          "explain": "That is the definition given in the lesson.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "ده تعريف الاستدامة في الدرس.",
+         "lesson_id": "e19"
         },
         {
          "q": "Adverbs of frequency such as «regularly» answer the question:",
@@ -20790,7 +21517,10 @@
          "answer": 3,
          "explain": "Frequency adverbs answer how often, as the lesson explains.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "ظروف التكرار بترد على سؤال «كام مرة؟».",
+         "lesson_id": "e19"
         },
         {
          "q": "Degree adverbs such as «significantly» answer the question:",
@@ -20803,7 +21533,10 @@
          "answer": 0,
          "explain": "Degree adverbs answer to what extent, in contrast with frequency adverbs.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "ظروف الدرجة بترد على سؤال «لأي درجة؟».",
+         "lesson_id": "e19"
         },
         {
          "q": "«Community volunteers ... plant trees in the neighbourhood.» An adverb of frequency fits:",
@@ -20816,10 +21549,23 @@
          "answer": 1,
          "explain": "Regularly expresses frequency, which the assessment item asks for.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "regularly ظرف تكرار، وده المطلوب في السؤال.",
+         "lesson_id": "e19"
         }
        ],
-       "page": 73
+       "page": 73,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن مشروعات التخضير في مصر: معنى initiative وrecycling وsustainability، وظروف التكرار اللي بترد على «كام مرة» وظروف الدرجة اللي بترد على «لأي درجة».",
+       "ideas_ar": [
+        "المبادرة (initiative) خطة أو برنامج بيتقدم لتحقيق هدف معين.",
+        "إعادة التدوير تحويل المخلفات لمنتجات جديدة قابلة للاستخدام.",
+        "الاستدامة إنك تلبي احتياجات الحاضر من غير ما تضر الأجيال الجاية.",
+        "ظروف التكرار زي regularly بترد على سؤال «كام مرة».",
+        "ظروف الدرجة زي significantly بترد على سؤال «لأي درجة»."
+       ]
       },
       {
        "id": "e20",
@@ -20843,7 +21589,10 @@
          "answer": 2,
          "explain": "Participation is taking part in an activity or effort.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "المشاركة في نشاط أو مجهود مع غيرك اسمها participation.",
+         "lesson_id": "e20"
         },
         {
          "q": "Which action best represents eco-activism?",
@@ -20856,7 +21605,10 @@
          "answer": 3,
          "explain": "Eco-activism is organised action to protect the environment, such as a community recycling campaign.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "النشاط البيئي عمل منظم لحماية البيئة، زي حملة إعادة تدوير مجتمعية.",
+         "lesson_id": "e20"
         },
         {
          "q": "Young environmental leaders can create change through ............",
@@ -20869,7 +21621,10 @@
          "answer": 0,
          "explain": "The lesson presents innovation combined with community action as the route to change.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيقدم الابتكار مع العمل المجتمعي كطريق للتغيير.",
+         "lesson_id": "e20"
         },
         {
          "q": "Participation is:",
@@ -20882,7 +21637,10 @@
          "answer": 1,
          "explain": "The lesson defines participation as taking part.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "participation = المشاركة في نشاط أو مجهود.",
+         "lesson_id": "e20"
         },
         {
          "q": "Eco-activism means:",
@@ -20895,7 +21653,10 @@
          "answer": 2,
          "explain": "The lesson defines eco-activism as organised environmental action, such as running a community campaign.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "eco-activism = عمل منظم لحماية البيئة.",
+         "lesson_id": "e20"
         },
         {
          "q": "Young environmental leaders create change through:",
@@ -20908,7 +21669,10 @@
          "answer": 3,
          "explain": "The lesson names innovation and community action.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيسمّي الابتكار والعمل المجتمعي.",
+         "lesson_id": "e20"
         },
         {
          "q": "The lesson links individual habits with:",
@@ -20921,7 +21685,10 @@
          "answer": 0,
          "explain": "The lesson's theme is the link between personal habits and collective responsibility.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيربط العادات الفردية بالمسؤولية الجماعية.",
+         "lesson_id": "e20"
         },
         {
          "q": "Which sentence uses a degree adverb correctly?",
@@ -20934,7 +21701,10 @@
          "answer": 1,
          "explain": "Significantly is a degree adverb modifying the verb, which is what the assessment item asks for.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "significantly ظرف درجة بيعدّل الفعل improved، وده الاستخدام الصح.",
+         "lesson_id": "e20"
         },
         {
          "q": "Which action is collective rather than individual?",
@@ -20947,7 +21717,10 @@
          "answer": 2,
          "explain": "A campaign is organised group action, which is the collective side the lesson discusses.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الحملة عمل جماعي منظم، وده الجانب الجماعي اللي الدرس بيفرقه عن الفردي.",
+         "lesson_id": "e20"
         },
         {
          "q": "The main claim of the lesson is that:",
@@ -20960,10 +21733,22 @@
          "answer": 3,
          "explain": "The lesson links individual habits with collective responsibility.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "vocabulary",
+         "explain_ar": "الدرس بيربط الاثنين: الاختيارات الفردية والعمل الجماعي الاتنين مهمين.",
+         "lesson_id": "e20"
         }
        ],
-       "page": 74
+       "page": 74,
+       "skill": "vocabulary",
+       "skill_ar": "مفردات",
+       "summary_ar": "الدرس عن الأفعال الفردية والجماعية: معنى participation وeco-activism، وإن قادة البيئة الشباب بيعملوا تغيير بالابتكار والعمل المجتمعي، والربط بين العادات الفردية والمسؤولية الجماعية.",
+       "ideas_ar": [
+        "participation معناها المشاركة في نشاط أو مجهود.",
+        "eco-activism عمل منظم لحماية البيئة زي حملة مجتمعية.",
+        "قادة البيئة الشباب بيعملوا تغيير بالابتكار والعمل المجتمعي.",
+        "الدرس بيربط العادات الفردية بالمسؤولية الجماعية."
+       ]
       }
      ]
     },
@@ -20998,7 +21783,10 @@
          "answer": 0,
          "explain": "The chapter shows Malone rejecting routine work and asking for danger; the assessment item asks exactly this.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "مالون بيرفض الشغل الروتيني وبيطلب مهمة خطرة، يعني عايز تحدٍّ حقيقي.",
+         "lesson_id": "e21"
         },
         {
          "q": "Malone writes to Professor Challenger as if he understands Challenger's scientific work in order to:",
@@ -21011,7 +21799,10 @@
          "answer": 1,
          "explain": "The letter is a way in: Malone pretends in order to obtain the interview.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الرسالة كانت وسيلة دخول: بيدّعي إنه بيفهم شغل تشالنجر عشان ياخد المقابلة.",
+         "lesson_id": "e21"
         },
         {
          "q": "Mrs Challenger's warning and Challenger's first appearance at the end of Part 1 create:",
@@ -21024,7 +21815,10 @@
          "answer": 2,
          "explain": "The warning and the first appearance are placed at the end of the part to build suspense.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "التحذير والظهور الأول اتحطوا في آخر الجزء الأول عشان يصنعوا تشويق.",
+         "lesson_id": "e21"
         },
         {
          "q": "Which detail shows that Malone is willing to take risks?",
@@ -21037,7 +21831,10 @@
          "answer": 3,
          "explain": "Asking for danger rather than a safe job is the clearest sign of his readiness to take risks.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "طلبه لمهمة خطرة بدل شغل آمن هو أوضح دليل على استعداده للمخاطرة.",
+         "lesson_id": "e21"
         },
         {
          "q": "Gladys's idea of courage changes Malone's plans for his future because it makes him want to:",
@@ -21050,7 +21847,10 @@
          "answer": 0,
          "explain": "The assessment asks how Gladys's idea of courage changes Malone's plans: it is her view of courage that drives him to ask McArdle for a dangerous assignment.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "فكرة جلاديس عن الشجاعة هي اللي دفعته يطلب مهمة خطرة يثبت بيها نفسه.",
+         "lesson_id": "e21"
         },
         {
          "q": "Malone works as:",
@@ -21063,7 +21863,10 @@
          "answer": 1,
          "explain": "The chapter opens with Malone as a young journalist unhappy with routine reporting.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الفصل بيبدأ بمالون صحفي شاب مش مرتاح للشغل الروتيني.",
+         "lesson_id": "e21"
         },
         {
          "q": "Gladys's words about courage affect Malone by making him want to:",
@@ -21076,7 +21879,10 @@
          "answer": 2,
          "explain": "The assessment asks how Gladys's definition of courage shapes his decision to seek danger.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "كلام جلاديس عن الشجاعة خلاه عايز يثبت نفسه بمهمة خطرة.",
+         "lesson_id": "e21"
         },
         {
          "q": "Mr McArdle's reaction to Malone's request shows that Malone:",
@@ -21089,7 +21895,10 @@
          "answer": 3,
          "explain": "The assessment asks what McArdle's reaction reveals about Malone's attitude to danger.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "رد فعل مكآردل بيوري إن مالون متلهف للمخاطرة ومش صبور على قصة عادية.",
+         "lesson_id": "e21"
         },
         {
          "q": "The interview with Challenger is obtained through:",
@@ -21102,7 +21911,10 @@
          "answer": 0,
          "explain": "Malone writes to Challenger pretending to be a science student in order to get in.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "المقابلة اتاخدت برسالة بيدّعي فيها إنه طالب علم بيفهم شغل تشالنجر.",
+         "lesson_id": "e21"
         },
         {
          "q": "By the end of Chapter 1, Malone is best described as:",
@@ -21115,11 +21927,23 @@
          "answer": 1,
          "explain": "The chapter leaves him at the door of the adventure, not inside it.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "آخر الفصل الأول مالون لسه على باب المغامرة، عايز تحدٍّ حقيقي ولسه مجربهوش.",
+         "lesson_id": "e21"
         }
        ],
        "page": 12,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 1"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 1",
+       "skill": "criticism",
+       "skill_ar": "نقد",
+       "summary_ar": "الفصل الأول من الرواية: مالون صحفي شاب عايز مهمة خطرة، وكلام جلاديس عن الشجاعة بيدفعه إنه يثبت نفسه، فبيكتب لتشالنجر مدّعيًا إنه بيفهم شغله عشان ياخد مقابلة.",
+       "ideas_ar": [
+        "مالون عايز مهمة خطرة لأنه عايز تحدٍّ حقيقي مش شغل هادي.",
+        "فكرة جلاديس عن الشجاعة بتدفعه إنه يثبت نفسه بالسعي للمخاطرة.",
+        "بيكتب لتشالنجر مدّعيًا إنه بيفهم شغله العلمي عشان ياخد مقابلة.",
+        "تحذير السيدة تشالنجر وظهور تشالنجر في آخر الجزء الأول بيصنعوا تشويق."
+       ]
       },
       {
        "id": "e22",
@@ -21143,7 +21967,10 @@
          "answer": 2,
          "explain": "These are the three pieces of evidence the chapter and the assessment name.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الأدلة التلاتة هي الكشكول والصورة التالفة وجزء الجناح.",
+         "lesson_id": "e22"
         },
         {
          "q": "Challenger's theory is that prehistoric animals could survive on:",
@@ -21156,7 +21983,10 @@
          "answer": 3,
          "explain": "The plateau's isolation is the core of his explanation.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "نظرية تشالنجر إن الحيوانات عايشة على هضبة معزولة، والعزلة هي جوهر التفسير.",
+         "lesson_id": "e22"
         },
         {
          "q": "Why does Challenger invite Malone back into the house after their fight?",
@@ -21169,7 +21999,10 @@
          "answer": 0,
          "explain": "The invitation leads directly to the sketchbook, the photograph and the wing fragment.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الدعوة كانت عشان يوريه الأدلة اللي بتدعم كلامه.",
+         "lesson_id": "e22"
         },
         {
          "q": "The pieces of evidence are more convincing together than any one alone because:",
@@ -21182,7 +22015,10 @@
          "answer": 1,
          "explain": "The assessment asks this directly: the strength lies in how the pieces corroborate one another.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "قوة الأدلة إن كل جزء بيدعم التاني، مش إن أي جزء لوحده كافي.",
+         "lesson_id": "e22"
         },
         {
          "q": "Malone's attitude during the chapter moves from:",
@@ -21195,7 +22031,10 @@
          "answer": 2,
          "explain": "The chapter traces exactly this change in Malone.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الفصل بيتتبع تحول مالون من الشك لدرجة متزايدة من التصديق.",
+         "lesson_id": "e22"
         },
         {
          "q": "Challenger's theory explains the survival of prehistoric animals by:",
@@ -21208,7 +22047,10 @@
          "answer": 3,
          "explain": "Isolation is the core of his argument in the chapter.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "تفسيره لبقاء الحيوانات قايم على عزلة الهضبة.",
+         "lesson_id": "e22"
         },
         {
          "q": "The damaged photograph matters because:",
@@ -21221,7 +22063,10 @@
          "answer": 0,
          "explain": "The evidence works together: each piece corroborates the others.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الصورة التالفة مهمة لأنها بتدعم الكشكول وجزء الجناح، فالأدلة بتقوّي بعضها.",
+         "lesson_id": "e22"
         },
         {
          "q": "Challenger refuses to reveal the exact location of the plateau because he:",
@@ -21234,7 +22079,10 @@
          "answer": 1,
          "explain": "The chapter shows him keeping the location to himself, and the assessment asks readers to judge that decision.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "بيحتفظ بمكان الهضبة لنفسه عشان يتحكم في مين يوصل وإمتى.",
+         "lesson_id": "e22"
         },
         {
          "q": "Malone's growing belief in the chapter comes from:",
@@ -21247,7 +22095,10 @@
          "answer": 2,
          "explain": "It is the evidence, not Challenger's personality, that changes Malone's view.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الأدلة اللي شافها هي اللي غيرت رأيه، مش شخصية تشالنجر.",
+         "lesson_id": "e22"
         },
         {
          "q": "Challenger's violent behaviour is best judged as:",
@@ -21260,11 +22111,23 @@
          "answer": 3,
          "explain": "The assessment asks readers to separate the scientist's behaviour from the quality of his evidence.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "عنفه عيب في أسلوبه، ومش معناه إن كلامه العلمي غلط.",
+         "lesson_id": "e22"
         }
        ],
        "page": 26,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 2"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 2",
+       "skill": "criticism",
+       "skill_ar": "نقد",
+       "summary_ar": "الفصل الثاني: تشالنجر بيعرض أدلته — كشكول رَسْم، وصورة تالفة، وجزء من جناح — ونظريته إن حيوانات ما قبل التاريخ عايشة على هضبة معزولة، ومالون بيتحول من الشك لدرجة من التصديق.",
+       "ideas_ar": [
+        "أدلة تشالنجر: كشكول رسم، وصورة تالفة، وجزء من جناح.",
+        "نظريته إن حيوانات ما قبل التاريخ بتعيش على هضبة معزولة.",
+        "بعد خناقهم تشالنجر بيدعو مالون تاني عشان يوريه الأدلة.",
+        "الأدلة مع بعضها أقوى من أي جزء لوحده، ومالون بيتحول من الشك للتصديق."
+       ]
       },
       {
        "id": "e23",
@@ -21288,7 +22151,10 @@
          "answer": 0,
          "explain": "Summerlee's role in the novel is the sceptic who demands proof.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "سمرلي متشكك وبيطلب يتحقق بنفسه، وده دوره في الرواية.",
+         "lesson_id": "e23"
         },
         {
          "q": "The members of the expedition are:",
@@ -21301,7 +22167,10 @@
          "answer": 1,
          "explain": "These four make up the team that leaves for South America.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "أعضاء البعثة هم تشالنجر وسمرلي وروكستون ومالون.",
+         "lesson_id": "e23"
         },
         {
          "q": "Challenger sends a blank sheet of paper and then appears in Manaos himself. This shows that he:",
@@ -21314,7 +22183,10 @@
          "answer": 2,
          "explain": "The blank sheet and the personal appearance keep the route and the timing under his control.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الورقة الفاضية وظهوره بنفسه بيخلوا الترتيبات في إيده ويوروا حبه للتحكم.",
+         "lesson_id": "e23"
         },
         {
          "q": "The contrast between Challenger and Summerlee is mainly a contrast between:",
@@ -21327,7 +22199,10 @@
          "answer": 3,
          "explain": "The assessment asks readers to analyse how their different personalities might affect the expedition.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "التضاد بين مؤمن جسور عدواني ومتشكك حذر.",
+         "lesson_id": "e23"
         },
         {
          "q": "Malone's final conversation with Gladys before leaving England shows:",
@@ -21340,7 +22215,10 @@
          "answer": 0,
          "explain": "The chapter marks a shift in why Malone is going, not a decision to stay.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "آخر حديث مع جلاديس بيوري تغيّر في دافعه للسفر، مش قرار إنه يفضل.",
+         "lesson_id": "e23"
         },
         {
          "q": "The expedition is formed in order to:",
@@ -21353,7 +22231,10 @@
          "answer": 1,
          "explain": "The team travels to check the claims on the spot.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "البعثة اتكوّنت عشان تختبر ادعاءات تشالنجر على الأرض.",
+         "lesson_id": "e23"
         },
         {
          "q": "Professor Summerlee's role in the team is that of:",
@@ -21366,7 +22247,10 @@
          "answer": 2,
          "explain": "Summerlee is the cautious scientist who wants verification.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "دور سمرلي هو المتشكك اللي بيطلب دليل.",
+         "lesson_id": "e23"
         },
         {
          "q": "Lord John Roxton brings to the expedition:",
@@ -21379,7 +22263,10 @@
          "answer": 3,
          "explain": "Roxton is the experienced traveller of the group.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "روكستون بيضيف خبرة الاستكشاف.",
+         "lesson_id": "e23"
         },
         {
          "q": "The blank sheet of paper Challenger sends shows that he:",
@@ -21392,7 +22279,10 @@
          "answer": 0,
          "explain": "He reveals the route only in person, keeping control of the plan.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الورقة الفاضية بتوري إنه ماسك الترتيبات في إيده.",
+         "lesson_id": "e23"
         },
         {
          "q": "The different personalities in the team matter because they:",
@@ -21405,11 +22295,23 @@
          "answer": 1,
          "explain": "The assessment asks whether such a team was a wise decision and how the differences could help or harm.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "اختلاف الشخصيات مهم لأنه ممكن يساعد البعثة أو يضرها.",
+         "lesson_id": "e23"
         }
        ],
        "page": 45,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 3"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 3",
+       "skill": "criticism",
+       "skill_ar": "نقد",
+       "summary_ar": "الفصل الثالث: البروفيسور سمرلي بيوافق إنه يختبر ادعاءات تشالنجر بنفسه، والبعثة بتجمع تشالنجر وسمرلي وروكستون ومالون، وتشالنجر بيبعت ورقة فاضية وبعدين يظهر بنفسه في ماناوس.",
+       "ideas_ar": [
+        "سمرلي بيوافق يختبر الادعاءات بنفسه لأنه عالم متشكك عايز يتأكد.",
+        "البعثة بتضم تشالنجر وسمرلي واللورد جون روكستون ومالون.",
+        "تشالنجر بيبعت ورقة فاضية وبعدين يظهر في ماناوس بنفسه، وده معناه إنه ماسك الترتيبات في إيده.",
+        "التضاد بين تشالنجر وسمرلي تضاد بين مؤمن جسور ومتشكك حذر."
+       ]
       },
       {
        "id": "e24",
@@ -21433,7 +22335,10 @@
          "answer": 2,
          "explain": "The chapter moves the expedition from the ship to the canoe and then to walking.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "البعثة بتسيب السفينة وتكمل بالكانو وبعدين على الرجل.",
+         "lesson_id": "e24"
         },
         {
          "q": "The explorers reach the plateau by:",
@@ -21446,7 +22351,10 @@
          "answer": 3,
          "explain": "The tree across the gap is the way onto the plateau.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "وصلوا الهضبة بشجرة على برج صخري استخدموها كجسر.",
+         "lesson_id": "e24"
         },
         {
          "q": "Gomez destroys the tree bridge. The immediate result is that:",
@@ -21459,7 +22367,10 @@
          "answer": 0,
          "explain": "Destroying the bridge cuts off the only route back.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "تدمير الجسر قطع الطريق الوحيد للرجوع، فاتحبسوا على الهضبة.",
+         "lesson_id": "e24"
         },
         {
          "q": "Zambo and Gomez are presented as contrasting examples of:",
@@ -21472,7 +22383,10 @@
          "answer": 1,
          "explain": "The assessment names this contrast directly.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "زامبو وجوميز متقابلين كوفاء وخيانة.",
+         "lesson_id": "e24"
         },
         {
          "q": "Zambo's actions after the betrayal show that he:",
@@ -21485,7 +22399,10 @@
          "answer": 2,
          "explain": "Zambo stays on the explorers' side when help is most needed.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "زامبو فضل في صف البعثة وقت الحاجة.",
+         "lesson_id": "e24"
         },
         {
          "q": "After leaving the Esmeralda the explorers travel:",
@@ -21498,7 +22415,10 @@
          "answer": 3,
          "explain": "The chapter moves them from the ship to the canoe and then to walking.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "بعد إسميرالدا سافروا بالكانو وبعدين مشيًا.",
+         "lesson_id": "e24"
         },
         {
          "q": "The tree on the rock tower is used as:",
@@ -21511,7 +22431,10 @@
          "answer": 0,
          "explain": "The tree across the gap is the only way up.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الشجرة على البرج الصخري اتستخدمت كجسر للهضبة.",
+         "lesson_id": "e24"
         },
         {
          "q": "Gomez's act of destroying the bridge turns him into:",
@@ -21524,7 +22447,10 @@
          "answer": 1,
          "explain": "His act cuts the explorers off and marks him as the traitor.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "تدميره الجسر خلى منه الخاين في نظر البعثة.",
+         "lesson_id": "e24"
         },
         {
          "q": "Zambo's behaviour after the betrayal shows:",
@@ -21537,7 +22463,10 @@
          "answer": 2,
          "explain": "Zambo stays on the explorers' side when help matters most.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "سلوك زامبو بيوري وفاء استمر وقت الخطر.",
+         "lesson_id": "e24"
         },
         {
          "q": "The chapter's main contrast is between:",
@@ -21550,11 +22479,23 @@
          "answer": 3,
          "explain": "Zambo and Gomez are set against each other on exactly this line.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "التضاد الأساسي في الفصل بين الوفاء والخيانة.",
+         "lesson_id": "e24"
         }
        ],
        "page": 60,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 4"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 4",
+       "skill": "criticism",
+       "skill_ar": "نقد",
+       "summary_ar": "الفصل الرابع: البعثة بتسيب السفينة إسميرالدا وتكمل بالكانو وبعدين على رِجل، وبتوصل للهضبة عن طريق شجرة على برج صخري كجسر، وجوميز بيدمّر الجسر فيتحبسوا.",
+       "ideas_ar": [
+        "البعثة بتسيب إسميرالدا وتكمل بالكانو وبعدين على الرجل.",
+        "بتوصل للهضبة باستخدام شجرة على برج صخري كجسر.",
+        "جوميز بيدمّر جسر الشجرة، فالبعثة بتتحبس على الهضبة من غير طريق رجوع.",
+        "زامبو وجوميز بيتقابلوا كتضاد بين الوفاء والخيانة."
+       ]
       },
       {
        "id": "e25",
@@ -21578,7 +22519,10 @@
          "answer": 0,
          "explain": "The assessment book asks this directly (Chapter 5, Part 1, ص 79): explain how the iguanodons provide strong evidence that Challenger's story is true.",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "criticism",
+         "explain_ar": "الإيجوانودون الحية دليل قوي على إن قصة تشالنجر صح (سؤال مباشر من كتاب التقييم، فصل 5، ص79).",
+         "lesson_id": "e25"
         },
         {
          "q": "At the pterodactyl swamp the explorers:",
@@ -21591,7 +22535,10 @@
          "answer": 1,
          "explain": "The assessment book asks this directly (Chapter 5, Part 1, ص 79): what happens at the pterodactyl swamp, and why are the explorers forced to escape quickly.",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "criticism",
+         "explain_ar": "في مستنقع التيروداكتيل البعثة اتهاجمت فاضطرت تهرب بسرعة (سؤال من كتاب التقييم، ص79).",
+         "lesson_id": "e25"
         },
         {
          "q": "The damaged supplies at Fort Challenger suggest:",
@@ -21604,7 +22551,10 @@
          "answer": 2,
          "explain": "The assessment book asks this directly (Chapter 5, Part 1, ص 79): what do the damaged supplies at Fort Challenger suggest about another danger on the plateau.",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "criticism",
+         "explain_ar": "الإمدادات التالفة في حصن تشالنجر بتشير لخطر تاني على الهضبة (سؤال من كتاب التقييم، ص79).",
+         "lesson_id": "e25"
         },
         {
          "q": "Summerlee's reaction to the prehistoric animals shows:",
@@ -21617,7 +22567,10 @@
          "answer": 3,
          "explain": "His role changes once the evidence is in front of him.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "سمرلي، المتشكك، بقى مؤمن لما شاف الحيوانات بنفسه.",
+         "lesson_id": "e25"
         },
         {
          "q": "The chapter presents the lost world as:",
@@ -21630,7 +22583,10 @@
          "answer": 0,
          "explain": "The assessment names this double presentation as the chapter's main idea.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الفصل بيقدم العالم المفقود على إنه عجيب وخطير في نفس الوقت.",
+         "lesson_id": "e25"
         },
         {
          "q": "The first proof that Challenger was right comes from:",
@@ -21643,7 +22599,10 @@
          "answer": 1,
          "explain": "The animals seen on the plateau are the proof the expedition came for.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "أول دليل حقيقي هو الحيوانات الحية اللي شافوها على الهضبة.",
+         "lesson_id": "e25"
         },
         {
          "q": "Summerlee's change in the chapter is a change from:",
@@ -21656,7 +22615,10 @@
          "answer": 2,
          "explain": "The expedition's sceptic accepts the evidence once he sees it.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "تحوّل سمرلي من متشكك لمؤمن.",
+         "lesson_id": "e25"
         },
         {
          "q": "The pterodactyl encounter is dangerous because:",
@@ -21669,7 +22631,10 @@
          "answer": 3,
          "explain": "The encounter turns hostile and forces a fast retreat.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "المواجهة بقت عدائية فاضطروا ينسحبوا بسرعة.",
+         "lesson_id": "e25"
         },
         {
          "q": "The damaged supplies at Fort Challenger point to:",
@@ -21682,7 +22647,10 @@
          "answer": 0,
          "explain": "The damage warns of a threat beyond the animals already met.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "تلف الإمدادات بيحذّر من خطر تاني غير الحيوانات اللي قابلوها.",
+         "lesson_id": "e25"
         },
         {
          "q": "The chapter presents the lost world as:",
@@ -21695,11 +22663,23 @@
          "answer": 1,
          "explain": "The assessment names this double presentation as the chapter's main idea.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "criticism",
+         "explain_ar": "الفصل بيقدم العالم المفقود على إنه جميل وخطير في نفس الوقت.",
+         "lesson_id": "e25"
         }
        ],
        "page": 78,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Story: The Lost World, Chapter 5 (ص 79-82)"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Story: The Lost World, Chapter 5 (ص 79-82)",
+       "skill": "criticism",
+       "skill_ar": "نقد",
+       "summary_ar": "الفصل الخامس: الإيجوانودون بتبقى دليل قوي على صحة كلام تشالنجر، ومستنقع التيروداكتيل بيجبرهم على الهروب بسرعة، والإمدادات التالفة في حصن تشالنجر بتشير لخطر تاني، وسمرلي بيتحول من متشكك لمؤمن.",
+       "ideas_ar": [
+        "الإيجوانودون دليل قوي على إن قصة تشالنجر صح.",
+        "في مستنقع التيروداكتيل البعثة بتضطر تهرب بسرعة.",
+        "الإمدادات التالفة في حصن تشالنجر بتشير لخطر تاني على الهضبة.",
+        "سمرلي بيتحول من متشكك لمؤمن، والعالم المفقود بيتعرض على إنه عجيب وخطير في نفس الوقت."
+       ]
       }
      ]
     },
@@ -21728,7 +22708,10 @@
          "answer": 2,
          "explain": "This is item 3 of the Unit 4 weekly assessment (ص 51-52). The introduction sets the topic and the context; the other three sentences open a first point, mark a contrast, and close.",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "writing",
+         "explain_ar": "جملة المقدمة بتعلن موضوع المقال وتفتح الخط، زي «Today, physical activity is a major public focus» (سؤال من التقييم الأسبوعي للوحدة 4، ص51-52).",
+         "lesson_id": "w1"
         },
         {
          "q": "Which sentence provides an example supporting the first main reason why balanced diets matter?",
@@ -21741,7 +22724,10 @@
          "answer": 3,
          "explain": "This is item 4 on ص 52. «For instance» introduces the example that supports the reason; the others state a general claim, a counter-view and a separate factor.",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "writing",
+         "explain_ar": "«For instance» بتقدم المثال اللي بيدعم السبب الأول (ص52).",
+         "lesson_id": "w1"
         },
         {
          "q": "Which sentence is most suitable for beginning the second supporting body paragraph of an essay on fitness?",
@@ -21754,7 +22740,10 @@
          "answer": 0,
          "explain": "This is item 5 on ص 52. A second body paragraph opens by adding a further point, which «Furthermore» does; «To begin with» belongs to the first body paragraph, «However» marks a contrast and «In conclusion» closes the essay.",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "writing",
+         "explain_ar": "«Furthermore» بتضيف نقطة تانية، فبتناسب افتتاح فقرة الجسم التانية (ص52).",
+         "lesson_id": "w1"
         },
         {
          "q": "«In conclusion, healthy choices yield lasting benefits.» Which part of the essay does this sentence belong to?",
@@ -21767,7 +22756,10 @@
          "answer": 1,
          "explain": "The assessment offers this sentence as a distractor for a body-paragraph opening (ص 52), which shows its function: it closes the essay.",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "writing",
+         "explain_ar": "«In conclusion» بتختم المقال، مش بتفتح فقرة جسم.",
+         "lesson_id": "w1"
         },
         {
          "q": "«To begin with, regular training builds physical strength.» In an essay on fitness this sentence is suited to:",
@@ -21780,7 +22772,10 @@
          "answer": 2,
          "explain": "The assessment uses this sentence as the distractor for a second body paragraph (ص 52): «To begin with» marks the first supporting point.",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "writing",
+         "explain_ar": "«To begin with» بتفتح أول نقطة دعم في فقرة الجسم.",
+         "lesson_id": "w1"
         },
         {
          "q": "A paragraph's unity is broken when:",
@@ -21793,7 +22788,10 @@
          "answer": 3,
          "explain": "Unity means every sentence serves the main idea.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "وحدة البراجراف بتتكسر لما جملة تخدم فكرة مختلفة عن الفكرة الأساسية.",
+         "lesson_id": "w1"
         },
         {
          "q": "Which connector signals a contrasting point inside a paragraph?",
@@ -21806,7 +22804,10 @@
          "answer": 0,
          "explain": "However marks contrast, while the others add or sequence.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "However بتيجي للتعارض، أما الباقي فبيضيف أو بيرتب.",
+         "lesson_id": "w1"
         },
         {
          "q": "Which connector adds a further supporting point?",
@@ -21819,7 +22820,10 @@
          "answer": 1,
          "explain": "Furthermore adds a point rather than contrasting it.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "Furthermore بتضيف نقطة دعم جديدة.",
+         "lesson_id": "w1"
         },
         {
          "q": "The concluding sentence should not:",
@@ -21832,7 +22836,10 @@
          "answer": 2,
          "explain": "A new topic breaks unity and belongs in another paragraph.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "جملة الخاتمة مينفعش تفتح موضوع جديد، لأن ده بيكسر وحدة البراجراف.",
+         "lesson_id": "w1"
         },
         {
          "q": "The best order inside a paragraph is:",
@@ -21845,11 +22852,22 @@
          "answer": 3,
          "explain": "This is the structure the assessment's sentence-function items test.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "الترتيب الصح: جملة الموضوع، وبعدين جمل الدعم، وبعدين جملة الخاتمة.",
+         "lesson_id": "w1"
         }
        ],
        "page": 51,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, weekly assessment, Group A items 3-5 and Home Assessment (ص 51-52)"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, weekly assessment, Group A items 3-5 and Home Assessment (ص 51-52)",
+       "skill": "writing",
+       "skill_ar": "كتابة",
+       "summary_ar": "الدرس بيركّز على وظيفة الجملة جوه البراجراف والمقال: إمتى الجملة تكون مقدمة، وإمتى تدّي مثال، وإمتى تفتح فقرة جسم. وروابط زي First of all وFurthermore بتقول لك وظيفة الجملة.",
+       "ideas_ar": [
+        "التقييم بيسأل: أنهي جملة تصلح مقدمة، وأنهي جملة بتدّي مثال لدليل، وأنهي جملة بتفتح فقرة جسم.",
+        "الروابط بتحدد الوظيفة: First of all وTo begin with بيفتحوا أول نقطة، وFurthermore بيضيف نقطة، وHowever بيعارض، وIn short وIn conclusion بيقفلوا.",
+        "مكان الجملة في المقال بيتحدد بوظيفتها مش بطولها."
+       ]
       },
       {
        "id": "w2",
@@ -21872,7 +22890,10 @@
          "answer": 0,
          "explain": "The prompt names an Egyptian historical site and asks about its significance and memory.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "السؤال بيطلب موقعًا مصريًّا تاريخيًّا، وده نص المهمة.",
+         "lesson_id": "w2"
         },
         {
          "q": "The paragraph must explain:",
@@ -21885,7 +22906,10 @@
          "answer": 1,
          "explain": "These four elements are the prompt's own requirements.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "المطلوب: مكان الموقع، وأهميته، والذاكرة اللي بيحفظها، وليه لسه مهم — الأربعة دول شروط المهمة.",
+         "lesson_id": "w2"
         },
         {
          "q": "«At the foot of the plateau» is:",
@@ -21898,7 +22922,10 @@
          "answer": 2,
          "explain": "It begins with a preposition and answers the question «where?».",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "«At the foot of the plateau» عبارة جر بتبدأ بحرف جر وبترد على سؤال «فين؟».",
+         "lesson_id": "w2"
         },
         {
          "q": "«In the third century BC» is:",
@@ -21911,7 +22938,10 @@
          "answer": 3,
          "explain": "It answers the question «when?», so it is a phrase of time.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "«In the third century BC» بترد على سؤال «إمتى؟»، فهي عبارة زمن.",
+         "lesson_id": "w2"
         },
         {
          "q": "The task requires at least how many prepositional phrases of place and time?",
@@ -21924,7 +22954,10 @@
          "answer": 0,
          "explain": "The prompt says «at least THREE prepositional phrases of place and time».",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "المهمة بتقول «ثلاث عبارات جر على الأقل للمكان والزمان».",
+         "lesson_id": "w2"
         },
         {
          "q": "An analytical paragraph differs from a descriptive one because it:",
@@ -21937,7 +22970,10 @@
          "answer": 1,
          "explain": "Analysis explains why something matters; description only reports what is there.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "التحليل بيفسر الأهمية، أما الوصف فبيسرد الشكل بس.",
+         "lesson_id": "w2"
         },
         {
          "q": "«Near the temple of Karnak» answers the question:",
@@ -21950,7 +22986,10 @@
          "answer": 2,
          "explain": "It is a prepositional phrase of place.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "«Near the temple of Karnak» عبارة مكان بترد على «فين؟».",
+         "lesson_id": "w2"
         },
         {
          "q": "«During the New Kingdom» answers the question:",
@@ -21963,7 +23002,10 @@
          "answer": 3,
          "explain": "It is a prepositional phrase of time.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "«During the New Kingdom» عبارة زمن بترد على «إمتى؟».",
+         "lesson_id": "w2"
         },
         {
          "q": "The prompt's word limit for the analytical paragraph is:",
@@ -21976,7 +23018,10 @@
          "answer": 0,
          "explain": "The prompt states 150-180 words.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "المهمة بتحدد 150-180 كلمة.",
+         "lesson_id": "w2"
         },
         {
          "q": "Stating why a site «still matters today» requires:",
@@ -21989,11 +23034,22 @@
          "answer": 1,
          "explain": "The prompt asks for present relevance, which means a link between past and present.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "«لسه مهم النهاردة» معناها ربط الماضي بالحاضر.",
+         "lesson_id": "w2"
         }
        ],
        "page": 37,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 3, writing task (ص 37)"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 3, writing task (ص 37)",
+       "skill": "writing",
+       "skill_ar": "كتابة",
+       "summary_ar": "الدرس عن البراجراف التحليلي (150-180 كلمة): موقع مصري تاريخي، مكانه وأهميته والذاكرة اللي بيحفظها وليه لسه مهم، مع ثلاث عبارات جر على الأقل للمكان والزمان.",
+       "ideas_ar": [
+        "البراجراف التحليلي في الترم الأول بيطلب موقعًا مصريًّا تاريخيًّا: مكانه، وأهميته التاريخية، والذاكرة اللي بيحفظها، وليه لسه مهم.",
+        "لازم يستخدم ثلاث عبارات جر للمكان والزمان على الأقل (at the foot of، near، in the third century BC).",
+        "التحليل معناه تفسير الأهمية، مش وصف المكان بس."
+       ]
       },
       {
        "id": "w3",
@@ -22016,7 +23072,10 @@
          "answer": 2,
          "explain": "The prompt on ص 70 asks for a clear claim, reasons/evidence, an acknowledgement of an opposing view, and at least two cause-and-effect connectors.",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "writing",
+         "explain_ar": "المهمة بتطلب رابطين سبب ونتيجة على الأقل (ص70).",
+         "lesson_id": "w3"
         },
         {
          "q": "«Because», «as a result» and «therefore» are:",
@@ -22029,7 +23088,10 @@
          "answer": 3,
          "explain": "They link a cause to its result, which the climate-change task requires.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "because وas a result وtherefore بيربطوا السبب بالنتيجة.",
+         "lesson_id": "w3"
         },
         {
          "q": "A concession in an argument means:",
@@ -22042,7 +23104,10 @@
          "answer": 0,
          "explain": "A concession shows fairness and makes the argument stronger, and both Unit 5 tasks ask for one.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "التنازل معناه تعترف بالرأي الآخر قبل ما ترد عليه.",
+         "lesson_id": "w3"
         },
         {
          "q": "«largely», «frequently», «to a great extent» are:",
@@ -22055,7 +23120,10 @@
          "answer": 1,
          "explain": "They express how much or how often. The Unit 5 weekly assessment asks for them directly: «Use an adverb of degree» and «Use an adverb of frequency» (ص 78).",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "writing",
+         "explain_ar": "التعبيرات دي بتوري «لأي درجة» و«كام مرة»، يعني ظروف درجة وتكرار.",
+         "lesson_id": "w3"
         },
         {
          "q": "The Unit 5 paragraph on climate change asks the writer to argue that:",
@@ -22068,7 +23136,10 @@
          "answer": 2,
          "explain": "That is the claim the prompt sets out to argue, with evidence and a concession.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "المهمة بتطلب الحجة إن البشر مسؤولين أساسًا عن تغير المناخ، مع دليل وتنازل.",
+         "lesson_id": "w3"
         },
         {
          "q": "A claim in an argumentative paragraph must be:",
@@ -22081,7 +23152,10 @@
          "answer": 3,
          "explain": "A claim is a clear statement that evidence can support.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "الادعاء لازم يكون واضح وينفع تدعمه بدليل.",
+         "lesson_id": "w3"
         },
         {
          "q": "Evidence in an argumentative paragraph should be:",
@@ -22094,7 +23168,10 @@
          "answer": 0,
          "explain": "Specific relevant evidence carries the claim.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "الدليل لازم يكون مرتبط بالموضوع ومحدد.",
+         "lesson_id": "w3"
         },
         {
          "q": "Acknowledging an opposing view is valuable because it:",
@@ -22107,7 +23184,10 @@
          "answer": 1,
          "explain": "The concession makes the argument fairer and stronger.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "الاعتراف بالرأي الآخر بيوري إن الكاتب وزن الطرف التاني، فبيقوّي الحجة.",
+         "lesson_id": "w3"
         },
         {
          "q": "«Therefore» signals:",
@@ -22120,7 +23200,10 @@
          "answer": 2,
          "explain": "Therefore introduces the result drawn from what precedes.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "therefore بتقدم النتيجة أو الخاتمة المستخلصة.",
+         "lesson_id": "w3"
         },
         {
          "q": "Which sentence states a claim rather than an example?",
@@ -22133,11 +23216,22 @@
          "answer": 3,
          "explain": "Only the first is a position; the rest are evidence.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "الجملة الأولى موقف، والباقي أدلة بتدعمه.",
+         "lesson_id": "w3"
         }
        ],
        "page": 70,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 5, writing tasks (ص 70، 74) and Unit 5 weekly assessment (ص 78)"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 5, writing tasks (ص 70، 74) and Unit 5 weekly assessment (ص 78)",
+       "skill": "writing",
+       "skill_ar": "كتابة",
+       "summary_ar": "الدرس عن البراجراف الجدلي: ادعاء واضح، وأدلة، واعتراف بالرأي الآخر، وروابط السبب والنتيجة وظروف الدرجة والتكرار اللي بيطلبها الدرس.",
+       "ideas_ar": [
+        "البراجراف الجدلي بيعلن ادعاءً واضحًا ويدعمه بأسباب وأدلة ويعترف بالرأي الآخر قبل ما يرد عليه.",
+        "الوحدة الخامسة بتطلب روابط سبب ونتيجة (because، as a result، therefore) وظروف درجة وتكرار (largely، frequently، to a great extent).",
+        "التنازل (concession) بيقوّي الحجة لأنه بيوري إن الكاتب وزن الطرف التاني."
+       ]
       },
       {
        "id": "w4",
@@ -22160,7 +23254,10 @@
          "answer": 0,
          "explain": "Responsibility is the second half of the prompt.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "المهمة بتسأل عن المشروع المختار ومين المسؤول عن نجاحه.",
+         "lesson_id": "w4"
         },
         {
          "q": "A «To what extent» question requires the writer to:",
@@ -22173,7 +23270,10 @@
          "answer": 1,
          "explain": "«To what extent» asks for a position on a scale, so a judgment is required.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "سؤال «To what extent» بيطلب حكمًا واضحًا على مقياس، مش قائمة نقاط.",
+         "lesson_id": "w4"
         },
         {
          "q": "The required length of the essay is:",
@@ -22186,7 +23286,10 @@
          "answer": 2,
          "explain": "The prompt states 150-180 words.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "طول المقال المطلوب 150-180 كلمة.",
+         "lesson_id": "w4"
         },
         {
          "q": "The Unit 2 essay asks the writer to discuss personal responsibility as well as:",
@@ -22199,7 +23302,10 @@
          "answer": 3,
          "explain": "The prompt sets personal responsibility against structural support.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "المهمة بتقابل المسؤولية الشخصية بالدعم البنيوي.",
+         "lesson_id": "w4"
         },
         {
          "q": "A clear judgment in an analytical essay should be:",
@@ -22212,7 +23318,10 @@
          "answer": 0,
          "explain": "A judgment is only as strong as the reasoning and evidence that carry it.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "الحكم الواضح لازم يكون مدعوم بأسباب وأدلة على مدار المقال.",
+         "lesson_id": "w4"
         },
         {
          "q": "An analytical essay's introduction should:",
@@ -22225,7 +23334,10 @@
          "answer": 1,
          "explain": "The introduction announces the position and the line of the essay.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "المقدمة بتعلن الموقف وبتشير لهيكل المقال.",
+         "lesson_id": "w4"
         },
         {
          "q": "Each body paragraph in an analytical essay should:",
@@ -22238,7 +23350,10 @@
          "answer": 2,
          "explain": "One point per paragraph with support is the standard structure.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "كل فقرة جسم بتطوّر نقطة واحدة بدليل.",
+         "lesson_id": "w4"
         },
         {
          "q": "A judgement in the conclusion must be:",
@@ -22251,7 +23366,10 @@
          "answer": 3,
          "explain": "The conclusion's judgement must follow from what the essay argued.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "الحكم في الخاتمة لازم يكون متسق مع الحجة اللي في الجسم.",
+         "lesson_id": "w4"
         },
         {
          "q": "«Who should be responsible?» requires the writer to:",
@@ -22264,7 +23382,10 @@
          "answer": 0,
          "explain": "The prompt asks for a decision on responsibility plus a justification.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "سؤال «مين المسؤول؟» بيطلب تحديد الطرف المسؤول وتبرير الاختيار.",
+         "lesson_id": "w4"
         },
         {
          "q": "Staying within 150-180 words means:",
@@ -22277,11 +23398,22 @@
          "answer": 1,
          "explain": "The limit rewards concision, which the writing tasks test.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "حد 150-180 كلمة بيكافئ الإيجاز مع دعم كامل لكل جملة.",
+         "lesson_id": "w4"
         }
        ],
        "page": 9,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 1 and Unit 2, writing tasks (ص 9، 24، 35)"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 1 and Unit 2, writing tasks (ص 9، 24، 35)",
+       "skill": "essay",
+       "skill_ar": "مقال",
+       "summary_ar": "الدرس عن المقال التحليلي (150-180 كلمة): اختيار مشروع وتحديد المسؤول عن نجاحه، وأسئلة «لأي مدى» بتحتاج حكمًا واضحًا لا قائمة نقاط.",
+       "ideas_ar": [
+        "المقال التحليلي في الوحدتين الأولى والتانية بيسأل: أنهي مشروع يتختار ومين المسؤول عن نجاحه.",
+        "أسئلة «To what extent» بتحتاج حكمًا واضحًا مش قائمة نقاط.",
+        "المقال لازم يلتزم بـ150-180 كلمة وينتهي بحكم واضح."
+       ]
       },
       {
        "id": "w5",
@@ -22304,7 +23436,10 @@
          "answer": 2,
          "explain": "«Discursive» means the essay moves through more than one position before concluding.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "المقال الجدلي المتوازن بيمشي على أكتر من رأي قبل ما يختم.",
+         "lesson_id": "w5"
         },
         {
          "q": "The Unit 3 discursive essay is about:",
@@ -22317,7 +23452,10 @@
          "answer": 3,
          "explain": "That is the topic the prompt names.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "موضوع مقال الوحدة التالتة هو إزاي السوشيال ميديا بتوصل الاكتشافات المصرية للناس.",
+         "lesson_id": "w5"
         },
         {
          "q": "The Unit 4 discursive essay asks for examples from:",
@@ -22330,7 +23468,10 @@
          "answer": 0,
          "explain": "The prompt requires historical/media examples from Unit 3 and consumer examples from Unit 4.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "المهمة بتطلب أمثلة من الوحدة 3 والوحدة 4.",
+         "lesson_id": "w5"
         },
         {
          "q": "A balanced conclusion:",
@@ -22343,7 +23484,10 @@
          "answer": 1,
          "explain": "Balance means the conclusion reflects what was discussed and still reaches a position.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "الخاتمة المتوازنة بتوازن الآراء اللي اتناقشت وبتقول موقفًا.",
+         "lesson_id": "w5"
         },
         {
          "q": "A discursive essay differs from an argumentative one in that it:",
@@ -22356,7 +23500,10 @@
          "answer": 2,
          "explain": "Discursive writing moves through several views before reaching a conclusion.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "الفرق إنه بيفحص أكتر من رأي قبل ما يختم.",
+         "lesson_id": "w5"
         },
         {
          "q": "The balanced conclusion of a discursive essay should:",
@@ -22369,7 +23516,10 @@
          "answer": 3,
          "explain": "Balance plus a position is what the task requires.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "لازم تعكس الآراء اللي اتناقشت وفي نفس الوقت تقول موقفًا واضحًا.",
+         "lesson_id": "w5"
         },
         {
          "q": "Using examples from two units means the writer should:",
@@ -22382,7 +23532,10 @@
          "answer": 0,
          "explain": "The prompt requires examples from both, as in Unit 3 and Unit 4.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "استخدام أمثلة من وحدتين معناه تسحب دليل من المصدرين.",
+         "lesson_id": "w5"
         },
         {
          "q": "«On the one hand ... on the other hand» is used to:",
@@ -22395,7 +23548,10 @@
          "answer": 1,
          "explain": "The pair signals two sides, which is the discursive pattern.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "«On the one hand ... on the other hand» بتعرض جانبين للنقاش.",
+         "lesson_id": "w5"
         },
         {
          "q": "A weak discursive essay usually:",
@@ -22408,7 +23564,10 @@
          "answer": 2,
          "explain": "Without weighing, the essay is a list rather than a discussion.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "المقال الضعيف بيسرد آراء من غير ما يوازن بينها.",
+         "lesson_id": "w5"
         },
         {
          "q": "The Unit 4 discursive essay asks about:",
@@ -22421,11 +23580,22 @@
          "answer": 3,
          "explain": "That is the statement the prompt asks the writer to discuss.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "essay",
+         "explain_ar": "موضوع مقال الوحدة الرابعة هو إذا كان الناس بيقرروا أحسن لما يهدّوا ويفكروا.",
+         "lesson_id": "w5"
         }
        ],
        "page": 43,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 3 and Unit 4, writing tasks (ص 43، 68)"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 3 and Unit 4, writing tasks (ص 43، 68)",
+       "skill": "essay",
+       "skill_ar": "مقال",
+       "summary_ar": "الدرس عن المقال الجدلي المتوازن (discursive): بيناقش أكتر من رأي قبل ما يوصل لخاتمة متوازنة، وبيطلب أدلة من مصدرين مختلفين.",
+       "ideas_ar": [
+        "المقال الجدلي المتوازن بيناقش أكتر من رأي قبل ما يوصل لخاتمة متوازنة.",
+        "مهمة الوحدة التالتة بتطلب دليلًا من مصدرين: تغطية إعلامية للاكتشافات المصرية وأثر السوشيال ميديا.",
+        "مقال الوحدة الرابعة بيطلب أمثلة من وحدتين مختلفتين وخاتمة متوازنة."
+       ]
       },
       {
        "id": "w6",
@@ -22448,7 +23618,10 @@
          "answer": 0,
          "explain": "Two causes and two recommendations are the prompt's requirements.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "المهمة بتطلب سببين رئيسيين وتوصيتين واقعيتين.",
+         "lesson_id": "w6"
         },
         {
          "q": "«Fronting» means:",
@@ -22461,7 +23634,10 @@
          "answer": 1,
          "explain": "Fronting places a phrase at the start of the sentence to give it weight.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "التقديم (fronting) معناه نقل عنصر لأول الجملة عشان ياخد توكيد.",
+         "lesson_id": "w6"
         },
         {
          "q": "The tone of a formal report should be:",
@@ -22474,7 +23650,10 @@
          "answer": 2,
          "explain": "A report addresses the reader impersonally and avoids colloquial language.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "التقرير الرسمي بأسلوب رسمي وغير شخصي.",
+         "lesson_id": "w6"
         },
         {
          "q": "A formal report ends with:",
@@ -22487,7 +23666,10 @@
          "answer": 3,
          "explain": "The prompt asks for a clear conclusion after the recommendations.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "التقرير بينتهي بخاتمة واضحة بعد التوصيات.",
+         "lesson_id": "w6"
         },
         {
          "q": "A formal report should avoid:",
@@ -22500,7 +23682,10 @@
          "answer": 0,
          "explain": "Formality excludes slang and personal anecdote.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "الرسمي بيستبعد الحكايات الشخصية والعامية.",
+         "lesson_id": "w6"
         },
         {
          "q": "Recommendations in a report must be:",
@@ -22513,7 +23698,10 @@
          "answer": 1,
          "explain": "The prompt asks for realistic recommendations tied to the causes.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "التوصيات لازم تكون واقعية ومربوطة بالأسباب اللي اتحددت.",
+         "lesson_id": "w6"
         },
         {
          "q": "Which sentence uses fronting?",
@@ -22526,7 +23714,10 @@
          "answer": 2,
          "explain": "The fronted phrase «In schools across the city» opens the sentence for emphasis.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "«In schools across the city» اتنقلت لأول الجملة للتوكيد، وده التقديم.",
+         "lesson_id": "w6"
         },
         {
          "q": "The report's conclusion should:",
@@ -22539,7 +23730,10 @@
          "answer": 3,
          "explain": "A report's conclusion gathers what the report established.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "خاتمة التقرير بتلخص الأسباب والتوصيات.",
+         "lesson_id": "w6"
         },
         {
          "q": "A report on food waste should identify:",
@@ -22552,7 +23746,10 @@
          "answer": 0,
          "explain": "The prompt requires two main causes.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "تقرير هدر الطعام لازم يحدد سببين رئيسيين.",
+         "lesson_id": "w6"
         },
         {
          "q": "«It is recommended that schools ...» is appropriate in a report because it is:",
@@ -22565,11 +23762,22 @@
          "answer": 1,
          "explain": "The passive impersonal form suits formal report writing.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "الصيغة «It is recommended that» غير شخصية ورسمية، فبتناسب التقرير.",
+         "lesson_id": "w6"
         }
        ],
        "page": 51,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, writing task (ص 51)"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, writing task (ص 51)",
+       "skill": "writing",
+       "skill_ar": "كتابة",
+       "summary_ar": "الدرس عن التقرير الرسمي: هدر الطعام في المدرسة أو البيت أو المجتمع، بسببين وتوصيتين واقعيتين وخاتمة، مع مثال تقديم (fronting) على الأقل وأسلوب رسمي.",
+       "ideas_ar": [
+        "التقرير الرسمي في الوحدة الرابعة عن هدر الطعام في المدرسة أو البيت أو المجتمع.",
+        "لازم يحدد سببين رئيسيين ويقدم توصيتين واقعيتين وينتهي بخاتمة واضحة.",
+        "لازم يستخدم مثال تقديم (fronting) واحدًا على الأقل."
+       ]
       },
       {
        "id": "w7",
@@ -22592,7 +23800,10 @@
          "answer": 2,
          "explain": "The prompt requires a recommendation and the suitable audience.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "المراجعة لازم تنتهي بتوصية واضحة وبيان مين يناسبها التطبيق.",
+         "lesson_id": "w7"
         },
         {
          "q": "The review asks for at least:",
@@ -22605,7 +23816,10 @@
          "answer": 3,
          "explain": "Two benefits and two drawbacks are stated in the prompt.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "المهمة بتطلب ميزتين وعيبين على الأقل.",
+         "lesson_id": "w7"
         },
         {
          "q": "The drawbacks must include:",
@@ -22618,7 +23832,10 @@
          "answer": 0,
          "explain": "The prompt singles out design features that affect time and attention.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "العيوب لازم تشمل إزاي ميزات التصميم بتأثر على الوقت والانتباه.",
+         "lesson_id": "w7"
         },
         {
          "q": "The overall impression of the app should:",
@@ -22631,7 +23848,10 @@
          "answer": 1,
          "explain": "A review gives its overall impression early and then supports it with benefits and drawbacks.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "الانطباع العام بيتقال بوضوح في البداية، وبعدين بيتدعم.",
+         "lesson_id": "w7"
         },
         {
          "q": "A review's overall impression should come:",
@@ -22644,7 +23864,10 @@
          "answer": 2,
          "explain": "The impression is stated early and supported by benefits and drawbacks.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "الانطباع بيتقال في الأول وبعده المزايا والعيوب تدعمه.",
+         "lesson_id": "w7"
         },
         {
          "q": "A review is balanced when it:",
@@ -22657,7 +23880,10 @@
          "answer": 3,
          "explain": "Balance means both sides are present.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "المراجعة متوازنة لما فيها مزايا وعيوب مع بعض.",
+         "lesson_id": "w7"
         },
         {
          "q": "The recommendation in a review should:",
@@ -22670,7 +23896,10 @@
          "answer": 0,
          "explain": "The prompt requires a recommendation that names the suitable audience.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "التوصية لازم تقول التطبيق يناسب مين.",
+         "lesson_id": "w7"
         },
         {
          "q": "Design features matter in the review because they can:",
@@ -22683,7 +23912,10 @@
          "answer": 1,
          "explain": "The prompt singles out design features that affect time and attention.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "ميزات التصميم مهمة لأنها بتأثر على الوقت والانتباه.",
+         "lesson_id": "w7"
         },
         {
          "q": "«Two benefits, using specific examples» means:",
@@ -22696,7 +23928,10 @@
          "answer": 2,
          "explain": "Specific examples turn a claim about a benefit into evidence.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "«أمثلة محددة» معناها تسمي الميزة وتوريها شغالة في الواقع.",
+         "lesson_id": "w7"
         },
         {
          "q": "The review's tone should be:",
@@ -22709,11 +23944,22 @@
          "answer": 3,
          "explain": "A review evaluates clearly, giving reasons for its judgement.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "نبرة المراجعة تقييمية وواضحة، وبتدي أسباب للحكم.",
+         "lesson_id": "w7"
         }
        ],
        "page": 56,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, writing task (ص 56)"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, writing task (ص 56)",
+       "skill": "writing",
+       "skill_ar": "كتابة",
+       "summary_ar": "الدرس عن المراجعة (review): تطبيق أو منصة، انطباع عام، ميزتين بعينهم، عيبين، وتوصية بتقول التطبيق يناسب مين.",
+       "ideas_ar": [
+        "المراجعة في الوحدة الرابعة عن تطبيق سوشيال ميديا أو منصة رقمية.",
+        "لازم تسمّي التطبيق وتدي انطباعًا عامًّا وتوصف ميزتين على الأقل بأمثلة وتشرح عيبين على الأقل، ومنها ميزات التصميم اللي بتأثر على الوقت والانتباه.",
+        "بتنتهي بتوصية واضحة وبتقول التطبيق يناسب مين."
+       ]
       },
       {
        "id": "w8",
@@ -22736,7 +23982,10 @@
          "answer": 0,
          "explain": "These five requirements are the prompt's own list (ص 52).",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "writing",
+         "explain_ar": "المهمة بتطلب: عنوان قصير، رأي واضح، سببين بأمثلة أو أدلة، تنازل واحد، وخاتمة قوية (ص52).",
+         "lesson_id": "w8"
         },
         {
          "q": "The topic set for the opinion article is:",
@@ -22749,7 +23998,10 @@
          "answer": 1,
          "explain": "That is the question printed in the Home Assessment on ص 52.",
          "origin": "ministry",
-         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة"
+         "source": "سؤال وزاري — منصة الوزارة، من غير رقم صفحة",
+         "type": "writing",
+         "explain_ar": "الموضوع المطبوع في التقييم المنزلي ص52 هو: هل أسماء الماركات بتأثر على المراهقين أكتر من جودة المنتج؟",
+         "lesson_id": "w8"
         },
         {
          "q": "The headline of an opinion article should:",
@@ -22762,7 +24014,10 @@
          "answer": 2,
          "explain": "The prompt asks for a short headline alongside a clear opinion, so the headline announces the position rather than arguing it in full.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "العنوان بيشير للموقف باختصار، والفقرة الأولى بتعلنه صريح.",
+         "lesson_id": "w8"
         },
         {
          "q": "«One concession» in the opinion article means:",
@@ -22775,7 +24030,10 @@
          "answer": 3,
          "explain": "A concession states the other side once, which is what the prompt requires.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "التنازل معناه الاعتراف بالرأي الآخر مرة واحدة.",
+         "lesson_id": "w8"
         },
         {
          "q": "An opinion article needs a headline because it:",
@@ -22788,7 +24046,10 @@
          "answer": 0,
          "explain": "The headline announces the position; the opening paragraph states it plainly.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "العنوان بيشير للموقف باختصار قبل ما المقال يشرحه.",
+         "lesson_id": "w8"
         },
         {
          "q": "«Two reasons with examples or evidence» means the writer must:",
@@ -22801,7 +24062,10 @@
          "answer": 1,
          "explain": "Each reason needs support, which is what the prompt asks for.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "كل سبب لازم يكون مدعوم بحاجة ملموسة، وده اللي المهمة بتطلبه.",
+         "lesson_id": "w8"
         },
         {
          "q": "A concession in an opinion article:",
@@ -22814,7 +24078,10 @@
          "answer": 2,
          "explain": "The prompt requires one concession, not a surrender of the position.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "التنازل بيعترف بالطرف التاني مرة واحدة من غير ما يتخلى عن الموقف.",
+         "lesson_id": "w8"
         },
         {
          "q": "A strong conclusion in an opinion article:",
@@ -22827,7 +24094,10 @@
          "answer": 3,
          "explain": "The conclusion closes by reinforcing the opinion.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "الخاتمة القوية بتعيد تأكيد الموقف.",
+         "lesson_id": "w8"
         },
         {
          "q": "Which headline best fits an opinion article about brand names?",
@@ -22840,7 +24110,10 @@
          "answer": 0,
          "explain": "An opinion headline signals a position, which the first does.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "عنوان مقال الرأي لازم يشير لموقف، وأول عنوان بيعمل كده.",
+         "lesson_id": "w8"
         },
         {
          "q": "The opinion article's audience is:",
@@ -22853,11 +24126,22 @@
          "answer": 1,
          "explain": "The topic concerns teenagers and brand influence, so the article addresses general readers.",
          "origin": "practice",
-         "source": "تدريب من عندنا على منهج المادة"
+         "source": "تدريب من عندنا على منهج المادة",
+         "type": "writing",
+         "explain_ar": "الموضوع عن المراهقين وتأثير الماركات، فالجمهور مراهقين وقراء عامين.",
+         "lesson_id": "w8"
         }
        ],
        "page": 52,
-       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, Home Assessment (ص 52)"
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, Home Assessment (ص 52)",
+       "skill": "writing",
+       "skill_ar": "كتابة",
+       "summary_ar": "الدرس عن المقال الرأي (opinion article): عنوان قصير، ورأي واضح، وسببين بأدلة، وتنازل واحد، وخاتمة قوية، في حدود 150-180 كلمة.",
+       "ideas_ar": [
+        "التقييم المنزلي في الوحدة الرابعة بيطلب مقال رأي 150-180 كلمة عن أثر أسماء الماركات على المراهقين مقابل جودة المنتج.",
+        "لازم يكون فيه عنوان قصير ورأي واضح وسببين بأمثلة أو أدلة وتنازل واحد وخاتمة قوية.",
+        "العنوان والرأي وظيفتهم مختلفة: العنوان بيشير للموقف باختصار، والفقرة الأولى بتعلنه صريح."
+       ]
       }
      ]
     }
