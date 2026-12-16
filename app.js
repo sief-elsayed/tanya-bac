@@ -1593,10 +1593,15 @@ function renderIdeas(sid, secId, skillId) {
   if (useSkills) {
     var skOrder = {};
     skills.forEach(function (sk, i) { skOrder[sk] = i; });
-    items.sort(function (a, b) {
-      var x = skOrder[a.rule.skill], y = skOrder[b.rule.skill];
-      return (x === undefined ? 99 : x) - (y === undefined ? 99 : y);
-    });
+    items = items.map(function (it, i) { return { it: it, i: i }; }).sort(function (a, b) {
+      var x = skOrder[a.it.rule.skill], y = skOrder[b.it.rule.skill];
+      x = (x === undefined ? 99 : x); y = (y === undefined ? 99 : y);
+      if (x !== y) return x - y;
+      var ux = a.it.rule.unit === undefined ? 999 : +a.it.rule.unit;
+      var uy = b.it.rule.unit === undefined ? 999 : +b.it.rule.unit;
+      if (ux !== uy) return ux - uy;
+      return a.i - b.i;
+    }).map(function (x) { return x.it; });
   }
   if (sid && secId && sub) {
     var secObj = sectionById(sub, secId);
@@ -1654,7 +1659,7 @@ function renderIdeas(sid, secId, skillId) {
     view.innerHTML = html;
     return;
   }
-  var lastGroup = null;
+  var lastGroup = null, lastUnit = null;
   items.forEach(function (it) {
     var g = sid ? (useSkills && it.rule.skill ? skillLabel(it.rule.skill) : (it.rule.sec || '')) : it.sub.name;
     if (g !== lastGroup) {
@@ -1663,6 +1668,14 @@ function renderIdeas(sid, secId, skillId) {
         : 0;
       html += '<h2 class="section">' + esc(g || it.sub.name) + (gN ? ' <span class="cnt">(' + ar(gN) + ')</span>' : '') + '</h2>';
       lastGroup = g;
+      lastUnit = null;
+    }
+    if (sid && it.rule.unit !== undefined && it.rule.unit !== null && it.rule.unit !== '') {
+      if (it.rule.unit !== lastUnit) {
+        var uN = items.filter(function (x) { return x.rule.unit === it.rule.unit && x.rule.skill === it.rule.skill; }).length;
+        html += '<h3 class="subunit">الوحدة ' + esc(ar(it.rule.unit)) + ' <span class="cnt">(' + ar(uN) + ')</span></h3>';
+        lastUnit = it.rule.unit;
+      }
     }
     html += ruleCard(it.sub, it.rule, false);
   });

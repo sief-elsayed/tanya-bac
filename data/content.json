@@ -22818,427 +22818,644 @@
    ],
    "ideas": [
     {
-     "id": "en-g01",
-     "title": "Present simple",
-     "body": "Use it for habits, routines and general truths: «She studies every evening». Time markers: every day, usually, never.",
+     "id": "u1-participial-phrases",
+     "title": "Participial phrases",
+     "title_ar": "العبارات الوصفية بالمشتقات (participial phrases)",
+     "body": "A participial phrase begins with an -ing or -ed verb form and describes a noun or gives evidence. Example: 'Living in a busy city, many teenagers feel constant pressure.'",
+     "body_ar": "العبارة الوصفية بتبدأ بفعل + ing أو التصريف التالت (ed) وبتوصف اسم أو بتدي دليل. مثال: «عايشين في مدينة مزدحمة، كتير من المراهقين بيحسوا بضغط مستمر». بتختصر جملة كاملة وبتخلي الأسلوب أكاديمي.",
      "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 1",
+     "unit": "1",
+     "source": "Unit 1, Unit Overview, p.13; grammar box pp.24-25",
+     "page": 13,
      "tags": [
-      "tense",
-      "present"
-     ]
-    },
-    {
-     "id": "en-g02",
-     "title": "Present continuous",
-     "body": "Use it for actions happening now or around now: «He is studying». Markers: now, at the moment, these days.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 2",
-     "tags": [
-      "tense",
-      "present"
-     ]
-    },
-    {
-     "id": "en-g03",
-     "title": "Present perfect",
-     "body": "has/have + past participle. Links the past to now, with no finished past time stated: «She has bought three items».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 4",
-     "tags": [
-      "tense",
-      "perfect"
-     ]
-    },
-    {
-     "id": "en-g04",
-     "title": "Past simple",
-     "body": "Finished actions at a finished past time: «She bought it yesterday». If a past time is named, past simple is required.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 1",
-     "tags": [
-      "tense",
-      "past"
-     ]
-    },
-    {
-     "id": "en-g05",
-     "title": "Present perfect vs past simple",
-     "body": "Present perfect never takes a finished past marker: «has bought it yesterday» is wrong. With yesterday, in 2020, last week → past simple.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 4",
-     "tags": [
-      "confusion",
-      "tense"
-     ]
-    },
-    {
-     "id": "en-g06",
-     "title": "Past continuous",
-     "body": "was/were + -ing for an action in progress in the past, often interrupted: «I was cycling when it started to rain».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 4",
-     "tags": [
-      "tense",
-      "past"
-     ]
-    },
-    {
-     "id": "en-g07",
-     "title": "has or have",
-     "body": "Singular subject takes has; plural subject takes have: «He has written», «They have finished».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 4",
-     "tags": [
-      "agreement",
-      "confusion"
-     ]
-    },
-    {
-     "id": "en-g08",
-     "title": "Modals of possibility",
-     "body": "may, might, could show possibility, not certainty: «It might help to talk to someone».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 4",
-     "tags": [
-      "modal",
-      "possibility"
-     ]
-    },
-    {
-     "id": "en-g09",
-     "title": "Modals of recommendation",
-     "body": "should and ought to give advice: «Students should talk to a counsellor».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 4",
-     "tags": [
-      "modal",
-      "recommendation"
-     ]
-    },
-    {
-     "id": "en-g10",
-     "title": "should vs might",
-     "body": "should = recommendation; might = weak possibility. Never use might to give advice.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 2",
-     "tags": [
-      "confusion",
-      "modal"
-     ]
-    },
-    {
-     "id": "en-g11",
-     "title": "Relative clauses",
-     "body": "who for people, which for things, that for both, where for places: «students who sit for hours».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 2",
-     "tags": [
-      "clause",
-      "relative"
-     ]
-    },
-    {
-     "id": "en-g12",
-     "title": "Participle clauses",
-     "body": "An -ing or -ed clause describes the subject: «Working late, she forgot her meal».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 2",
-     "tags": [
-      "clause",
-      "participle"
-     ]
-    },
-    {
-     "id": "en-g13",
-     "title": "Verbs followed by a gerund",
-     "body": "enjoy, avoid, mind, finish take -ing: «She enjoys painting», not «enjoys to paint».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 2",
-     "tags": [
-      "verb-pattern",
-      "gerund"
-     ]
-    },
-    {
-     "id": "en-g14",
-     "title": "Verbs followed by the infinitive",
-     "body": "want, decide, hope, plan take to + base verb: «He decided to go».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 2",
-     "tags": [
-      "verb-pattern",
-      "infinitive"
-     ]
-    },
-    {
-     "id": "en-g15",
-     "title": "First conditional",
-     "body": "if + present simple, will + base verb for a real future possibility: «If it rains, we will stay».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 1",
-     "tags": [
-      "conditional"
-     ]
-    },
-    {
-     "id": "en-g16",
-     "title": "Second conditional",
-     "body": "if + past simple, would + base verb for an unreal present: «If I had time, I would join».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 3",
-     "tags": [
-      "conditional"
-     ]
-    },
-    {
-     "id": "en-g17",
-     "title": "Passive voice",
-     "body": "be + past participle when the doer is unknown or unimportant: «Food waste is thrown away daily».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 1",
-     "tags": [
-      "passive"
-     ]
-    },
-    {
-     "id": "en-g18",
-     "title": "Reported speech",
-     "body": "Move the tense back one step and change pronouns: «He said he had finished».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 4",
-     "tags": [
-      "reported"
-     ]
-    },
-    {
-     "id": "en-g19",
-     "title": "Comparatives and superlatives",
-     "body": "Short adjectives: -er/-est; long adjectives: more/most. Irregular: good → better → best.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 2",
-     "tags": [
-      "adjective"
-     ]
-    },
-    {
-     "id": "en-g20",
-     "title": "in with years and months",
-     "body": "in 1952, in July, in the 20th century — in with a period, not a day.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 1",
-     "tags": [
-      "preposition",
-      "time"
-     ]
-    },
-    {
-     "id": "en-g21",
-     "title": "on with days and dates",
-     "body": "on 23 July, on Monday, on my birthday — on with a specific day.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 1",
-     "tags": [
-      "preposition",
-      "time"
-     ]
-    },
-    {
-     "id": "en-g22",
-     "title": "at with clock times",
-     "body": "at 7 o'clock, at noon, at night — at with a point of time.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 1",
-     "tags": [
-      "preposition",
-      "time"
-     ]
-    },
-    {
-     "id": "en-g23",
-     "title": "during and for",
-     "body": "during + noun (during the revolution); for + length of time (for three years).",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 1",
-     "tags": [
-      "preposition",
-      "time",
-      "confusion"
-     ]
-    },
-    {
-     "id": "en-g24",
-     "title": "due to vs because",
-     "body": "due to + noun phrase; because/since + clause with subject and verb.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 1",
-     "tags": [
-      "connector",
-      "confusion"
-     ]
-    },
-    {
-     "id": "en-g25",
-     "title": "Articles a / an / the",
-     "body": "a/an for a non-specific singular countable noun; the for something already known or unique.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 3",
-     "tags": [
-      "article"
-     ]
-    },
-    {
-     "id": "en-g26",
-     "title": "Quantifiers",
-     "body": "some in positive statements, any in negatives and questions; much with uncountable, many with countable.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 1",
-     "tags": [
-      "quantifier",
-      "confusion"
-     ]
-    },
-    {
-     "id": "en-g27",
-     "title": "Word formation families",
-     "body": "Learn the family, not the word: significance → significant; participate → participation; compete → competition/competitor.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 3",
-     "tags": [
-      "vocabulary",
-      "grammar"
-     ]
-    },
-    {
-     "id": "en-g28",
-     "title": "Adverbs of frequency",
-     "body": "regularly, often, rarely answer «how often?» and usually sit before the main verb.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 3",
-     "tags": [
-      "adverb"
-     ]
-    },
-    {
-     "id": "en-g29",
-     "title": "Adverbs of degree",
-     "body": "significantly, greatly, slightly answer «to what extent?» and modify verbs or adjectives.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 3",
-     "tags": [
-      "adverb",
-      "confusion"
-     ]
-    },
-    {
-     "id": "en-g30",
-     "title": "Question forms",
-     "body": "Auxiliary before subject: «Has she finished?», «Do they recycle?». In the present perfect, has/have comes first.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 4",
-     "tags": [
-      "question"
-     ]
-    },
-    {
-     "id": "en-g31",
-     "title": "Negation",
-     "body": "Use the correct auxiliary: don't/doesn't/didn't, isn't/aren't, hasn't/haven't, won't, shouldn't.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 3",
-     "tags": [
-      "negation"
-     ]
-    },
-    {
-     "id": "en-g32",
-     "title": "there is / there are",
-     "body": "there is + singular, there are + plural; there was/were in the past.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 1",
-     "tags": [
-      "structure"
-     ]
-    },
-    {
-     "id": "en-g33",
-     "title": "used to",
-     "body": "Past habit that has stopped: «People used to shop in markets». Not used for present habits.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 4",
-     "tags": [
-      "structure",
-      "past"
-     ]
-    },
-    {
-     "id": "en-g34",
-     "title": "so vs such",
-     "body": "so + adjective (so large); such + (a/an) + adjective + noun (such a large area).",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 2",
-     "tags": [
-      "confusion",
-      "structure"
-     ]
-    },
-    {
-     "id": "en-g35",
-     "title": "although vs despite",
-     "body": "although + clause; despite/in spite of + noun or -ing.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 1",
-     "tags": [
-      "connector",
-      "confusion"
-     ]
-    },
-    {
-     "id": "en-g36",
-     "title": "Cause and effect connectors",
-     "body": "because, since, as, due to, therefore, as a result, consequently — the last three introduce the result.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 1",
-     "tags": [
-      "connector"
-     ]
-    },
-    {
-     "id": "en-g37",
-     "title": "Contrast connectors",
-     "body": "however, although, whereas, on the other hand, in spite of — each marks a different kind of contrast.",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 2",
-     "tags": [
-      "connector"
-     ]
-    },
-    {
-     "id": "en-g38",
-     "title": "Fronting",
-     "body": "Move a phrase to the start of the sentence to emphasise it: «As a result of food waste, schools lose money».",
-     "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 1",
-     "tags": [
-      "structure",
+      "grammar",
+      "phrases",
       "writing"
      ]
     },
     {
-     "id": "en-g39",
-     "title": "Absolutes weaken a claim",
-     "body": "always, never, everyone, only make a claim easy to attack; hedges (some, may, often) make it defensible.",
+     "id": "u1-relative-clauses",
+     "title": "Relative clauses",
+     "title_ar": "جمل الوصل (relative clauses)",
+     "body": "A relative clause adds information about a noun using who, which, that, whose or where. Defining clauses are needed to identify the noun; non-defining clauses add extra information between commas. Example: 'The app, which was designed for students, removes likes.'",
+     "body_ar": "جملة الوصل بتضيف معلومة عن اسم باستخدام who (للأشخاص) أو which (للأشياء) أو that أو whose (للملكية) أو where (للمكان). لو الجملة محدِّدة (defining) بتبقى ضرورية لتحديد الاسم ومن غير فواصل، ولو غير محدِّدة (non-defining) بتبقى معلومة زيادة بين فاصلتين ومبنستعملش معاها that. مثال: «التطبيق، اللي اتصمم للطلبة، شال خاصية اللايكات».",
      "skill": "grammar",
-     "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 1",
+     "unit": "1",
+     "source": "Unit 1, Unit Overview, p.13; grammar box pp.24-25",
+     "page": 13,
      "tags": [
+      "grammar",
+      "clauses",
+      "writing"
+     ]
+    },
+    {
+     "id": "u1-first-conditional",
+     "title": "First conditional (real future)",
+     "title_ar": "الجملة الشرطية الأولى (الشرط الواقعي)",
+     "body": "If + present simple, ... will + base verb. It is used for a real or likely future result. Example: 'If schools offer counseling, stress levels will fall.'",
+     "body_ar": "If + المضارع البسيط، وبعدها will + الفعل الأساسي. بتستخدم لنتيجة مستقبلية واقعية أو محتملة. مثال: «لو المدارس وفّرت إرشاد نفسي، الضغط هينزل».",
+     "skill": "grammar",
+     "unit": "1",
+     "source": "Unit 1, Unit Overview, p.13; grammar box p.34",
+     "page": 13,
+     "tags": [
+      "grammar",
+      "conditionals"
+     ]
+    },
+    {
+     "id": "u1-second-conditional",
+     "title": "Second conditional (hypothetical)",
+     "title_ar": "الجملة الشرطية الثانية (الافتراض)",
+     "body": "If + past simple, ... would + base verb. It describes an imaginary or unlikely present situation. Example: 'If more schools offered free clubs, fewer students would feel isolated.'",
+     "body_ar": "If + الماضي البسيط، وبعدها would + الفعل الأساسي. بتوصف موقف خيالي أو غير محتمل في الحاضر. مثال: «لو مدارس أكتر كانت بتوفر أنشطة مجانية، طلبة أقل كانوا حسّوا بالعزلة».",
+     "skill": "grammar",
+     "unit": "1",
+     "source": "Unit 1, Unit Overview, p.13; grammar box p.34",
+     "page": 13,
+     "tags": [
+      "grammar",
+      "conditionals"
+     ]
+    },
+    {
+     "id": "u1-third-conditional",
+     "title": "Third conditional (unreal past)",
+     "title_ar": "الجملة الشرطية الثالثة (الماضي غير الواقعي)",
+     "body": "If + past perfect, ... would have + past participle. It describes an imagined past that did not happen. Example: 'If the study had included a larger sample, the results would have been stronger.'",
+     "body_ar": "If + الماضي التام (had + التصريف التالت)، وبعدها would have + التصريف التالت. بتوصف ماضي متخيل محصلش. مثال: «لو الدراسة كانت شملت عينة أكبر، النتايج كانت هتبقى أقوى».",
+     "skill": "grammar",
+     "unit": "1",
+     "source": "Unit 1, Unit Overview, p.13; grammar box p.34",
+     "page": 13,
+     "tags": [
+      "grammar",
+      "conditionals"
+     ]
+    },
+    {
+     "id": "u1-hedging",
+     "title": "Hedging language",
+     "title_ar": "لغة التحوّط (hedging)",
+     "body": "Hedging makes a claim careful instead of absolute, using may, might, can, some, often, tends to. Example: 'Some students may find an early routine helpful.'",
+     "body_ar": "التحوّط بيخلي الكلام حذر مش مطلق، باستخدام may وmight وcan وsome وoften وtends to. مثال: «بعض الطلبة ممكن يلاقوا الروتين المبكر مفيد». بنستخدمها عشان نتجنب التعميم.",
+     "skill": "grammar",
+     "unit": "1",
+     "source": "Unit 1, Unit Overview, p.13",
+     "page": 13,
+     "tags": [
+      "grammar",
       "writing",
-      "confusion"
+      "hedging"
+     ]
+    },
+    {
+     "id": "u1-persuasive-language",
+     "title": "Persuasive and evaluative language",
+     "title_ar": "لغة الإقناع والتقييم",
+     "body": "Persuasive texts use intensifiers (absolutely, completely), absolute words (always, only, everyone) and rhetorical questions to push the reader. Evaluative language judges (effective, harmful, valuable).",
+     "body_ar": "النصوص الإقناعية بتستخدم أدوات توكيد (absolutely، completely) وكلمات مطلقة (always، only، everyone) وأسئلة بلاغية عشان تدفع القارئ لرأي معين. ولغة التقييم بتحكم على الحاجة (effective، harmful، valuable).",
+     "skill": "grammar",
+     "unit": "1",
+     "source": "Unit 1, Unit Overview, p.13",
+     "page": 13,
+     "tags": [
+      "grammar",
+      "writing",
+      "persuasion"
+     ]
+    },
+    {
+     "id": "u2-gerund-after-verbs",
+     "title": "Gerunds after verbs",
+     "title_ar": "المصدر بـ ing بعد الأفعال (gerund)",
+     "body": "Some verbs are followed by a gerund: enjoy, avoid, mind, suggest, keep, finish. Example: 'She enjoys creating short films.'",
+     "body_ar": "فيه أفعال بعدها لازم يجي المصدر بـ ing: enjoy وavoid وmind وsuggest وkeep وfinish. مثال: «هي بتحب تعمل أفلام قصيرة». مش صح نقول enjoy to create.",
+     "skill": "grammar",
+     "unit": "2",
+     "source": "Unit 2, Unit Overview, p.40; grammar box p.51",
+     "page": 40,
+     "tags": [
+      "grammar",
+      "gerund",
+      "infinitive"
+     ]
+    },
+    {
+     "id": "u2-gerund-after-prepositions",
+     "title": "Gerunds after prepositions",
+     "title_ar": "المصدر بـ ing بعد حروف الجر",
+     "body": "After a preposition the verb takes -ing: interested in learning, good at drawing, instead of watching.",
+     "body_ar": "بعد حرف الجر الفعل بياخد ing: interested in learning، good at drawing، instead of watching. القاعدة دي بتتسأل كتير في الامتحان.",
+     "skill": "grammar",
+     "unit": "2",
+     "source": "Unit 2, Unit Overview, p.40",
+     "page": 40,
+     "tags": [
+      "grammar",
+      "gerund",
+      "prepositions"
+     ]
+    },
+    {
+     "id": "u2-gerund-after-adjectives",
+     "title": "Gerunds after adjective + preposition",
+     "title_ar": "المصدر بـ ing بعد صفة وحرف جر",
+     "body": "Adjective + preposition + -ing: 'She is capable of solving problems' and 'They are keen on joining the club.'",
+     "body_ar": "صفة + حرف جر + فعل بـ ing: «قادرة على حل المشاكل» و«متشوقين للانضمام للنادي». لو شلت حرف الجر مش هتعرف تحط الفعل صح.",
+     "skill": "grammar",
+     "unit": "2",
+     "source": "Unit 2, Unit Overview, p.40",
+     "page": 40,
+     "tags": [
+      "grammar",
+      "gerund",
+      "adjectives"
+     ]
+    },
+    {
+     "id": "u2-infinitives",
+     "title": "Infinitives after verbs and adjectives",
+     "title_ar": "المصدر بـ to بعد الأفعال والصفات",
+     "body": "Some verbs and adjectives take to + base verb: decide to join, want to improve, difficult to maintain, easy to forget. Example: 'He decided to take up cycling.'",
+     "body_ar": "فيه أفعال وصفات بعدها to + الفعل الأساسي: decide to join، want to improve، difficult to maintain، easy to forget. مثال: «قرر يبدأ يركب عجلة». الفرق بينها وبين الـgerund بيتوقف على الفعل اللي قبلها.",
+     "skill": "grammar",
+     "unit": "2",
+     "source": "Unit 2, Unit Overview, p.40; grammar box p.51",
+     "page": 40,
+     "tags": [
+      "grammar",
+      "infinitive"
+     ]
+    },
+    {
+     "id": "u3-prep-place",
+     "title": "Prepositional phrases of place",
+     "title_ar": "عبارات الجر للمكان",
+     "body": "Prepositional phrases of place say where: at the foot of, on the edge of, in the heart of, near, opposite. Example: 'The temple stands at the foot of the cliffs.'",
+     "body_ar": "عبارة الجر للمكان بتقول فين: at the foot of (عند سفح)، on the edge of (على حافة)، in the heart of (في قلب)، near، opposite. مثال: «المعبد واقف عند سفح الجبال».",
+     "skill": "grammar",
+     "unit": "3",
+     "source": "Unit 3, Unit Overview, p.75",
+     "page": 75,
+     "tags": [
+      "grammar",
+      "prepositions",
+      "writing"
+     ]
+    },
+    {
+     "id": "u3-prep-time",
+     "title": "Prepositional phrases of time",
+     "title_ar": "عبارات الجر للزمان",
+     "body": "Prepositional phrases of time say when or for how long: in the third century BC, on 25 December, during the excavation, for two years.",
+     "body_ar": "عبارة الجر للزمان بتقول إمتى أو لمدة قد إيه: in the third century BC (في القرن التالت قبل الميلاد)، on 25 December، during the excavation (أثناء الحفر)، for two years (لمدة سنتين). in للقرون والسنوات، وon للتواريخ والأيام.",
+     "skill": "grammar",
+     "unit": "3",
+     "source": "Unit 3, Unit Overview, p.75",
+     "page": 75,
+     "tags": [
+      "grammar",
+      "prepositions",
+      "writing"
+     ]
+    },
+    {
+     "id": "u3-concession-clause",
+     "title": "Concession with although / though / even though",
+     "title_ar": "التنازل بـ although / though / even though",
+     "body": "Although, though and even though are followed by a full clause: 'Although the museum is new, it already attracts visitors.'",
+     "body_ar": "although وthough وeven though بعدهم جملة كاملة (فاعل + فعل): «مع إن المتحف جديد، هو بيجذب زوار بالفعل». مش بنحط بعدهم اسم لوحده.",
+     "skill": "grammar",
+     "unit": "3",
+     "source": "Unit 3, Unit Overview, p.75; grammar box p.86",
+     "page": 75,
+     "tags": [
+      "grammar",
+      "concession",
+      "clauses"
+     ]
+    },
+    {
+     "id": "u3-concession-despite",
+     "title": "Concession with despite / in spite of",
+     "title_ar": "التنازل بـ despite / in spite of",
+     "body": "Despite and in spite of are followed by a noun or an -ing form, not a clause: 'Despite its modern design, the GEM places history at its centre.'",
+     "body_ar": "despite وin spite of بعدهم اسم أو فعل بـ ing، مش جملة كاملة: «رغم تصميمه الحديث، المتحف المصري الكبير بيحط التاريخ في مركزه». لو عايز تحط جملة كاملة استخدم although.",
+     "skill": "grammar",
+     "unit": "3",
+     "source": "Unit 3, Unit Overview, p.75; grammar box p.86",
+     "page": 75,
+     "tags": [
+      "grammar",
+      "concession",
+      "prepositions"
+     ]
+    },
+    {
+     "id": "u4-present-perfect",
+     "title": "Present perfect: form and use",
+     "title_ar": "المضارع التام: التكوين والاستخدام",
+     "body": "have / has + past participle. It links a past action to the present: 'Food waste has become a serious problem.'",
+     "body_ar": "have أو has + التصريف التالت للفعل. بيربط فعل حصل في الماضي بنتيجة موجودة دلوقتي: «هدر الطعام بقى مشكلة خطيرة». has مع المفرد وhave مع الجمع وI/you/we/they.",
+     "skill": "grammar",
+     "unit": "4",
+     "source": "Unit 4, Unit Overview, p.103",
+     "page": 103,
+     "tags": [
+      "grammar",
+      "tenses",
+      "present perfect"
+     ]
+    },
+    {
+     "id": "u4-present-perfect-time",
+     "title": "Present perfect with for, since, just, already, yet",
+     "title_ar": "المضارع التام مع for / since / just / already / yet",
+     "body": "Use for + period (for three years), since + starting point (since 2020), just/already in positive sentences, yet in negatives and questions.",
+     "body_ar": "for + مدة (لمدة تلات سنين)، since + نقطة بداية (من 2020)، just وalready في الجمل المثبتة، وyet في المنفي والسؤال. مبنستعملش الماضي البسيط مع since + نقطة بداية.",
+     "skill": "grammar",
+     "unit": "4",
+     "source": "Unit 4, Unit Overview, p.103",
+     "page": 103,
+     "tags": [
+      "grammar",
+      "tenses",
+      "present perfect"
+     ]
+    },
+    {
+     "id": "u4-linking-words",
+     "title": "Linking words",
+     "title_ar": "روابط الكلام (linking words)",
+     "body": "Linking words connect ideas: addition (moreover, in addition), contrast (however, on the other hand), cause (because, due to), result (therefore, as a result).",
+     "body_ar": "روابط الكلام بتوصل الأفكار: الإضافة (moreover، in addition)، التعارض (however، on the other hand)، السبب (because، due to)، النتيجة (therefore، as a result). اختيار الرابط الصح بيبين العلاقة بين الجملتين.",
+     "skill": "grammar",
+     "unit": "4",
+     "source": "Unit 4, Unit Overview, p.103",
+     "page": 103,
+     "tags": [
+      "grammar",
+      "connectors",
+      "writing"
+     ]
+    },
+    {
+     "id": "u4-fronting",
+     "title": "Fronting for emphasis",
+     "title_ar": "تقديم العنصر في أول الجملة (fronting)",
+     "body": "Fronting moves a phrase to the start of the sentence to emphasise it: 'As a result of food waste, schools lose money every day.'",
+     "body_ar": "التقديم معناه إنك تنقل عبارة لأول الجملة عشان توكّدها: «نتيجة لهدر الطعام، المدارس بتخسر فلوس كل يوم». التقديم بيدي توكيد في الأسلوب الرسمي.",
+     "skill": "grammar",
+     "unit": "4",
+     "source": "Unit 4, Unit Overview, p.103",
+     "page": 103,
+     "tags": [
+      "grammar",
+      "writing",
+      "emphasis"
+     ]
+    },
+    {
+     "id": "u5-cause-noun",
+     "title": "Cause and effect with because of / due to",
+     "title_ar": "السبب والنتيجة بـ because of / due to",
+     "body": "Because of and due to are followed by a noun or noun phrase: 'Due to rising temperatures, crops fail.' For a full clause use because.",
+     "body_ar": "because of وdue to بعدهم اسم أو عبارة اسمية: «بسبب ارتفاع الحرارة، المحاصيل بتفشل». لو عايز تحط جملة كاملة استخدم because.",
+     "skill": "grammar",
+     "unit": "5",
+     "source": "Unit 5, Unit Overview, p.141",
+     "page": 141,
+     "tags": [
+      "grammar",
+      "connectors",
+      "cause effect"
+     ]
+    },
+    {
+     "id": "u5-cause-result",
+     "title": "Cause and effect with as a result / leads to",
+     "title_ar": "السبب والنتيجة بـ as a result / leads to",
+     "body": "As a result introduces the result of a previous sentence; leads to joins a cause to its result inside one sentence: 'Burning fossil fuels leads to higher emissions.'",
+     "body_ar": "as a result بتقدم نتيجة الجملة اللي قبلها؛ وleads to بتربط السبب بالنتيجة جوه جملة واحدة: «حرق الوقود الأحفوري بيؤدي لزيادة الانبعاثات». therefore كمان بتستخدم للنتيجة الرسمية.",
+     "skill": "grammar",
+     "unit": "5",
+     "source": "Unit 5, Unit Overview, p.141",
+     "page": 141,
+     "tags": [
+      "grammar",
+      "connectors",
+      "cause effect"
+     ]
+    },
+    {
+     "id": "u5-adverbs-degree",
+     "title": "Adverbials of degree",
+     "title_ar": "ظروف الدرجة",
+     "body": "Adverbials of degree answer 'to what extent': significantly, slightly, greatly, considerably. Example: 'Emissions have fallen significantly.'",
+     "body_ar": "ظروف الدرجة بترد على سؤال «لأي درجة»: significantly (بشكل ملحوظ)، slightly (بشكل بسيط)، greatly، considerably. مثال: «الانبعاثات نزلت بشكل ملحوظ».",
+     "skill": "grammar",
+     "unit": "5",
+     "source": "Unit 5, Unit Overview, p.141",
+     "page": 141,
+     "tags": [
+      "grammar",
+      "adverbs"
+     ]
+    },
+    {
+     "id": "u5-adverbs-frequency",
+     "title": "Adverbials of frequency",
+     "title_ar": "ظروف التكرار",
+     "body": "Adverbials of frequency answer 'how often': regularly, frequently, occasionally, rarely, every day.",
+     "body_ar": "ظروف التكرار بترد على سؤال «كام مرة»: regularly (بانتظام)، frequently (كثيرًا)، occasionally (أحيانًا)، rarely (نادرًا)، every day. مكانها غالبًا قبل الفعل الأساسي وبعد فعل be.",
+     "skill": "grammar",
+     "unit": "5",
+     "source": "Unit 5, Unit Overview, p.141",
+     "page": 141,
+     "tags": [
+      "grammar",
+      "adverbs"
+     ]
+    },
+    {
+     "id": "u6-reported-statements",
+     "title": "Reported statements and tense backshift",
+     "title_ar": "الكلام المنقول والرجوع بالزمن (backshift)",
+     "body": "When the reporting verb is in the past, the reported verb moves one step back: present becomes past, past becomes past perfect, will becomes would. Example: \"He said (that) the river was shared.\"",
+     "body_ar": "لما فعل القول يكون في الماضي، الفعل المنقول بيرجع خطوة للورا: المضارع يبقى ماضي، والماضي يبقى ماضي تام، وwill تبقى would. مثال: «قال إن النهر مشترك». كمان الضمائر وظروف الزمان بتتغير (today → that day).",
+     "skill": "grammar",
+     "unit": "6",
+     "source": "Unit 6, Unit Overview, p.7",
+     "page": 7,
+     "tags": [
+      "grammar",
+      "reported speech"
+     ]
+    },
+    {
+     "id": "u6-say-tell",
+     "title": "say and tell",
+     "title_ar": "الفرق بين say وtell",
+     "body": "Tell needs a person after it (tell someone something); say does not (say something). Example: 'She told the class that the lake was shrinking.'",
+     "body_ar": "tell لازم بعدها شخص (tell someone something)، أما say فبعدها الكلام مباشرة (say something). مثال: «قالت للفصل إن البحيرة بتقل». tell me / tell us صح، لكن say me غلط.",
+     "skill": "grammar",
+     "unit": "6",
+     "source": "Unit 6, Unit Overview, p.7",
+     "page": 7,
+     "tags": [
+      "grammar",
+      "reported speech",
+      "verbs"
+     ]
+    },
+    {
+     "id": "u6-reported-questions",
+     "title": "Reported questions",
+     "title_ar": "السؤال المنقول",
+     "body": "Reported questions use asked + if/whether for yes-no questions, or the question word, with statement word order and no question mark: 'He asked whether the birds returned.'",
+     "body_ar": "السؤال المنقول بيستخدم asked + if أو whether في أسئلة نعم/لا، أو أداة الاستفهام، وبترتيب الجملة العادية ومن غير علامة استفهام: «سأل إذا كانت الطيور رجعت». مبنقولش asked did he.",
+     "skill": "grammar",
+     "unit": "6",
+     "source": "Unit 6, Unit Overview, p.7",
+     "page": 7,
+     "tags": [
+      "grammar",
+      "reported speech",
+      "questions"
+     ]
+    },
+    {
+     "id": "u6-reported-commands",
+     "title": "Reported commands and requests",
+     "title_ar": "الأمر والطلب المنقول",
+     "body": "Reported commands use told someone to + verb; negative commands use told someone not to + verb. Requests use asked someone to + verb.",
+     "body_ar": "الأمر المنقول بيستخدم told someone to + الفعل؛ والنهي told someone not to + الفعل. والطلب بيستخدم asked someone to + الفعل. مثال: «طلب منهم إنهم ميقطعوش الشجر» = He told them not to cut the trees.",
+     "skill": "grammar",
+     "unit": "6",
+     "source": "Unit 6, Unit Overview, p.7",
+     "page": 7,
+     "tags": [
+      "grammar",
+      "reported speech",
+      "commands"
+     ]
+    },
+    {
+     "id": "u7-used-to",
+     "title": "used to for past habits",
+     "title_ar": "used to للعادات في الماضي",
+     "body": "used to + base verb describes a habit or state in the past that is no longer true: 'She used to paint every weekend.' Questions and negatives use did: 'Did you use to play?'",
+     "body_ar": "used to + الفعل الأساسي بتوصف عادة أو حالة في الماضي مبقتش موجودة: «كانت بترسم كل ويك إند». في السؤال والمنفي بنستخدم did وبترجع used: «Did you use to play?» و«I didn't use to play».",
+     "skill": "grammar",
+     "unit": "7",
+     "source": "Unit 7, Unit Overview, p.41",
+     "page": 41,
+     "tags": [
+      "grammar",
+      "past habits",
+      "tenses"
+     ]
+    },
+    {
+     "id": "u7-would",
+     "title": "would for past habits",
+     "title_ar": "would للعادات في الماضي",
+     "body": "would + base verb can also describe repeated past actions: 'Every summer we would visit my grandmother.'",
+     "body_ar": "would + الفعل الأساسي بتوصف أفعال متكررة في الماضي: «كل صيف كنا بنزور جدتي». لكن would مبتنفعش مع الحالات الثابتة (had، knew، lived)؛ في الحالة دي استخدم used to.",
+     "skill": "grammar",
+     "unit": "7",
+     "source": "Unit 7, Unit Overview, p.41",
+     "page": 41,
+     "tags": [
+      "grammar",
+      "past habits",
+      "tenses"
+     ]
+    },
+    {
+     "id": "u7-used-to-vs-would",
+     "title": "used to vs would",
+     "title_ar": "الفرق بين used to وwould",
+     "body": "Both describe repeated past actions, but only used to can describe past states: 'I used to live in Aswan' (not 'I would live').",
+     "body_ar": "الاتنين بيوصفوا أفعال متكررة في الماضي، لكن used to بس هي اللي تنفع مع الحالات الثابتة: «I used to live in Aswan» صح، لكن «I would live in Aswan» غلط.",
+     "skill": "grammar",
+     "unit": "7",
+     "source": "Unit 7, Unit Overview, p.41",
+     "page": 41,
+     "tags": [
+      "grammar",
+      "past habits",
+      "tenses"
+     ]
+    },
+    {
+     "id": "u8-present-continuous-form",
+     "title": "Present continuous: form",
+     "title_ar": "المضارع المستمر: التكوين",
+     "body": "am / is / are + verb-ing: 'She is training at the vocational centre.'",
+     "body_ar": "am أو is أو are + الفعل بـ ing: «هي بتتدرب في مركز التدريب المهني». is مع المفرد وare مع الجمع وam مع I.",
+     "skill": "grammar",
+     "unit": "8",
+     "source": "Unit 8, Unit Overview, p.67",
+     "page": 67,
+     "tags": [
+      "grammar",
+      "tenses",
+      "present continuous"
+     ]
+    },
+    {
+     "id": "u8-present-continuous-use",
+     "title": "Present continuous: actions now and temporary situations",
+     "title_ar": "المضارع المستمر: الآن والمواقف المؤقتة",
+     "body": "Use the present continuous for actions happening now (at the moment, now) and temporary situations (this term, these days).",
+     "body_ar": "بنستخدم المضارع المستمر للأفعال اللي بتحصل دلوقتي (now، at the moment) وللمواقف المؤقتة (this term، these days). وبيفرق عن المضارع البسيط اللي للعادات الثابتة.",
+     "skill": "grammar",
+     "unit": "8",
+     "source": "Unit 8, Unit Overview, p.67",
+     "page": 67,
+     "tags": [
+      "grammar",
+      "tenses",
+      "present continuous"
+     ]
+    },
+    {
+     "id": "u8-present-continuous-future",
+     "title": "Present continuous for future arrangements",
+     "title_ar": "المضارع المستمر للترتيبات المستقبلية",
+     "body": "The present continuous can describe a fixed future arrangement: 'We are visiting the EJS next Tuesday.'",
+     "body_ar": "المضارع المستمر بيوصف ترتيب مستقبلي ثابت: «إحنا هنزور مدارس EJS الثلاثاء الجاي». بيفرق عن will اللي للقرار اللحظي أو التوقع.",
+     "skill": "grammar",
+     "unit": "8",
+     "source": "Unit 8, Unit Overview, p.67",
+     "page": 67,
+     "tags": [
+      "grammar",
+      "tenses",
+      "future"
+     ]
+    },
+    {
+     "id": "u9-so-that",
+     "title": "so ... that for degree and result",
+     "title_ar": "so ... that للدرجة والنتيجة",
+     "body": "so + adjective/adverb + that + result: 'The room was so noisy that she could not concentrate.'",
+     "body_ar": "so + صفة أو ظرف + that + النتيجة: «الأوضة كانت صاخبة لدرجة إنها مقدرتش تركز». so بتيجي قبل الصفة أو الظرف مباشرة.",
+     "skill": "grammar",
+     "unit": "9",
+     "source": "Unit 9, Unit Overview, p.102",
+     "page": 102,
+     "tags": [
+      "grammar",
+      "result clauses",
+      "adverbs"
+     ]
+    },
+    {
+     "id": "u9-such-that",
+     "title": "such ... that for degree and result",
+     "title_ar": "such ... that للدرجة والنتيجة",
+     "body": "such + (a/an) + adjective + noun + that + result: 'It was such a useful group that everyone joined.'",
+     "body_ar": "such + (a/an) + صفة + اسم + that + النتيجة: «كان جروب مفيد لدرجة إن الكل انضم». الفرق إن such بتيجي قبل اسم، وso قبل صفة لوحدها.",
+     "skill": "grammar",
+     "unit": "9",
+     "source": "Unit 9, Unit Overview, p.102",
+     "page": 102,
+     "tags": [
+      "grammar",
+      "result clauses",
+      "adjectives"
+     ]
+    },
+    {
+     "id": "u9-causative",
+     "title": "Causative: have / get something done",
+     "title_ar": "صيغة التسبيب: have / get something done",
+     "body": "have or get + object + past participle means you arrange for someone else to do something: 'She had her CV checked.'",
+     "body_ar": "have أو get + المفعول + التصريف التالت معناها إنك بتخلي حد تاني يعمل الحاجة: «خلّت حد يراجع الـCV بتاعها». الفاعل مش اللي بيعمل الفعل، هو اللي بيرتب له.",
+     "skill": "grammar",
+     "unit": "9",
+     "source": "Unit 9, Unit Overview, p.102",
+     "page": 102,
+     "tags": [
+      "grammar",
+      "causative",
+      "verbs"
+     ]
+    },
+    {
+     "id": "u10-stative-action",
+     "title": "Stative vs action verbs",
+     "title_ar": "أفعال الحالة وأفعال الحركة",
+     "body": "Stative verbs describe states, feelings, thoughts and possession (know, believe, want, own, seem); action verbs describe activities (buy, run, wear).",
+     "body_ar": "أفعال الحالة بتوصف حالة أو إحساس أو تفكير أو ملكية (know، believe، want، own، seem)، وأفعال الحركة بتوصف أنشطة (buy، run، wear). التفرقة دي هي اللي بتحدد ينفع نستخدم الفعل في المستمر ولا لأ.",
+     "skill": "grammar",
+     "unit": "10",
+     "source": "Unit 10, Unit Overview, p.127",
+     "page": 127,
+     "tags": [
+      "grammar",
+      "verbs",
+      "stative verbs"
+     ]
+    },
+    {
+     "id": "u10-stative-continuous",
+     "title": "Stative verbs in continuous forms",
+     "title_ar": "أفعال الحالة في الأزمنة المستمرة",
+     "body": "Stative verbs are not normally used in continuous forms: 'I know the answer', not 'I am knowing'. Some change meaning in the continuous: 'I am thinking about it' (considering) vs 'I think it is right' (opinion).",
+     "body_ar": "أفعال الحالة عادةً مبتستعملش في الأزمنة المستمرة: «I know the answer» صح و«I am knowing» غلط. وبعضها بيتغير معناه في المستمر: «I am thinking about it» (بفكر فيه) مقابل «I think it is right» (رأيي).",
+     "skill": "grammar",
+     "unit": "10",
+     "source": "Unit 10, Unit Overview, p.127",
+     "page": 127,
+     "tags": [
+      "grammar",
+      "verbs",
+      "stative verbs"
+     ]
+    },
+    {
+     "id": "u10-quantifiers-much-many",
+     "title": "too much / too many",
+     "title_ar": "too much / too many",
+     "body": "too much + uncountable noun (too much waste); too many + plural countable noun (too many adverts).",
+     "body_ar": "too much + اسم غير معدود (too much waste)، وtoo many + اسم جمع معدود (too many adverts). too بمعنى «أكتر من اللازم» وبتدي دلالة سلبية.",
+     "skill": "grammar",
+     "unit": "10",
+     "source": "Unit 10, Unit Overview, p.127",
+     "page": 127,
+     "tags": [
+      "grammar",
+      "quantifiers",
+      "nouns"
+     ]
+    },
+    {
+     "id": "u10-quantifiers-amount-few",
+     "title": "a large amount of, few / little",
+     "title_ar": "a large amount of وfew / little",
+     "body": "a large amount of + uncountable noun; a large number of + plural noun. few / a few go with countable nouns, little / a little with uncountable nouns.",
+     "body_ar": "a large amount of + اسم غير معدود، وa large number of + اسم جمع. وfew / a few مع المعدود، وlittle / a little مع غير المعدود. الفرق بين few وa few إن a few معناها «شوية» (إيجابي) وfew معناها «قليل جدًّا» (سلبي).",
+     "skill": "grammar",
+     "unit": "10",
+     "source": "Unit 10, Unit Overview, p.127",
+     "page": 127,
+     "tags": [
+      "grammar",
+      "quantifiers",
+      "nouns"
      ]
     },
     {
      "id": "en-w01",
      "title": "The paragraph shape",
+     "title_ar": "شكل البراجراف",
      "body": "topic sentence (main idea) → supporting sentences (reasons, examples, details) → concluding sentence.",
+     "body_ar": "جملة الموضوع (الفكرة الأساسية) → جمل دعم (أسباب وأمثلة وتفاصيل) → جملة خاتمة.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4 weekly assessment, ص 51-52",
      "tags": [
@@ -23248,7 +23465,9 @@
     {
      "id": "en-w02",
      "title": "The topic sentence",
+     "title_ar": "جملة الموضوع",
      "body": "It states the main idea of the paragraph; everything after it must serve that idea.",
+     "body_ar": "بتعلن الفكرة الأساسية للبراجراف، وكل اللي بعدها لازم يخدم الفكرة دي.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — ص 52",
      "tags": [
@@ -23258,7 +23477,9 @@
     {
      "id": "en-w03",
      "title": "Supporting sentences",
+     "title_ar": "جمل الدعم",
      "body": "Each one gives a reason, example or detail that develops the main idea; a sentence that does not belongs elsewhere.",
+     "body_ar": "كل جملة بتدي سبب أو مثال أو تفصيلة بتطوّر الفكرة الأساسية، وأي جملة مش بتعمل ده مكانها مش هنا.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — ص 52",
      "tags": [
@@ -23268,7 +23489,9 @@
     {
      "id": "en-w04",
      "title": "The concluding sentence",
+     "title_ar": "جملة الخاتمة",
      "body": "It rounds the paragraph off and restates the main idea; it must not open a new topic.",
+     "body_ar": "بتقفل البراجراف وبتعيد صياغة الفكرة الأساسية، ومينفعش تفتح موضوع جديد.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — ص 52",
      "tags": [
@@ -23278,7 +23501,9 @@
     {
      "id": "en-w05",
      "title": "Connectors by function",
+     "title_ar": "الروابط بوظيفتها",
      "body": "Addition: furthermore, in addition. Contrast: however, on the other hand. Result: therefore, as a result. Conclusion: in conclusion, in short.",
+     "body_ar": "إضافة: furthermore وin addition. تعارض: however وon the other hand. نتيجة: therefore وas a result. خاتمة: in conclusion وin short.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — ص 52",
      "tags": [
@@ -23288,7 +23513,9 @@
     {
      "id": "en-w06",
      "title": "Formal style",
+     "title_ar": "الأسلوب الرسمي",
      "body": "No slang, no contractions, no personal anecdotes; use impersonal forms such as «It is recommended that».",
+     "body_ar": "من غير عامية ولا اختصارات ولا حكايات شخصية؛ استخدم صيغ غير شخصية زي «It is recommended that».",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 1",
      "tags": [
@@ -23298,7 +23525,9 @@
     {
      "id": "en-w07",
      "title": "Informal style",
+     "title_ar": "الأسلوب غير الرسمي",
      "body": "Contractions, direct address and personal tone suit a diary or a friendly email, not a report or an essay.",
+     "body_ar": "الاختصارات والمخاطبة المباشرة والنبرة الشخصية تناسب اليوميات والإيميل الودود، مش التقرير ولا المقال.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 4",
      "tags": [
@@ -23308,7 +23537,9 @@
     {
      "id": "en-w08",
      "title": "Common error: subject-verb agreement",
+     "title_ar": "خطأ شائع: مطابقة الفعل للفاعل",
      "body": "«The number of students have risen» is wrong; the subject is «the number», so it takes has.",
+     "body_ar": "«The number of students have risen» غلط؛ الفاعل هو «the number» فبياخد has.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 1",
      "tags": [
@@ -23318,7 +23549,9 @@
     {
      "id": "en-w09",
      "title": "Common error: tense mixing",
+     "title_ar": "خطأ شائع: خلط الأزمنة",
      "body": "Do not slide between past and present inside one paragraph without a reason.",
+     "body_ar": "متنقّلش بين الماضي والحاضر جوه نفس البراجراف من غير سبب.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 4",
      "tags": [
@@ -23328,7 +23561,9 @@
     {
      "id": "en-w10",
      "title": "Common error: run-on sentences",
+     "title_ar": "خطأ شائع: الجمل الموصولة",
      "body": "Two independent clauses need a full stop, a semicolon or a connector; not a comma alone.",
+     "body_ar": "جملتين مستقلتين محتاجين نقطة أو فاصلة منقوطة أو رابط، مش فاصلة لوحدها.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 1",
      "tags": [
@@ -23338,7 +23573,9 @@
     {
      "id": "en-w11",
      "title": "Analytical paragraph (150-180 words)",
+     "title_ar": "البراجراف التحليلي (150-180 كلمة)",
      "body": "Describe, then explain significance and present relevance; include at least three prepositional phrases of place and time.",
+     "body_ar": "وصف، وبعدين تفسير الأهمية والحضور الحالي، مع ثلاث عبارات جر على الأقل للمكان والزمان.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3 writing task, ص 37",
      "tags": [
@@ -23348,7 +23585,9 @@
     {
      "id": "en-w12",
      "title": "Argumentative paragraph",
+     "title_ar": "البراجراف الجدلي",
      "body": "A clear claim, evidence, one concession to the opposing view, and the connectors the task names.",
+     "body_ar": "ادعاء واضح، وأدلة، وتنازل واحد للرأي الآخر، والروابط اللي بيطلبها السؤال.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5 writing tasks, ص 70، 74",
      "tags": [
@@ -23358,7 +23597,9 @@
     {
      "id": "en-w13",
      "title": "Analytical essay (150-180 words)",
+     "title_ar": "المقال التحليلي (150-180 كلمة)",
      "body": "State which option you choose and who should be responsible, then support the judgement with reasons and evidence.",
+     "body_ar": "قول أنهي اختيار بتفضّله ومين المسؤول، وبعدين ادعم الحكم بأسباب وأدلة.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1-2 writing tasks, ص 9، 24، 35",
      "tags": [
@@ -23368,7 +23609,9 @@
     {
      "id": "en-w14",
      "title": "Discursive essay",
+     "title_ar": "المقال الجدلي المتوازن",
      "body": "Present more than one view, weigh them, then reach a balanced conclusion that still states a position.",
+     "body_ar": "اعرض أكتر من رأي، ووازن بينهم، وبعدين اوصل لخاتمة متوازنة بتقول موقفًا واضحًا.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3-4 writing tasks, ص 43، 68",
      "tags": [
@@ -23378,7 +23621,9 @@
     {
      "id": "en-w15",
      "title": "Formal report (150-180 words)",
+     "title_ar": "التقرير الرسمي (150-180 كلمة)",
      "body": "Two causes, two realistic recommendations, a clear conclusion, at least one fronting, impersonal tone.",
+     "body_ar": "سببين، وتوصيتين واقعيتين، وخاتمة واضحة، وتقديم (fronting) واحد على الأقل، وأسلوب غير شخصي.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4 writing task, ص 51",
      "tags": [
@@ -23388,7 +23633,9 @@
     {
      "id": "en-w16",
      "title": "Review (150-180 words)",
+     "title_ar": "المراجعة (150-180 كلمة)",
      "body": "Name the app, give your overall impression, two benefits with examples, two drawbacks including design effects, then a recommendation and who it suits.",
+     "body_ar": "سمّي التطبيق، وادي انطباعك العام، وميزتين بأمثلة، وعيبين ومنهم أثر التصميم، وبعدين توصية وبيناسب مين.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4 writing task, ص 56",
      "tags": [
@@ -23398,7 +23645,9 @@
     {
      "id": "en-w17",
      "title": "Opinion article (150-180 words)",
+     "title_ar": "المقال الرأي (150-180 كلمة)",
      "body": "A short headline, a clear opinion, two reasons with examples or evidence, one concession, a strong conclusion.",
+     "body_ar": "عنوان قصير، ورأي واضح، وسببين بأمثلة أو أدلة، وتنازل واحد، وخاتمة قوية.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4 Home Assessment, ص 52",
      "tags": [
@@ -23408,7 +23657,9 @@
     {
      "id": "en-w18",
      "title": "Informal email or letter",
+     "title_ar": "الإيميل أو الخطاب غير الرسمي",
      "body": "Greeting, friendly opening, body in short paragraphs, closing line, sign-off; contractions are allowed.",
+     "body_ar": "تحية، وافتتاحية ودودة، وجسم في براجرافات قصيرة، وجملة ختام، وتوقيع؛ والاختصارات مسموحة.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 3 (writing practice)",
      "tags": [
@@ -23418,7 +23669,9 @@
     {
      "id": "en-w19",
      "title": "Formal email or letter",
+     "title_ar": "الإيميل أو الخطاب الرسمي",
      "body": "Dear Sir/Madam, purpose in the first line, impersonal body, Yours faithfully, no contractions.",
+     "body_ar": "Dear Sir/Madam، والغرض في أول سطر، وجسم غير شخصي، وYours faithfully، ومن غير اختصارات.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 1 (writing practice)",
      "tags": [
@@ -23428,7 +23681,9 @@
     {
      "id": "en-w20",
      "title": "Writing a concession",
+     "title_ar": "كتابة التنازل",
      "body": "Signal it before you answer it: «Although some argue that..., the evidence suggests...».",
+     "body_ar": "أشِر للرأي الآخر قبل ما ترد عليه: «Although some argue that..., the evidence suggests...».",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 1",
      "tags": [
@@ -23438,7 +23693,9 @@
     {
      "id": "en-w21",
      "title": "Introducing evidence",
+     "title_ar": "تقديم الدليل",
      "body": "For example, for instance, according to, research shows — each signals that a claim is about to be supported.",
+     "body_ar": "For example وfor instance وaccording to وresearch shows — كلها بتقول إن الادعاء هياخد دليل.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 2",
      "tags": [
@@ -23448,7 +23705,9 @@
     {
      "id": "en-w22",
      "title": "A judgement in the conclusion",
+     "title_ar": "الحكم في الخاتمة",
      "body": "The last paragraph must follow from the body: no new argument, no new evidence, only the judgement and its ground.",
+     "body_ar": "الفقرة الأخيرة لازم تطلع من صلب الموضوع: من غير حجة جديدة ولا دليل جديد، الحكم وسببه بس.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 4",
      "tags": [
@@ -23458,7 +23717,9 @@
     {
      "id": "en-w23",
      "title": "Working to a word limit",
+     "title_ar": "الالتزام بعدد الكلمات",
      "body": "150-180 words means roughly 12-15 sentences: one introduction, two body points, one conclusion.",
+     "body_ar": "150-180 كلمة يعني حوالي 12-15 جملة: مقدمة، ونقطتين في الجسم، وخاتمة.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — all writing tasks",
      "tags": [
@@ -23468,7 +23729,9 @@
     {
      "id": "en-w24",
      "title": "Planning before writing",
+     "title_ar": "التخطيط قبل الكتابة",
      "body": "Two minutes of planning (position, two reasons, one concession) saves rewriting later.",
+     "body_ar": "دقيقتين تخطيط (الموقف، سببين، تنازل) بيوفروا إعادة كتابة بعدين.",
      "skill": "writing",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 4",
      "tags": [
@@ -23478,7 +23741,9 @@
     {
      "id": "en-r01",
      "title": "Main idea questions",
+     "title_ar": "أسئلة الفكرة العامة",
      "body": "Ask what the passage is about as a whole. The answer must cover the whole text, not one paragraph.",
+     "body_ar": "بيسأل النص بيتكلم عن إيه ككل، والإجابة لازم تغطي النص كله مش براجراف واحد.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items across Units 1-5",
      "tags": [
@@ -23488,7 +23753,9 @@
     {
      "id": "en-r02",
      "title": "Detail questions",
+     "title_ar": "أسئلة التفاصيل",
      "body": "The answer is stated in the text: locate the sentence, then match it word for meaning, not word for word.",
+     "body_ar": "الإجابة مذكورة في النص: لاقي الجملة، وبعدين طابقها بالمعنى مش بالكلمة الحرفية.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -23498,7 +23765,9 @@
     {
      "id": "en-r03",
      "title": "Inference questions",
+     "title_ar": "أسئلة الاستنتاج",
      "body": "The answer is not stated but follows from evidence: «What can be inferred?». Support your choice with a line from the text.",
+     "body_ar": "الإجابة مش مذكورة لكن بتستنتج من الدليل: «What can be inferred?». ادعم اختيارك بسطر من النص.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -23508,7 +23777,9 @@
     {
      "id": "en-r04",
      "title": "Reference questions",
+     "title_ar": "أسئلة المرجع",
      "body": "«What does it refer to?» — go back to the previous sentence and check number and gender of the noun.",
+     "body_ar": "«What does it refer to?» — ارجع للجملة اللي قبلها واتأكد من العدد والنوع.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -23518,7 +23789,9 @@
     {
      "id": "en-r05",
      "title": "Vocabulary in context",
+     "title_ar": "معنى الكلمة من السياق",
      "body": "The word's dictionary meaning may not fit; use the sentence around it. Test each option by putting it back into the sentence.",
+     "body_ar": "المعنى القاموسي ممكن ميناسبش؛ استخدم الجملة حوالين الكلمة، وجرّب تحط كل اختيار مكانها.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — vocabulary items in every unit",
      "tags": [
@@ -23528,7 +23801,9 @@
     {
      "id": "en-r06",
      "title": "Tone and purpose",
+     "title_ar": "النبرة والغرض",
      "body": "Tone: neutral, critical, enthusiastic, ironic. Purpose: to inform, persuade, warn, describe. Look at verbs and evaluative adjectives.",
+     "body_ar": "النبرة: محايدة، ناقدة، متحمسة، ساخرة. والغرض: إعلام، إقناع، تحذير، وصف. بص على الأفعال والصفات التقييمية.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -23538,7 +23813,9 @@
     {
      "id": "en-r07",
      "title": "Trap: absolute options",
+     "title_ar": "فخ: الاختيارات المطلقة",
      "body": "Options with always, never, all, only are usually wrong unless the text says exactly that.",
+     "body_ar": "الاختيارات اللي فيها always وnever وall وonly غالبًا غلط إلا لو النص قال كده بالحرف.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -23548,7 +23825,9 @@
     {
      "id": "en-r08",
      "title": "Trap: true but not the answer",
+     "title_ar": "فخ: صح بس مش الإجابة",
      "body": "An option can be true in the text and still not answer the question asked. Re-read the question before choosing.",
+     "body_ar": "الاختيار ممكن يكون صح في النص وبرضه مش بيجاوب السؤال. اقرأ السؤال تاني قبل ما تختار.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -23558,7 +23837,9 @@
     {
      "id": "en-r09",
      "title": "Trap: look-alike words",
+     "title_ar": "فخ: الكلمات المتشابهة",
      "body": "An option that repeats the passage's words is not necessarily correct; wrong options often copy vocabulary.",
+     "body_ar": "الاختيار اللي بيكرر كلمات النص مش بالضرورة صح؛ الاختيارات الغلط كتير بتنسخ المفردات.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -23568,7 +23849,9 @@
     {
      "id": "en-r10",
      "title": "Trap: half-true statements",
+     "title_ar": "فخ: الكلام النص-نص",
      "body": "An option that is true for the first half and false for the second is wrong. Check every part of the option.",
+     "body_ar": "اختيار صح في نصه الأول وغلط في نصه التاني يبقى غلط. راجع كل جزء من الاختيار.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -23578,7 +23861,9 @@
     {
      "id": "en-r11",
      "title": "Skim then scan",
+     "title_ar": "اقرأ بسرعة بعدين دوّر",
      "body": "Skim for the main idea (title, first and last lines of paragraphs), then scan for the specific word a question asks about.",
+     "body_ar": "اقرأ بسرعة للفكرة العامة (العنوان وأول وآخر سطور البراجرافات)، وبعدين دوّر على الكلمة اللي السؤال بيسأل عنها.",
      "skill": "reading",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — reading lessons, Units 1-5",
      "tags": [
@@ -23588,7 +23873,9 @@
     {
      "id": "en-r12",
      "title": "One idea per paragraph",
+     "title_ar": "فكرة واحدة لكل براجراف",
      "body": "Each paragraph carries one idea; the first sentence usually announces it, which makes it the fastest place to look.",
+     "body_ar": "كل براجراف بتحمل فكرة واحدة، وأول جملة غالبًا بتعلنها، فتبقى أسرع مكان تدور فيه.",
      "skill": "reading",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — reading lessons",
      "tags": [
@@ -23598,7 +23885,9 @@
     {
      "id": "en-r13",
      "title": "Signal words in a text",
+     "title_ar": "الكلمات الإشارية في النص",
      "body": "however, therefore, for example, in contrast tell you what the next sentence is doing — support, contrast or result.",
+     "body_ar": "however وtherefore وfor example وin contrast بتقولك الجملة الجاية بتعمل إيه: دعم أو تعارض أو نتيجة.",
      "skill": "reading",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — reading lessons",
      "tags": [
@@ -23608,7 +23897,9 @@
     {
      "id": "en-r14",
      "title": "Handling an unseen text",
+     "title_ar": "التعامل مع نص جديد",
      "body": "Read the questions first, then the text; mark the lines the questions point at instead of rereading everything.",
+     "body_ar": "اقرأ الأسئلة الأول وبعدين النص، وعلّم على السطور اللي الأسئلة بتشاور عليها بدل ما تعيد قراءة كل حاجة.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — unseen-text items, Units 3-5",
      "tags": [
@@ -23618,7 +23909,9 @@
     {
      "id": "en-r15",
      "title": "Working out an unknown word",
+     "title_ar": "استنتاج كلمة مش عارفها",
      "body": "Look for a definition in the sentence, a contrast with the next clause, or an example that follows it.",
+     "body_ar": "دوّر على تعريف في الجملة، أو تعارض في الجملة اللي بعدها، أو مثال بيوضحها.",
      "skill": "reading",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — vocabulary items",
      "tags": [
@@ -23628,7 +23921,9 @@
     {
      "id": "en-c01",
      "title": "The Lost World: plot line",
+     "title_ar": "الرواية: خط الأحداث",
      "body": "Malone seeks a dangerous assignment, reaches Challenger through a deception, and joins the expedition that proves prehistoric life survives on an isolated plateau.",
+     "body_ar": "مالون بيدور على مهمة خطرة، وبيوصل لتشالنجر بخدعة، وبينضم للبعثة اللي بتثبت إن حياة ما قبل التاريخ عايشة على هضبة معزولة.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Story items, Chapters 1-5",
      "tags": [
@@ -23639,7 +23934,9 @@
     {
      "id": "en-c02",
      "title": "Malone",
+     "title_ar": "مالون",
      "body": "A young journalist who wants a real challenge; his motive shifts from proving himself to the story itself as the journey goes on.",
+     "body_ar": "صحفي شاب عايز تحدٍّ حقيقي، ودافعه بيتحول من إثبات نفسه للقصة نفسها مع تقدم الرحلة.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapter 1 items",
      "tags": [
@@ -23649,7 +23946,9 @@
     {
      "id": "en-c03",
      "title": "Challenger",
+     "title_ar": "تشالنجر",
      "body": "Bold, aggressive, convinced of his own rightness; his evidence is strong even when his manner is not.",
+     "body_ar": "جسور وعدواني وواثق إنه صح دائمًا؛ أدلته قوية حتى لو أسلوبه مش كده.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapter 2 items",
      "tags": [
@@ -23659,7 +23958,9 @@
     {
      "id": "en-c04",
      "title": "Summerlee",
+     "title_ar": "سمرلي",
      "body": "The sceptic who demands proof and only accepts the evidence when he sees it himself; his change is the measure of the proof.",
+     "body_ar": "المتشكك اللي بيطلب دليل ومبيقبلش غير لما يشوف بنفسه؛ وتغيّره هو مقياس قوة الدليل.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapters 3 and 5 items",
      "tags": [
@@ -23669,7 +23970,9 @@
     {
      "id": "en-c05",
      "title": "Lord John Roxton",
+     "title_ar": "اللورد جون روكستون",
      "body": "The experienced explorer whose practical judgement balances the scientists' excitement.",
+     "body_ar": "مستكشف خبير وحكمه العملي بيوازن حماس العلماء.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapters 3-5 items",
      "tags": [
@@ -23679,7 +23982,9 @@
     {
      "id": "en-c06",
      "title": "Zambo",
+     "title_ar": "زامبو",
      "body": "The loyal helper whose behaviour after the betrayal marks him as one of the expedition's real heroes.",
+     "body_ar": "المساعد الوفي اللي سلوكه بعد الخيانة بيخليه من أبطال البعثة الحقيقيين.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapter 4 items",
      "tags": [
@@ -23689,7 +23994,9 @@
     {
      "id": "en-c07",
      "title": "Gomez",
+     "title_ar": "جوميز",
      "body": "The betrayer: he destroys the tree bridge and cuts off the explorers' only way back.",
+     "body_ar": "الخاين: بيدمّر جسر الشجرة وبيقطع الطريق الوحيد لرجوع البعثة.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapter 4 items",
      "tags": [
@@ -23699,7 +24006,9 @@
     {
      "id": "en-c08",
      "title": "Theme: science and its limits",
+     "title_ar": "الفكرة: العلم وحدوده",
      "body": "The novel asks whether scientific curiosity is a strength or a danger, and who decides how far it may go.",
+     "body_ar": "الرواية بتسأل إذا كان الفضول العلمي قوة ولا خطر، ومين اللي يحدد مداه.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapter 5 JRE items",
      "tags": [
@@ -23709,7 +24018,9 @@
     {
      "id": "en-c09",
      "title": "Theme: loyalty and betrayal",
+     "title_ar": "الفكرة: الوفاء والخيانة",
      "body": "Zambo and Gomez are set against each other so the reader judges loyalty by action, not by words.",
+     "body_ar": "زامبو وجوميز متقابلين عشان القارئ يحكم على الوفاء بالأفعال مش بالكلام.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapter 4 items",
      "tags": [
@@ -23719,7 +24030,9 @@
     {
      "id": "en-c10",
      "title": "Theme: courage",
+     "title_ar": "الفكرة: الشجاعة",
      "body": "Gladys's definition of courage starts Malone's journey; the novel then tests that definition against real danger.",
+     "body_ar": "تعريف جلاديس للشجاعة هو اللي بدأ رحلة مالون، والرواية بعدين بتختبر التعريف ده في خطر حقيقي.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapter 1 items",
      "tags": [
@@ -23729,7 +24042,9 @@
     {
      "id": "en-c11",
      "title": "Theme: what counts as proof",
+     "title_ar": "الفكرة: إيه اللي يتحسب دليل",
      "body": "One piece of evidence can be dismissed; the sketchbook, the photograph, the wing fragment and finally the living animals together cannot.",
+     "body_ar": "الدليل الواحد ممكن يترفض؛ لكن الكشكول والصورة وجزء الجناح وأخيرًا الحيوانات الحية مع بعض مينفعش يترفضوا.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapter 2 and 5 items",
      "tags": [
@@ -23739,7 +24054,9 @@
     {
      "id": "en-c12",
      "title": "Using evidence in criticism",
+     "title_ar": "استخدام الدليل في النقد",
      "body": "Every judgement needs a detail from the chapter: a decision, a line of dialogue, an object. Name it and explain what it shows.",
+     "body_ar": "كل حكم محتاج تفصيلة من الفصل: قرار، أو سطر حوار، أو شيء. سمّيها واشرح بتوري إيه.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — JRE items in every chapter",
      "tags": [
@@ -23750,7 +24067,9 @@
     {
      "id": "en-c13",
      "title": "The JRE answer",
+     "title_ar": "إجابة JRE",
      "body": "Justify (state the judgement), Reason (explain why), Evidence (give the detail from the text). All three are required.",
+     "body_ar": "Justify (قول الحكم)، Reason (اشرح ليه)، Evidence (التفصيلة من النص). التلاتة مطلوبين.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — JRE format, Story sections",
      "tags": [
@@ -23761,7 +24080,9 @@
     {
      "id": "en-c14",
      "title": "Judging a character fairly",
+     "title_ar": "الحكم على شخصية بعدل",
      "body": "Separate personality from conduct and conduct from evidence: Challenger's rudeness does not make his claim false.",
+     "body_ar": "افصل الشخصية عن السلوك، والسلوك عن الدليل: وقاحة تشالنجر مش معناها إن ادعاءه غلط.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapter 2 JRE",
      "tags": [
@@ -23772,7 +24093,9 @@
     {
      "id": "en-c15",
      "title": "Structure of a critical paragraph",
+     "title_ar": "بناء براجراف نقدي",
      "body": "Claim → evidence from the text → explanation of how the evidence supports the claim → short judgement.",
+     "body_ar": "حكم → دليل من النص → شرح إزاي الدليل بيدعم الحكم → حكم قصير.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — writing and story tasks",
      "tags": [
@@ -23783,7 +24106,9 @@
     {
      "id": "en-c16",
      "title": "Theme is not plot",
+     "title_ar": "الفكرة مش الأحداث",
      "body": "Plot is what happens; theme is the idea the events test (courage, proof, loyalty). Answer theme questions with an idea, not a summary.",
+     "body_ar": "الأحداث هي اللي بيحصل؛ الفكرة هي المعنى اللي الأحداث بتختبره (الشجاعة، الدليل، الوفاء). جاوب أسئلة الفكرة بفكرة مش بتلخيص.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapter 5 items",
      "tags": [
@@ -23794,7 +24119,9 @@
     {
      "id": "en-c17",
      "title": "Point of view",
+     "title_ar": "وجهة النظر",
      "body": "The story is told through Malone, so the reader learns what he learns and doubts what he doubts.",
+     "body_ar": "الحكاية بتتحكي من خلال مالون، فالقارئ بيعرف اللي هو يعرفه وبيشك في اللي هو بيشك فيه.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapters 1-5",
      "tags": [
@@ -23804,7 +24131,9 @@
     {
      "id": "en-c18",
      "title": "Setting and its function",
+     "title_ar": "المكان ووظيفته",
      "body": "The isolated plateau matters because isolation is what makes the survival of prehistoric life possible.",
+     "body_ar": "الهضبة المعزولة مهمة لأن العزلة هي اللي بتخلي بقاء حياة ما قبل التاريخ ممكن.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Chapters 2 and 4",
      "tags": [
@@ -23814,7 +24143,9 @@
     {
      "id": "en-c19",
      "title": "Quoting briefly",
+     "title_ar": "الاقتباس القصير",
      "body": "Quote a short phrase, not a whole sentence, then explain it; a quotation without explanation earns no marks.",
+     "body_ar": "اقتبس عبارة قصيرة مش جملة كاملة، وبعدين اشرحها؛ اقتباس من غير شرح مبياخدش درجات.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — story tasks",
      "tags": [
@@ -23825,7 +24156,9 @@
     {
      "id": "en-c20",
      "title": "Ending a critical answer",
+     "title_ar": "إقفال الإجابة النقدية",
      "body": "Close with a judgement that answers the question asked, not with a summary of the chapter.",
+     "body_ar": "اقفل بحكم بيجاوب السؤال، مش بتلخيص للفصل.",
      "skill": "criticism",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — JRE items",
      "tags": [
@@ -23836,7 +24169,9 @@
     {
      "id": "en-e01",
      "title": "Essay structure",
+     "title_ar": "بناء المقال",
      "body": "Introduction (position + line of argument), two or three body paragraphs (one point each), conclusion (judgement).",
+     "body_ar": "مقدمة (الموقف وخط الحجة)، وتنين أو تلات براجرافات جسم (نقطة لكل واحدة)، وخاتمة (الحكم).",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — essay prompts, ص 9، 35، 68، 86",
      "tags": [
@@ -23846,7 +24181,9 @@
     {
      "id": "en-e02",
      "title": "The introduction",
+     "title_ar": "المقدمة",
      "body": "State the position in one sentence and signal how the essay will argue it; do not list the examples yet.",
+     "body_ar": "قول الموقف في جملة واحدة وأشِر لإزاي المقال هيدافع عنه؛ متسردش الأمثلة لسه.",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — essay prompts",
      "tags": [
@@ -23856,7 +24193,9 @@
     {
      "id": "en-e03",
      "title": "The body paragraph",
+     "title_ar": "براجراف الجسم",
      "body": "One point per paragraph: claim, evidence, explanation, then a link to the next point.",
+     "body_ar": "نقطة واحدة لكل براجراف: ادعاء، دليل، شرح، وبعدين ربط بالنقطة اللي بعدها.",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — essay prompts",
      "tags": [
@@ -23866,7 +24205,9 @@
     {
      "id": "en-e04",
      "title": "The conclusion",
+     "title_ar": "الخاتمة",
      "body": "Restate the judgement in the light of the evidence given; no new argument.",
+     "body_ar": "أعد صياغة الحكم في ضوء الأدلة اللي قدمتها؛ من غير حجة جديدة.",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — essay prompts",
      "tags": [
@@ -23876,7 +24217,9 @@
     {
      "id": "en-e05",
      "title": "Analytical vs argumentative",
+     "title_ar": "تحليلي مقابل جدلي",
      "body": "Analytical explains why something is so; argumentative takes a side and defends it against the other side.",
+     "body_ar": "التحليلي بيشرح ليه الحاجة كده، والجدلي بياخد جانب ويدافع عنه ضد الجانب التاني.",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — essay prompts, ص 9 vs ص 86",
      "tags": [
@@ -23887,7 +24230,9 @@
     {
      "id": "en-e06",
      "title": "Stating a position",
+     "title_ar": "إعلان الموقف",
      "body": "A position is a judgement, not a topic: «The city should fund the recycling scheme» beats «This essay is about recycling».",
+     "body_ar": "الموقف حكم مش موضوع: «The city should fund the recycling scheme» أقوى من «This essay is about recycling».",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — essay prompts",
      "tags": [
@@ -23897,7 +24242,9 @@
     {
      "id": "en-e07",
      "title": "Concession in an essay",
+     "title_ar": "التنازل في المقال",
      "body": "Give the opposing view one sentence, answer it, then continue — it strengthens rather than weakens the position.",
+     "body_ar": "ادي الرأي الآخر جملة واحدة، ورد عليها، وبعدين كمّل — ده بيقوّي الموقف مش بيضعفه.",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — ص 86 prompt",
      "tags": [
@@ -23907,7 +24254,9 @@
     {
      "id": "en-e08",
      "title": "Managing exam time",
+     "title_ar": "إدارة وقت الامتحان",
      "body": "Roughly: 5 minutes planning, 25 writing, 5 checking — and the checking pass looks for agreement, tense and connectors.",
+     "body_ar": "تقريبًا: 5 دقايق تخطيط، 25 كتابة، 5 مراجعة — والمراجعة بتدوّر على المطابقة والأزمنة والروابط.",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — essay prompts",
      "tags": [
@@ -23918,7 +24267,9 @@
     {
      "id": "en-e09",
      "title": "Length and depth",
+     "title_ar": "الطول والعمق",
      "body": "150-180 words is about four paragraphs; padding loses marks, so each sentence must carry a point.",
+     "body_ar": "150-180 كلمة يعني حوالي أربع براجرافات؛ الحشو بيخسر درجات، فكل جملة لازم تحمل نقطة.",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — essay prompts",
      "tags": [
@@ -23928,7 +24279,9 @@
     {
      "id": "en-e10",
      "title": "Useful essay phrasing",
+     "title_ar": "عبارات مفيدة في المقال",
      "body": "«It is widely argued that...», «The evidence suggests...», «While X is true, Y remains...», «On balance, ...».",
+     "body_ar": "«It is widely argued that...»، «The evidence suggests...»، «While X is true, Y remains...»، «On balance, ...».",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — essay prompts",
      "tags": [
@@ -23939,7 +24292,9 @@
     {
      "id": "en-e11",
      "title": "Checking the essay",
+     "title_ar": "مراجعة المقال",
      "body": "Check: subject-verb agreement, tense consistency, one connector per link, and that the conclusion answers the question.",
+     "body_ar": "راجع: مطابقة الفعل للفاعل، وثبات الأزمنة، ورابط واحد لكل ربط، وإن الخاتمة بتجاوب السؤال.",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — essay prompts",
      "tags": [
@@ -23950,7 +24305,9 @@
     {
      "id": "en-e12",
      "title": "Using examples from units",
+     "title_ar": "استخدام أمثلة من الوحدات",
      "body": "When a prompt names units, draw one example from each and name it explicitly: «as the Unit 4 report on food waste shows».",
+     "body_ar": "لما السؤال يسمّي وحدات، هات مثال من كل وحدة وسمّيه صريح: «as the Unit 4 report on food waste shows».",
      "skill": "essay",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — ص 68، 86 prompts",
      "tags": [
@@ -23960,7 +24317,9 @@
     {
      "id": "en-v01",
      "title": "curated",
+     "title_ar": "منمّق / مختار بعناية (curated)",
      "body": "Carefully selected and arranged; a curated account shows only chosen material.",
+     "body_ar": "مختار ومرتب بعناية؛ الحساب المنمّق بيوري بس المادة اللي اتختارت.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 1",
      "tags": [
@@ -23970,7 +24329,9 @@
     {
      "id": "en-v02",
      "title": "social comparison",
+     "title_ar": "المقارنة الاجتماعية",
      "body": "Judging yourself against others, especially against their best moments online.",
+     "body_ar": "إنك تحكم على نفسك بالمقارنة مع غيرك، وأكتر مع أحسن لحظاتهم على الإنترنت.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 1",
      "tags": [
@@ -23980,7 +24341,9 @@
     {
      "id": "en-v03",
      "title": "hedge (hedging language)",
+     "title_ar": "التحوّط (hedging)",
      "body": "A word that softens a claim: may, some, often, tend to. The opposite of an absolute.",
+     "body_ar": "كلمة بتلطّف الادعاء: may، some، often، tend to. وضدها الكلمة المطلقة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 1",
      "tags": [
@@ -23991,7 +24354,9 @@
     {
      "id": "en-v04",
      "title": "rhetorical question",
+     "title_ar": "السؤال البلاغي",
      "body": "A question asked for effect, not for an answer.",
+     "body_ar": "سؤال بيتسأل للتأثير مش عشان حد يجاوب.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 1",
      "tags": [
@@ -24001,7 +24366,9 @@
     {
      "id": "en-v05",
      "title": "intensifier",
+     "title_ar": "أداة التوكيد (intensifier)",
      "body": "A word that strengthens meaning: very, extremely, absolutely.",
+     "body_ar": "كلمة بتقوّي المعنى: very، extremely، absolutely.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 1",
      "tags": [
@@ -24011,7 +24378,9 @@
     {
      "id": "en-v06",
      "title": "sedentary",
+     "title_ar": "قليل الحركة (sedentary)",
      "body": "Involving very little movement; an inactive routine.",
+     "body_ar": "فيه حركة قليلة جدًّا؛ روتين غير نشط.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 2",
      "tags": [
@@ -24021,7 +24390,9 @@
     {
      "id": "en-v07",
      "title": "mindful",
+     "title_ar": "واعي / منتبه (mindful)",
      "body": "Attentive and aware of what you are doing or taking in.",
+     "body_ar": "منتبه ومدرك اللي بتعمله أو اللي بتاخده.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 2",
      "tags": [
@@ -24031,7 +24402,9 @@
     {
      "id": "en-v08",
      "title": "well-being",
+     "title_ar": "الرفاهية (well-being)",
      "body": "A state of being healthy, comfortable and happy.",
+     "body_ar": "حالة إنك تكون صحيح ومرتاح وسعيد.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 2",
      "tags": [
@@ -24041,7 +24414,9 @@
     {
      "id": "en-v09",
      "title": "agency",
+     "title_ar": "قدرة القرار (agency)",
      "body": "The ability to make your own decisions and act on them.",
+     "body_ar": "قدرتك إنك تاخد قرارك بنفسك وتتصرف على أساسه.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 3",
      "tags": [
@@ -24051,7 +24426,9 @@
     {
      "id": "en-v10",
      "title": "self-efficacy",
+     "title_ar": "الثقة بالقدرة (self-efficacy)",
      "body": "Confidence in your own ability to succeed and reach your goals.",
+     "body_ar": "ثقتك في قدرتك على النجاح والوصول لأهدافك.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 3",
      "tags": [
@@ -24061,7 +24438,9 @@
     {
      "id": "en-v11",
      "title": "structural barriers",
+     "title_ar": "العوائق البنيوية",
      "body": "Obstacles in the environment, such as unsafe neighbourhoods or expensive facilities.",
+     "body_ar": "عقبات في البيئة زي حي غير آمن أو مرافق غالية.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 3",
      "tags": [
@@ -24071,7 +24450,9 @@
     {
      "id": "en-v12",
      "title": "nudge",
+     "title_ar": "الدفعة اللطيفة (nudge)",
      "body": "A gentle push that encourages a better choice without removing freedom.",
+     "body_ar": "دفعة خفيفة بتشجع على اختيار أحسن من غير ما تسلب الحرية.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 3",
      "tags": [
@@ -24081,7 +24462,9 @@
     {
      "id": "en-v13",
      "title": "resilience",
+     "title_ar": "المرونة (resilience)",
      "body": "The ability to recover and adapt after difficulties.",
+     "body_ar": "القدرة على التعافي والتكيّف بعد الصعوبات.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 3",
      "tags": [
@@ -24091,7 +24474,9 @@
     {
      "id": "en-v14",
      "title": "sample",
+     "title_ar": "العينة (sample)",
      "body": "The group studied in a survey; a small or unrepresentative sample weakens the claim.",
+     "body_ar": "المجموعة اللي اتدرست في استبيان؛ العينة الصغيرة أو غير الممثلة بتضعّف الادعاء.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 4",
      "tags": [
@@ -24101,7 +24486,9 @@
     {
      "id": "en-v15",
      "title": "counselling",
+     "title_ar": "الإرشاد النفسي (counselling)",
      "body": "Professional guidance offered to someone who needs support.",
+     "body_ar": "إرشاد مهني بيتقدم لحد محتاج دعم.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 4",
      "tags": [
@@ -24111,7 +24498,9 @@
     {
      "id": "en-v16",
      "title": "nutritionist",
+     "title_ar": "أخصائي التغذية",
      "body": "A health expert who advises on diet and nutrition.",
+     "body_ar": "خبير صحة بيدي نصائح في الأكل والتغذية.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 1, Lesson 4",
      "tags": [
@@ -24121,7 +24510,9 @@
     {
      "id": "en-v17",
      "title": "screen time",
+     "title_ar": "وقت الشاشة",
      "body": "The time spent using devices with screens.",
+     "body_ar": "الوقت اللي بتقضيه مستخدم أجهزة بشاشة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 1",
      "tags": [
@@ -24131,7 +24522,9 @@
     {
      "id": "en-v18",
      "title": "boundaries",
+     "title_ar": "الحدود (boundaries)",
      "body": "Agreed limits, such as no phone during meals.",
+     "body_ar": "حدود متفق عليها زي من غير موبايل وقت الأكل.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 1",
      "tags": [
@@ -24141,7 +24534,9 @@
     {
      "id": "en-v19",
      "title": "addictive",
+     "title_ar": "مسبّب للإدمان (addictive)",
      "body": "Creating a very strong need to keep doing something.",
+     "body_ar": "بيخلق حاجة قوية جدًّا للاستمرار في عمل الحاجة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 1",
      "tags": [
@@ -24151,7 +24546,9 @@
     {
      "id": "en-v20",
      "title": "flow",
+     "title_ar": "الاندماج (flow)",
      "body": "Losing track of time while doing something challenging you feel able to do.",
+     "body_ar": "إنك تفقد الإحساس بالوقت وإنت بتعمل حاجة صعبة وحاسس إنك قادر عليها.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 3",
      "tags": [
@@ -24161,7 +24558,9 @@
     {
      "id": "en-v21",
      "title": "rehearsal",
+     "title_ar": "البروفة (rehearsal)",
      "body": "A practice session held before a public performance.",
+     "body_ar": "تدريب بيتعمل قبل عرض علني.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 2",
      "tags": [
@@ -24171,7 +24570,9 @@
     {
      "id": "en-v22",
      "title": "authentic",
+     "title_ar": "أصلي (authentic)",
      "body": "Genuine and true to its original character or source.",
+     "body_ar": "حقيقي وصادق ومطابق لأصله.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 2",
      "tags": [
@@ -24181,7 +24582,9 @@
     {
      "id": "en-v23",
      "title": "cognitive flexibility",
+     "title_ar": "المرونة الذهنية",
      "body": "The ability to adjust ideas and approaches when circumstances change.",
+     "body_ar": "القدرة على تعديل أفكارك وأساليبك لما الظروف تتغير.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 2",
      "tags": [
@@ -24191,7 +24594,9 @@
     {
      "id": "en-v24",
      "title": "access",
+     "title_ar": "الوصول (access)",
      "body": "The opportunity or right to use something.",
+     "body_ar": "الفرصة أو الحق في استخدام حاجة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 3",
      "tags": [
@@ -24201,7 +24606,9 @@
     {
      "id": "en-v25",
      "title": "participation",
+     "title_ar": "المشاركة (participation)",
      "body": "Taking part in an activity or effort.",
+     "body_ar": "إنك تشارك في نشاط أو مجهود.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 3",
      "tags": [
@@ -24211,7 +24618,9 @@
     {
      "id": "en-v26",
      "title": "significance",
+     "title_ar": "الأهمية (significance)",
      "body": "Importance; the quality of being great or notable enough to matter.",
+     "body_ar": "إن الحاجة مهمة أو كبيرة بما يكفي إنها تفرق.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 3",
      "tags": [
@@ -24221,7 +24630,9 @@
     {
      "id": "en-v27",
      "title": "wore on",
+     "title_ar": "مرّ بالتدريج (wore on)",
      "body": "Passed gradually, as in «as the morning wore on».",
+     "body_ar": "عدّى بالتدريج زي «as the morning wore on» يعني الصبح مرّ.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 4",
      "tags": [
@@ -24231,7 +24642,9 @@
     {
      "id": "en-v28",
      "title": "pedal stroke",
+     "title_ar": "دفعة الدوّاسة",
      "body": "A single push of a bicycle pedal.",
+     "body_ar": "دفعة واحدة على دوّاسة الدراجة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 2, Lesson 4",
      "tags": [
@@ -24241,7 +24654,9 @@
     {
      "id": "en-v29",
      "title": "site of memory",
+     "title_ar": "موقع الذاكرة",
      "body": "A place that carries historical significance and collective memory.",
+     "body_ar": "مكان بيحمل أهمية تاريخية وذاكرة جماعية.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 1",
      "tags": [
@@ -24251,7 +24666,9 @@
     {
      "id": "en-v30",
      "title": "massive",
+     "title_ar": "ضخم (massive)",
      "body": "Very large; its antonym is tiny.",
+     "body_ar": "كبير جدًّا؛ وضدها tiny يعني صغير جدًّا.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 1",
      "tags": [
@@ -24261,7 +24678,9 @@
     {
      "id": "en-v31",
      "title": "chronological order",
+     "title_ar": "الترتيب الزمني",
      "body": "Arranged in the order in which events happened.",
+     "body_ar": "مرتب على ترتيب حصول الأحداث.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 2",
      "tags": [
@@ -24271,7 +24690,9 @@
     {
      "id": "en-v32",
      "title": "multilingual",
+     "title_ar": "متعدد اللغات",
      "body": "Available in several languages.",
+     "body_ar": "متاح بعدة لغات.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 2",
      "tags": [
@@ -24281,7 +24702,9 @@
     {
      "id": "en-v33",
      "title": "curator",
+     "title_ar": "أمين المتحف (curator)",
      "body": "The person responsible for selecting and presenting a collection.",
+     "body_ar": "المسؤول عن اختيار المجموعة وعرضها.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 2",
      "tags": [
@@ -24291,7 +24714,9 @@
     {
      "id": "en-v34",
      "title": "viral claim",
+     "title_ar": "الادعاء الفيروسي",
      "body": "A statement that spreads quickly online, often before it is verified.",
+     "body_ar": "كلام بينتشر بسرعة على الإنترنت وغالبًا قبل التحقق منه.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 3",
      "tags": [
@@ -24301,7 +24726,9 @@
     {
      "id": "en-v35",
      "title": "significant",
+     "title_ar": "مهم (significant)",
      "body": "Great or important enough to be noticed.",
+     "body_ar": "كبير أو مهم بما يكفي إنه يتلاحظ.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 3",
      "tags": [
@@ -24311,7 +24738,9 @@
     {
      "id": "en-v36",
      "title": "trivial",
+     "title_ar": "تافه (trivial)",
      "body": "Not serious or important; the opposite of significant.",
+     "body_ar": "مش خطير ومش مهم؛ وضدها significant.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 3",
      "tags": [
@@ -24321,7 +24750,9 @@
     {
      "id": "en-v37",
      "title": "claim",
+     "title_ar": "الادعاء (claim)",
      "body": "A statement that something is true, which still needs evidence.",
+     "body_ar": "كلام بيقول إن حاجة صح ولسه محتاج دليل.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 3",
      "tags": [
@@ -24332,7 +24763,9 @@
     {
      "id": "en-v38",
      "title": "submerged",
+     "title_ar": "مغمور (submerged)",
      "body": "Covered or hidden under water.",
+     "body_ar": "مغطى أو مستخبي تحت الماء.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 4",
      "tags": [
@@ -24342,7 +24775,9 @@
     {
      "id": "en-v39",
      "title": "documentation",
+     "title_ar": "التوثيق (documentation)",
      "body": "The evidence provided by records, photographs, maps and notes.",
+     "body_ar": "الدليل اللي بتقدمه السجلات والصور والخرايط والملاحظات.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 4",
      "tags": [
@@ -24352,7 +24787,9 @@
     {
      "id": "en-v40",
      "title": "excavation",
+     "title_ar": "الحفر (excavation)",
      "body": "The work of digging up buried remains.",
+     "body_ar": "شغل استخراج البقايا المدفونة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 4",
      "tags": [
@@ -24362,7 +24799,9 @@
     {
      "id": "en-v41",
      "title": "remarkable",
+     "title_ar": "جدير بالانتباه (remarkable)",
      "body": "Notable and worth attention.",
+     "body_ar": "ملحوظ ويستاهل الانتباه.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 4",
      "tags": [
@@ -24372,7 +24811,9 @@
     {
      "id": "en-v42",
      "title": "accurate",
+     "title_ar": "دقيق (accurate)",
      "body": "Correct and reliable.",
+     "body_ar": "صحيح وموثوق فيه.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 3, Lesson 4",
      "tags": [
@@ -24382,7 +24823,9 @@
     {
      "id": "en-v43",
      "title": "leftover food",
+     "title_ar": "بقايا الأكل",
      "body": "Food that remains after a meal and is often thrown away.",
+     "body_ar": "الأكل اللي بيفضل بعد الوجبة وغالبًا بيتشال.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 1",
      "tags": [
@@ -24392,7 +24835,9 @@
     {
      "id": "en-v44",
      "title": "significantly",
+     "title_ar": "بشكل ملحوظ (significantly)",
      "body": "In an important or noticeable way; a degree adverb.",
+     "body_ar": "بطريقة مهمة أو واضحة؛ ظرف درجة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 1",
      "tags": [
@@ -24402,7 +24847,9 @@
     {
      "id": "en-v45",
      "title": "fronting",
+     "title_ar": "التقديم (fronting)",
      "body": "Placing a phrase at the start of a sentence to emphasise it.",
+     "body_ar": "تحط عبارة في أول الجملة عشان توكّدها.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 1",
      "tags": [
@@ -24412,7 +24859,9 @@
     {
      "id": "en-v46",
      "title": "generosity",
+     "title_ar": "الكرم (generosity)",
      "body": "Being kind and willing to give time or things to others.",
+     "body_ar": "إنك تكون طيب ومستعد تدّي وقتك أو حاجتك للناس.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 1",
      "tags": [
@@ -24422,7 +24871,9 @@
     {
      "id": "en-v47",
      "title": "brand loyalty",
+     "title_ar": "الولاء للعلامة",
      "body": "Repeatedly buying the same brand because of a connection with it.",
+     "body_ar": "إنك تفضل تشتري نفس العلامة بسبب ارتباط بيها.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 2",
      "tags": [
@@ -24432,7 +24883,9 @@
     {
      "id": "en-v48",
      "title": "scroll",
+     "title_ar": "التصفح بالتمرير (scroll)",
      "body": "To move through content on a screen, often for a long time.",
+     "body_ar": "إنك تتحرك في المحتوى على الشاشة، وغالبًا لفترة طويلة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 3",
      "tags": [
@@ -24442,7 +24895,9 @@
     {
      "id": "en-v49",
      "title": "notification",
+     "title_ar": "الإشعار (notification)",
      "body": "A message that alerts you to something on a device.",
+     "body_ar": "رسالة بتنبّهك لحاجة على الجهاز.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 3",
      "tags": [
@@ -24452,7 +24907,9 @@
     {
      "id": "en-v50",
      "title": "concentration",
+     "title_ar": "التركيز (concentration)",
      "body": "The ability to keep your attention on one thing.",
+     "body_ar": "قدرتك إنك تحافظ على انتباهك لحاجة واحدة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 3",
      "tags": [
@@ -24462,7 +24919,9 @@
     {
      "id": "en-v51",
      "title": "urgency",
+     "title_ar": "الاستعجال (urgency)",
      "body": "A persuasive technique that makes the buyer feel the offer will end soon.",
+     "body_ar": "أداة إقناع بتخلي المشتري حاسس إن العرض هيخلص قريب.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 4",
      "tags": [
@@ -24472,7 +24931,9 @@
     {
      "id": "en-v52",
      "title": "loss aversion",
+     "title_ar": "الخوف من الفوات",
      "body": "A persuasive technique that plays on the fear of missing out or losing something.",
+     "body_ar": "أداة إقناع بتلعب على الخوف من إنك تفوّت أو تخسر حاجة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Lesson 4",
      "tags": [
@@ -24482,7 +24943,9 @@
     {
      "id": "en-v53",
      "title": "headline",
+     "title_ar": "العنوان الرئيسي (headline)",
      "body": "The short line above an article that signals its subject or position.",
+     "body_ar": "السطر القصير اللي فوق المقال وبيشير لموضوعه أو موقفه.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 4, Home Assessment",
      "tags": [
@@ -24493,7 +24956,9 @@
     {
      "id": "en-v54",
      "title": "biodiversity",
+     "title_ar": "التنوع البيولوجي",
      "body": "The variety of plant and animal life in an area.",
+     "body_ar": "تنوع النبات والحيوان في منطقة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 1",
      "tags": [
@@ -24503,7 +24968,9 @@
     {
      "id": "en-v55",
      "title": "consensus",
+     "title_ar": "التوافق (consensus)",
      "body": "General agreement among a group of people.",
+     "body_ar": "اتفاق عام بين مجموعة ناس.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 1",
      "tags": [
@@ -24513,7 +24980,9 @@
     {
      "id": "en-v56",
      "title": "greenhouse gases",
+     "title_ar": "غازات الدفيئة",
      "body": "Gases that trap heat in the atmosphere and drive the climate crisis.",
+     "body_ar": "غازات بتحبس الحرارة في الجو وبتسبب أزمة المناخ.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 1",
      "tags": [
@@ -24523,7 +24992,9 @@
     {
      "id": "en-v57",
      "title": "renewable energy",
+     "title_ar": "الطاقة المتجددة",
      "body": "Energy from sources that are replaced naturally: solar, wind, hydro, geothermal.",
+     "body_ar": "طاقة من مصادر بتتجدد طبيعيًا: الشمس والرياح والمياه والحرارة الجوفية.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 2",
      "tags": [
@@ -24533,7 +25004,9 @@
     {
      "id": "en-v58",
      "title": "wind turbine",
+     "title_ar": "توربين الرياح",
      "body": "A machine that harnesses the kinetic energy of wind.",
+     "body_ar": "آلة بتستغل الطاقة الحركية للرياح.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 2",
      "tags": [
@@ -24543,7 +25016,9 @@
     {
      "id": "en-v59",
      "title": "geothermal",
+     "title_ar": "الحرارة الجوفية (geothermal)",
      "body": "Using the heat of the Earth as an energy source.",
+     "body_ar": "استخدام حرارة الأرض كمصدر طاقة.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 2",
      "tags": [
@@ -24553,7 +25028,9 @@
     {
      "id": "en-v60",
      "title": "initiative",
+     "title_ar": "المبادرة (initiative)",
      "body": "A plan or programme introduced to achieve a specific goal.",
+     "body_ar": "خطة أو برنامج بيتقدم لتحقيق هدف معين.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 3",
      "tags": [
@@ -24563,7 +25040,9 @@
     {
      "id": "en-v61",
      "title": "recycling",
+     "title_ar": "إعادة التدوير",
      "body": "Converting waste materials into new, reusable products.",
+     "body_ar": "تحويل المخلفات لمنتجات جديدة قابلة للاستخدام.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 3",
      "tags": [
@@ -24573,7 +25052,9 @@
     {
      "id": "en-v62",
      "title": "sustainability",
+     "title_ar": "الاستدامة",
      "body": "Meeting present needs without harming future generations.",
+     "body_ar": "إنك تلبي احتياجات الحاضر من غير ما تضر الأجيال الجاية.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 3",
      "tags": [
@@ -24583,7 +25064,9 @@
     {
      "id": "en-v63",
      "title": "eco-activism",
+     "title_ar": "النشاط البيئي (eco-activism)",
      "body": "Organised action to protect the environment, such as a community campaign.",
+     "body_ar": "عمل منظم لحماية البيئة زي حملة مجتمعية.",
      "skill": "vocabulary",
      "source": "كتاب الطالب — اللغة الإنجليزية، الجزء الأول (تانية بكالوريا) — Unit 5, Lesson 5",
      "tags": [
@@ -24593,7 +25076,9 @@
     {
      "id": "en-v64",
      "title": "evidence",
+     "title_ar": "الدليل (evidence)",
      "body": "Facts or details that support a claim; the third part of a JRE answer.",
+     "body_ar": "حقائق أو تفاصيل بتدعم ادعاء؛ الجزء التالت في إجابة JRE.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — JRE items",
      "tags": [
@@ -24603,7 +25088,9 @@
     {
      "id": "en-v65",
      "title": "judgement",
+     "title_ar": "الحكم (judgement)",
      "body": "A stated position reached after weighing evidence.",
+     "body_ar": "موقف معلن بتوصله بعد ما توازن الأدلة.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — JRE items",
      "tags": [
@@ -24613,7 +25100,9 @@
     {
      "id": "en-v66",
      "title": "consequence",
+     "title_ar": "النتيجة (consequence)",
      "body": "A result that follows from an action or cause.",
+     "body_ar": "نتيجة بتترتب على فعل أو سبب.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -24623,7 +25112,9 @@
     {
      "id": "en-v67",
      "title": "factor",
+     "title_ar": "العامل (factor)",
      "body": "One element that contributes to a result.",
+     "body_ar": "عنصر بيساهم في نتيجة.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -24633,7 +25124,9 @@
     {
      "id": "en-v68",
      "title": "impact",
+     "title_ar": "الأثر (impact)",
      "body": "A strong effect on something.",
+     "body_ar": "تأثير قوي على حاجة.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -24643,7 +25136,9 @@
     {
      "id": "en-v69",
      "title": "trend",
+     "title_ar": "الاتجاه (trend)",
      "body": "A general direction of change over time.",
+     "body_ar": "اتجاه عام في التغير مع الوقت.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -24653,7 +25148,9 @@
     {
      "id": "en-v70",
      "title": "assumption",
+     "title_ar": "الافتراض (assumption)",
      "body": "Something accepted as true without proof; often the weakness in an argument.",
+     "body_ar": "حاجة بتتقبل كإنها صح من غير دليل؛ وغالبًا دي نقطة الضعف في الحجة.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -24663,7 +25160,9 @@
     {
      "id": "en-v71",
      "title": "reliable",
+     "title_ar": "موثوق (reliable)",
      "body": "Able to be trusted to give the same result or tell the truth.",
+     "body_ar": "ينفع تثق فيه إنه يدي نفس النتيجة أو يقول الحقيقة.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -24673,7 +25172,9 @@
     {
      "id": "en-v72",
      "title": "unrepresentative",
+     "title_ar": "غير ممثل (unrepresentative)",
      "body": "Not typical of the whole group, so a weak basis for a claim.",
+     "body_ar": "مش بيشبه المجموعة كلها، فبيبقى أساس ضعيف لأي ادعاء.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Unit 1, Lesson 4",
      "tags": [
@@ -24683,7 +25184,9 @@
     {
      "id": "en-v73",
      "title": "persuasive",
+     "title_ar": "مقنع (persuasive)",
      "body": "Able to change a reader's view through language and evidence.",
+     "body_ar": "قادر يغيّر رأي القارئ باللغة والأدلة.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Unit 1 and Unit 4 items",
      "tags": [
@@ -24693,7 +25196,9 @@
     {
      "id": "en-v74",
      "title": "objective",
+     "title_ar": "موضوعي (objective)",
      "body": "Based on facts rather than personal feeling.",
+     "body_ar": "مبني على الحقائق مش على الإحساس الشخصي.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Unit 3, Lesson 1",
      "tags": [
@@ -24703,7 +25208,9 @@
     {
      "id": "en-v75",
      "title": "subjective",
+     "title_ar": "ذاتي (subjective)",
      "body": "Based on personal feeling rather than facts.",
+     "body_ar": "مبني على الإحساس الشخصي مش على الحقائق.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Unit 3, Lesson 1",
      "tags": [
@@ -24713,7 +25220,9 @@
     {
      "id": "en-v76",
      "title": "adequate",
+     "title_ar": "كافٍ (adequate)",
      "body": "Enough for the purpose, but not more.",
+     "body_ar": "كافي للغرض، ومش أكتر.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -24723,7 +25232,9 @@
     {
      "id": "en-v77",
      "title": "relevant",
+     "title_ar": "مرتبط بالموضوع (relevant)",
      "body": "Directly connected to the point being made.",
+     "body_ar": "متصل مباشرة بالنقطة اللي بتتكلم عنها.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — writing tasks",
      "tags": [
@@ -24733,7 +25244,9 @@
     {
      "id": "en-v78",
      "title": "specific",
+     "title_ar": "محدد (specific)",
      "body": "Precise and clearly identified, rather than general.",
+     "body_ar": "دقيق وواضح التحديد، مش عام.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — writing tasks",
      "tags": [
@@ -24743,7 +25256,9 @@
     {
      "id": "en-v79",
      "title": "consistent",
+     "title_ar": "متسق (consistent)",
      "body": "Not changing; agreement between parts.",
+     "body_ar": "مش بيتغير، وفيه اتفاق بين الأجزاء.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — writing tasks",
      "tags": [
@@ -24753,7 +25268,9 @@
     {
      "id": "en-v80",
      "title": "implication",
+     "title_ar": "المعنى الضمني (implication)",
      "body": "A meaning suggested but not stated; what follows from a claim.",
+     "body_ar": "معنى مفهوم من غير ما يتقال صريح؛ واللي بيترتب على الادعاء.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -24763,7 +25280,9 @@
     {
      "id": "en-v81",
      "title": "perspective",
+     "title_ar": "وجهة النظر (perspective)",
      "body": "The point of view from which something is seen.",
+     "body_ar": "الزاوية اللي بتشوف منها الحاجة.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading items",
      "tags": [
@@ -24773,7 +25292,9 @@
     {
      "id": "en-v82",
      "title": "contrast",
+     "title_ar": "التضاد (contrast)",
      "body": "Showing difference between two things.",
+     "body_ar": "إنك توضّح الفرق بين حاجتين.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — reading and writing tasks",
      "tags": [
@@ -24783,7 +25304,9 @@
     {
      "id": "en-v83",
      "title": "emphasis",
+     "title_ar": "التوكيد (emphasis)",
      "body": "Extra weight given to a point, in speech, writing or by fronting.",
+     "body_ar": "وزن زيادة بتديه لنقطة، في الكلام أو الكتابة أو بالتقديم.",
      "skill": "vocabulary",
      "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Unit 4, Lesson 1",
      "tags": [

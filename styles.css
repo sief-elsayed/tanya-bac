@@ -178,3 +178,5 @@ body.hide-ar .arline { display: none !important; }
 .artoggle { margin: 0 4px 10px; }
 .artoggle .btn { font-size: 12.5px; padding: 7px 12px; }
 .arbtn-sep { opacity: .5; }
+.subunit { font-size: 13.5px; font-weight: 700; color: var(--muted, #777); margin: 14px 4px 4px; }
+.subunit .cnt { font-weight: 500; opacity: .8; }
