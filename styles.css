@@ -168,3 +168,13 @@ h2.section{font-size:15px;margin:18px 4px 8px;color:var(--brand-2)}
 .pickrow input { width: 20px; height: 20px; flex: 0 0 auto; accent-color: #1f3a5f; }
 .pickname { flex: 1 1 auto; line-height: 1.6; }
 .pickn { flex: 0 0 auto; font-size: 12px; color: var(--muted, #777); }
+.rsrc { font-size: 12px; color: var(--muted, #777); margin: 8px 0 0; line-height: 1.8; }
+.arline { color: #6f6f6f; }
+.artitle { font-size: 13px; font-weight: 500; margin-top: 2px; line-height: 1.7; }
+.arbody { font-size: 13.5px; }
+.arexplain { font-size: 13.5px; margin-top: 6px; }
+.arsummary { font-size: 13.5px; margin-top: 8px; }
+body.hide-ar .arline { display: none !important; }
+.artoggle { margin: 0 4px 10px; }
+.artoggle .btn { font-size: 12.5px; padding: 7px 12px; }
+.arbtn-sep { opacity: .5; }

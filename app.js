@@ -236,6 +236,7 @@ function go(hash) { location.hash = hash; }
 
 function render() {
   if (!DATA) return;
+  applyArPref();
   stopExamClock();
   var p = parts();
   if (p[0] === 's' && p[2] === 'l' && p[4] === 'again') {
@@ -272,9 +273,9 @@ function render() {
     return renderMistakes();
   }
   if (p[0] === 'ideas') {
-    if (p[2] === 'se' && p[3] && p[4] === 'y') { setYearFilter(p[5]); return renderIdeas(p[1] || null, p[3]); }
-    if (p[2] === 'y') { setYearFilter(p[3]); return renderIdeas(p[1] || null, null); }
-    return renderIdeas(p[1] || null, (p[2] === 'se' && p[3]) ? p[3] : null);
+    if (p[2] === 'y') { setIdeasYear(p[3]); return renderIdeas(p[1] || null, null, null); }
+    if (p[2] === 'sk' && p[3]) { return renderIdeas(p[1] || null, null, decodeURIComponent(p[3])); }
+    return renderIdeas(p[1] || null, (p[2] === 'se' && p[3]) ? p[3] : null, null);
   }
   if (p[0] === 'plan') return renderPlan();
   if (p[0] === 'exam') {
@@ -521,15 +522,23 @@ function renderLesson(sid, lid) {
   var lessonSec = sectionOfLesson(sub, lid);
   setTop(true, lesson.title, lessonSec ? (sectionTitle(lessonSec) || sub.name) : sub.name);
   var ideas = ideasOf(lesson), qs = questionsOf(lesson);
+  var hasAr = !!lesson.summary_ar || qs.some(function (q) { return !!q.explain_ar; });
   var html = '';
+  if (hasAr) {
+    html += '<div class="btnrow artoggle"><button class="btn ghost' + (showAr() ? ' on' : '') + '" type="button" id="arToggle">' +
+      (showAr() ? 'إخفاء العربي' : 'عرض العربي') + ' <span class="arbtn-sep">·</span> عربي / English</button></div>';
+  }
   if (lesson.unit) html += '<div class="unit" style="margin-top:0">' + esc(lesson.unit) + '</div>';
   if (lesson.page) {
     var partTxt = lesson.part ? ('الجزء ' + (lesson.part === 1 ? 'الأول' : 'التاني') + ' · ') : '';
     html += '<p class="note" style="margin:0 4px 10px">الدرس ده في الكتاب: ' + partTxt + 'ص ' + esc(ar(lesson.page)) + '</p>';
   }
 
-  if (lesson.summary) {
-    html += '<div class="card"><h2>خلاصة الدرس</h2><p dir="auto" style="color:var(--ink);font-size:15px">' + esc(lesson.summary) + '</p></div>';
+  if (lesson.summary || lesson.summary_ar) {
+    html += '<div class="card"><h2>خلاصة الدرس</h2>';
+    if (lesson.summary) html += '<p dir="auto" style="color:var(--ink);font-size:15px">' + esc(lesson.summary) + '</p>';
+    if (lesson.summary_ar) html += '<p class="arline arsummary" dir="auto">' + esc(lesson.summary_ar) + '</p>';
+    html += '</div>';
   }
 
   html += '<div class="card"><h2>أهم الأفكار</h2>';
@@ -581,6 +590,8 @@ function renderLesson(sid, lid) {
     html += '<a class="btn ghost" style="margin-top:4px" href="' + esc(lesson.video.url) + '" target="_blank" rel="noopener noreferrer">شوف الفيديو: ' + esc(vt) + esc(vc) + '</a>';
   }
   view.innerHTML = html;
+  var arBtn = document.getElementById('arToggle');
+  if (arBtn) arBtn.addEventListener('click', function () { setShowAr(!showAr()); render(); });
 }
 
 function renderQuestion(sid, lid, pos) {
@@ -631,6 +642,7 @@ function renderQuestion(sid, lid, pos) {
       html += '<div class="verdict">مفيش إجابة رسمية منشورة للسؤال ده</div>';
     }
     if (q.explain) html += '<p dir="auto">' + esc(q.explain) + '</p>';
+    if (q.explain_ar) html += '<p class="arline arexplain" dir="auto">' + esc(q.explain_ar) + '</p>';
     if (q.source) html += '<div class="src">' + esc(q.source) + '</div>';
     html += '</div>';
     var next = pos + 1 < a.qs.length ? ('#/s/' + sid + '/l/' + lid + '/q/' + (pos + 1)) : ('#/s/' + sid + '/l/' + lid + '/r');
@@ -723,6 +735,7 @@ function attemptView(o) {
       html += '<div class="verdict">مفيش إجابة رسمية منشورة للسؤال ده</div>';
     }
     if (q.explain) html += '<p dir="auto">' + esc(q.explain) + '</p>';
+    if (q.explain_ar) html += '<p class="arline arexplain" dir="auto">' + esc(q.explain_ar) + '</p>';
     if (q.source) html += '<div class="src">' + esc(q.source) + '</div>';
     html += '</div>';
     html += '<div class="btnrow"><a class="btn" href="' + o.nextHref + '">' + o.nextLabel + '</a></div>';
@@ -824,11 +837,18 @@ function renderCumResult(sid, secId) {
 /* ---------- تصنيف السنة الدراسية (النحو والبلاغة تراكمي) ---------- */
 var YEARS = [{ n: 1, t: 'أولى ثانوي' }, { n: 2, t: 'تانية بكالوريا' }, { n: 3, t: 'تالتة ثانوي' }];
 var YEAR_SECTIONS = { nahw: 1, balagha: 1 };
-function yearOf(o) { return (o && o.year) ? +o.year : 2; }
+function yearOf(o) {
+  if (!o) return 2;
+  var y = o.year;
+  if (y === undefined || y === null || y === '') return 2;
+  if (y === 'تأسيس' || y === '0' || y === 0) return -1;
+  return +y;
+}
 function yearFilter() { return PROGRESS.yearFilter ? +PROGRESS.yearFilter : 0; }
 function setYearFilter(n) { PROGRESS.yearFilter = n ? +n : 0; saveProgress(); }
 function inYear(o) { var f = yearFilter(); return !f || yearOf(o) === f; }
 function yearName(n) {
+  if (+n === -1) return 'تأسيس';
   var y = YEARS.filter(function (x) { return x.n === +n; });
   return y.length ? y[0].t : '';
 }
@@ -1310,6 +1330,7 @@ function renderExamResult() {
     if (v !== undefined && v !== null) html += '<div class="verdict">إجابتك: <span dir="auto">' + esc(q.options[v]) + '</span></div>';
     if (hasKey) html += '<div class="verdict ' + (ok ? 'ok' : 'bad') + '">الصح: <span dir="auto">' + esc(q.options[q.answer]) + '</span></div>';
     if (q.explain) html += '<p dir="auto">' + esc(q.explain) + '</p>';
+    if (q.explain_ar) html += '<p class="arline arexplain" dir="auto">' + esc(q.explain_ar) + '</p>';
     if (q.source) html += '<div class="src">' + esc(q.source) + '</div>';
     html += '</div></div>';
   });
@@ -1458,14 +1479,48 @@ function allIdeas() {
   });
   return out;
 }
+function showAr() { return PROGRESS.showAr === false ? false : true; }
+function setShowAr(v) { PROGRESS.showAr = !!v; saveProgress(); }
+function applyArPref() {
+  if (document.body) document.body.classList.toggle('hide-ar', !showAr());
+}
+function ideasYear() { return PROGRESS.ideasYear ? +PROGRESS.ideasYear : 0; }
+function setIdeasYear(n) { PROGRESS.ideasYear = n ? +n : 0; saveProgress(); }
+function ideaSkills(sub) {
+  var out = [];
+  ideasOf(sub).forEach(function (r) {
+    if (r.skill && out.indexOf(r.skill) < 0) out.push(r.skill);
+  });
+  return out;
+}
+function ideaYears(sub) {
+  var out = [];
+  ideasOf(sub).forEach(function (r) {
+    if (r.year === undefined || r.year === null || r.year === '') return;
+    var y = yearOf(r);
+    if (out.indexOf(y) < 0) out.push(y);
+  });
+  out.sort(function (a, b) { return a - b; });
+  return out;
+}
+function skillLabel(s) {
+  var m = {
+    grammar: 'القواعد (Grammar)', writing: 'الكتابة (Writing)', reading: 'القراءة (Reading)',
+    criticism: 'النقد (Criticism)', essay: 'المقال (Essay)', vocabulary: 'المفردات (Vocabulary)'
+  };
+  return m[s] || s;
+}
 function ruleCard(sub, r, showSub) {
   var html = '<article class="rule" data-id="' + esc(r.id) + '">';
   html += '<button class="rulehead" type="button" aria-expanded="false">';
   html += '<span class="rtitle" dir="auto">' + esc(r.title) + '</span>';
   html += '<span class="chev" aria-hidden="true">+</span></button>';
+  if (r.title_ar) html += '<div class="arline artitle" dir="auto">' + esc(r.title_ar) + '</div>';
   if (showSub) html += '<div class="rsub">' + esc(sub.name) + (r.sec ? ' — ' + esc(r.sec) : '') + '</div>';
-  if (YEAR_SECTIONS[r.secId || '']) html += '<div class="rsub">' + esc(yearName(yearOf(r))) + '</div>';
+  if (r.year !== undefined && r.year !== null && r.year !== '') html += '<div class="rsub">' + esc(yearName(yearOf(r))) + '</div>';
   if (r.body) html += '<p class="rbody clamp" dir="auto">' + esc(r.body) + '</p>';
+  if (r.body_ar) html += '<p class="rbody arline arbody" dir="auto">' + esc(r.body_ar) + '</p>';
+  if (r.source) html += '<p class="rsrc" hidden dir="auto">المصدر: ' + esc(r.source) + '</p>';
   if (r.points && r.points.length) {
     html += '<ul class="rpoints" hidden>';
     r.points.forEach(function (p) { html += '<li dir="auto">' + esc(p) + '</li>'; });
@@ -1487,32 +1542,60 @@ function bindRuleToggles() {
       if (body) body.classList.toggle('clamp', open);
       var pts = art.querySelector('.rpoints');
       if (pts) pts.hidden = open;
+      var src = art.querySelector('.rsrc');
+      if (src) src.hidden = open;
       var chev = art.querySelector('.chev');
       if (chev) chev.textContent = open ? '+' : '−';
     });
   });
 }
-function renderIdeas(sid, secId) {
+function renderIdeas(sid, secId, skillId) {
   var sub = sid ? subjectById(sid) : null;
   if (sid && !sub) { go('#/ideas'); return; }
+  var skills = sub ? ideaSkills(sub) : [];
+  var useSkills = skills.length > 1;
+  var years = sub ? ideaYears(sub) : [];
+  if (useSkills && secId) { go('#/ideas/' + sid); return; }
   var items = sid ? ideasOf(sub).map(function (r) { return { sub: sub, rule: r }; }) : allIdeas();
   items = items.filter(function (it) {
     return !YEAR_SECTIONS[it.rule.secId || ''] || inYear(it.rule);
   });
-
+  var iy = ideasYear();
+  if (years.length && iy) {
+    items = items.filter(function (it) {
+      var y = it.rule.year;
+      if (y === undefined || y === null || y === '') return false;
+      return yearOf(it.rule) === iy;
+    });
+  }
+  if (skillId) {
+    items = items.filter(function (it) { return it.rule.skill === skillId; });
+  }
+  if (useSkills) {
+    var skOrder = {};
+    skills.forEach(function (sk, i) { skOrder[sk] = i; });
+    items.sort(function (a, b) {
+      var x = skOrder[a.rule.skill], y = skOrder[b.rule.skill];
+      return (x === undefined ? 99 : x) - (y === undefined ? 99 : y);
+    });
+  }
   if (sid && secId && sub) {
     var secObj = sectionById(sub, secId);
     var secTitle = secObj ? sectionTitle(secObj) : '';
     items = items.filter(function (it) { return it.rule.sec === secTitle; });
   }
   setTop(true, 'أهم الأفكار', sid ? (sub ? sub.name : '') : 'كل المواد');
-  var html = '<div class="card"><p class="note">القواعد الثابتة اللي متتغيرش، مجموعة من ملخصات الدروس وأهم أفكارها. دوس على أي قاعدة تتفتح لك بتفاصيلها.</p>';
-  html += '<div class="meta">' + metaLine([items.length + ' قاعدة', sid && sub ? sub.name : (DATA.subjects || []).length + ' مواد']) + '</div>';
+  var hasSrc = items.some(function (it) { return !!it.rule.source; });
+  var noteTxt = hasSrc
+    ? 'قواعد ثابتة ومكتوبة بمصدرها. دوس على أي قاعدة تتفتح لك بتفاصيلها ومصدرها.'
+    : 'القواعد الثابتة اللي متتغيرش، مجموعة من ملخصات الدروس وأهم أفكارها. دوس على أي قاعدة تتفتح لك بتفاصيلها.';
+  var html = '<div class="card"><p class="note">' + noteTxt + '</p>';
+  html += '<div class="meta">' + metaLine([ar(items.length) + ' قاعدة', sid && sub ? sub.name : (DATA.subjects || []).length + ' مواد']) + '</div>';
   if (!sid) {
     html += '<div class="filters">';
     html += '<a class="chip on" href="#/ideas">الكل</a>';
     (DATA.subjects || []).forEach(function (s) {
-      html += '<a class="chip" href="#/ideas/' + esc(s.id) + '">' + esc(s.name) + ' <span class="cnt">(' + ideasOf(s).length + ')</span></a>';
+      html += '<a class="chip" href="#/ideas/' + esc(s.id) + '">' + esc(s.name) + ' <span class="cnt">(' + ar(ideasOf(s).length) + ')</span></a>';
     });
     html += '</div>';
   } else {
@@ -1521,34 +1604,45 @@ function renderIdeas(sid, secId) {
       html += '<a class="chip' + (s.id === sid && !secId ? ' on' : '') + '" href="#/ideas/' + esc(s.id) + '">' + esc(s.name) + '</a>';
     });
     html += '</div>';
-    if (sectionsOf(sub).length) {
+    if (useSkills) {
+      html += '<div class="filters"><a class="chip' + (!skillId ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '">كل المهارات</a>';
+      skills.forEach(function (sk) {
+        var n = ideasOf(sub).filter(function (r) { return r.skill === sk; }).length;
+        html += '<a class="chip' + (skillId === sk ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/sk/' + encodeURIComponent(sk) + '">' + esc(skillLabel(sk)) + ' <span class="cnt">(' + ar(n) + ')</span></a>';
+      });
+      html += '</div>';
+    } else if (sectionsOf(sub).length) {
       html += '<div class="filters"><a class="chip' + (!secId ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '">كل الأقسام</a>';
       sectionsOf(sub).forEach(function (sec) {
         var n = ideasOf(sub).filter(function (r) { return r.sec === sectionTitle(sec); }).length;
-        html += '<a class="chip' + (secId === sec.id ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/se/' + esc(sec.id) + '">' + esc(sectionTitle(sec)) + ' <span class="cnt">(' + n + ')</span></a>';
+        html += '<a class="chip' + (secId === sec.id ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/se/' + esc(sec.id) + '">' + esc(sectionTitle(sec)) + ' <span class="cnt">(' + ar(n) + ')</span></a>';
       });
       html += '</div>';
     }
   }
-  var hasYearSections = false;
-  if (sub) hasYearSections = sectionsOf(sub).some(function (x) { return yearScopedSection(x); });
-  if (hasYearSections) {
-    var yBase = '#/ideas/' + esc(sid) + (secId ? '/se/' + esc(secId) : '');
-    html += '<div class="card">' + yearChipsHtml(yBase) +
-      '<p class="note">النحو والبلاغة تراكمي من أولى وتانية وتالتة ثانوي.</p></div>';
+  if (years.length) {
+    html += '<div class="filters years">';
+    html += '<a class="chip' + (!iy ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/y/0">كل السنين</a>';
+    years.forEach(function (y) {
+      html += '<a class="chip' + (iy === y ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/y/' + y + '">' + esc(yearName(y)) + '</a>';
+    });
+    html += '</div>';
   }
   html += '</div>';
   if (!items.length) {
-    html += '<div class="card"><div class="empty"><div class="big">' + (hasYearSections && yearFilter() ? 'مفيش قواعد للسنة دي لسه' : 'لسه مفيش قواعد') + '</div>' +
-      (hasYearSections && yearFilter() ? 'مفيش قواعد لسه في ' + esc(yearName(yearFilter())) + '. جرّب «كل السنين».' : 'أهم أفكار المادة هتظهر هنا أول ما تتضاف.') + '</div></div>';
+    html += '<div class="card"><div class="empty"><div class="big">' + ((iy || skillId) ? 'مفيش قواعد هنا لسه' : 'لسه مفيش قواعد') + '</div>' +
+      ((iy || skillId) ? 'مفيش مداخل مطابقة للفلتر ده. جرّب «كل السنين» أو «كل المهارات».' : 'أهم أفكار المادة هتظهر هنا أول ما تتضاف.') + '</div></div>';
     view.innerHTML = html;
     return;
   }
   var lastGroup = null;
   items.forEach(function (it) {
-    var g = sid ? (it.rule.sec || '') : it.sub.name;
+    var g = sid ? (useSkills && it.rule.skill ? skillLabel(it.rule.skill) : (it.rule.sec || '')) : it.sub.name;
     if (g !== lastGroup) {
-      html += '<h2 class="section">' + esc(g || it.sub.name) + '</h2>';
+      var gN = sid && useSkills && it.rule.skill
+        ? ideasOf(sub).filter(function (r) { return r.skill === it.rule.skill; }).length
+        : 0;
+      html += '<h2 class="section">' + esc(g || it.sub.name) + (gN ? ' <span class="cnt">(' + ar(gN) + ')</span>' : '') + '</h2>';
       lastGroup = g;
     }
     html += ruleCard(it.sub, it.rule, false);
