@@ -461,8 +461,8 @@ function renderLessons(sid, secId) {
   if (scoped) lessons = lessons.filter(function (l) { return inYear(l); });
   var html = '';
   if (scoped) {
-    html += '<div class="card">' + yearChipsHtml('#/s/' + esc(sub.id) + '/se/' + esc(sec.id)) +
-      '<p class="note">النحو والبلاغة تراكمي من أولى وتانية وتالتة ثانوي. اختار السنة اللي عايز تراجعها.</p></div>';
+    html += '<div class="card">' + yearChipsHtml('#/s/' + esc(sub.id) + '/se/' + esc(sec.id), '', yearsOfLessons(sec.lessons)) +
+      '<p class="note">النحو والبلاغة تراكمي من التأسيس وأولى وتانية وتالتة ثانوي. اختار السنة اللي عايز تراجعها.</p></div>';
   }
   if (!lessons.length) {
     html += '<div class="card"><div class="empty"><div class="big">' + (scoped && yearFilter() ? 'مفيش محتوى للسنة دي لسه' : 'المحتوى لسه مش جاهز') + '</div>' +
@@ -853,12 +853,22 @@ function yearName(n) {
   return y.length ? y[0].t : '';
 }
 function yearScopedSection(sec) { return !!(sec && YEAR_SECTIONS[sec.id]); }
-function yearChipsHtml(base, extra) {
+function yearsOfLessons(lessons) {
+  var out = [];
+  (lessons || []).forEach(function (l) {
+    var y = yearOf(l);
+    if (out.indexOf(y) < 0) out.push(y);
+  });
+  out.sort(function (a, b) { return a - b; });
+  return out;
+}
+function yearChipsHtml(base, extra, years) {
   var f = yearFilter();
+  var ys = (years && years.length) ? years : YEARS.map(function (y) { return y.n; });
   var html = '<div class="filters years">';
   html += '<a class="chip' + (!f ? ' on' : '') + '" href="' + base + '/y/0' + (extra || '') + '">كل السنين</a>';
-  YEARS.forEach(function (y) {
-    html += '<a class="chip' + (f === y.n ? ' on' : '') + '" href="' + base + '/y/' + y.n + (extra || '') + '">' + esc(y.t) + '</a>';
+  ys.forEach(function (n) {
+    html += '<a class="chip' + (f === n ? ' on' : '') + '" href="' + base + '/y/' + n + (extra || '') + '">' + esc(yearName(n)) + '</a>';
   });
   html += '</div>';
   return html;
@@ -1023,7 +1033,10 @@ function renderMistakes(sidFilter) {
     var secOf = sectionOfLesson(x.sub, x.lid);
     return secOf && yearScopedSection(secOf);
   });
-  if (boxScoped) html += yearChipsHtml('#/mistakes' + (sidFilter ? '/f/' + esc(sidFilter) : ''));
+  if (boxScoped) {
+    var boxYears = yearsOfLessons(list.map(function (x) { return lessonById(x.sub, x.lid); }).filter(Boolean));
+    html += yearChipsHtml('#/mistakes' + (sidFilter ? '/f/' + esc(sidFilter) : ''), '', boxYears);
+  }
   html += '<div class="filters">';
   html += '<a class="chip' + (!sidFilter ? ' on' : '') + '" href="#/mistakes">الكل</a>';
   subs.forEach(function (sid) {
@@ -1197,8 +1210,14 @@ function renderExamScopes(sid) {
     '<div class="meta">' + metaLine([ar(Math.min(EXAM_N, nAll)) + ' سؤال من ' + ar(nAll)]) + '</div></div></a>';
   var anyScoped = sectionsOf(sub).some(function (x) { return yearScopedSection(x); });
   if (anyScoped) {
-    html += '</div><div class="card">' + yearChipsHtml('#/exam/s/' + esc(sid)) +
-      '<p class="note">النحو والبلاغة تراكمي من أولى وتانية وتالتة ثانوي، والامتحان بياخد من السنة المختارة.</p></div><div class="list">';
+    var examYears = [];
+    sectionsOf(sub).forEach(function (x) {
+      if (!yearScopedSection(x)) return;
+      yearsOfLessons(x.lessons).forEach(function (y) { if (examYears.indexOf(y) < 0) examYears.push(y); });
+    });
+    examYears.sort(function (a, b) { return a - b; });
+    html += '</div><div class="card">' + yearChipsHtml('#/exam/s/' + esc(sid), '', examYears) +
+      '<p class="note">النحو والبلاغة تراكمي من التأسيس وأولى وتانية وتالتة ثانوي، والامتحان بياخد من السنة المختارة.</p></div><div class="list">';
   }
   sectionsOf(sub).forEach(function (sec) {
     var n = examPool(sid, sec.id).length;
