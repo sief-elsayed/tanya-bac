@@ -37,8 +37,31 @@ var PROGRESS = loadProgress();
 function saveProgress() {
   try { localStorage.setItem(K_PROGRESS, JSON.stringify(PROGRESS)); } catch (e) {}
 }
+function curTerm() { return PROGRESS.term === 2 ? 2 : 1; }
+function setTerm(n) {
+  PROGRESS.term = (n === 2 ? 2 : 1);
+  saveProgress();
+}
+function termSuffix() { return curTerm() === 2 ? '@t2' : ''; }
+function recKey(sid, lid) { return sid + termSuffix() + '/' + lid; }
+function secKey(sid, secId) { return 'sec:' + sid + termSuffix() + '/' + secId; }
+function termName(n) { return 'الترم ' + ((n || curTerm()) === 1 ? 'الأول' : 'التاني'); }
+function termOfLesson(sub, l) {
+  var t = l && l.term;
+  if (t === 1 || t === '1') return 1;
+  if (t === 2 || t === '2') return 2;
+  return (+sub.term === 2) ? 2 : 1;
+}
+function inTerm(sub, l) { return termOfLesson(sub, l) === curTerm(); }
+function termOfIdea(sub, r) {
+  var t = r && r.term;
+  if (t === 1 || t === '1') return 1;
+  if (t === 2 || t === '2') return 2;
+  return (+sub.term === 2) ? 2 : 1;
+}
+function inIdeaTerm(sub, r) { return termOfIdea(sub, r) === curTerm(); }
 function rec(sid, lid) {
-  var k = sid + '/' + lid;
+  var k = recKey(sid, lid);
   if (!PROGRESS[k] || typeof PROGRESS[k] !== 'object') PROGRESS[k] = {};
   if (!PROGRESS[k].answers || typeof PROGRESS[k].answers !== 'object') PROGRESS[k].answers = {};
   return PROGRESS[k];
@@ -120,7 +143,7 @@ function scopePool(sub, scope, noFilter) {
       out.push({ lid: l.id, qi: qi });
     });
   });
-  if (scope.id === SUBJ_SCOPE && picked.length === scopeLessons(sub, scope).length) {
+  if (curTerm() === 1 && scope.id === SUBJ_SCOPE && picked.length === scopeLessons(sub, scope).length) {
     virtualGroups(sub).forEach(function (g) {
       var vl = virtualLesson(sub, g.id);
       if (!vl) return;
@@ -135,7 +158,7 @@ function scopePool(sub, scope, noFilter) {
 function sectionPool(sub, sec) { return scopePool(sub, sec); }
 function itemKey(it) { return it.lid + ':' + it.qi; }
 function sectionRec(sid, secId) {
-  var k = 'sec:' + sid + '/' + secId;
+  var k = secKey(sid, secId);
   if (!PROGRESS[k] || typeof PROGRESS[k] !== 'object') PROGRESS[k] = {};
   return PROGRESS[k];
 }
@@ -195,14 +218,27 @@ function sectionsOf(sub) { return (sub && sub.sections) || []; }
 function sectionTitle(sec) { return (sec && (sec.title || sec.name)) || ''; }
 function allLessons(sub) {
   var secs = sectionsOf(sub);
+  var out = [];
   if (secs.length) {
-    var out = [];
     secs.forEach(function (sec) {
       (sec.lessons || []).forEach(function (l) { out.push(l); });
     });
-    return out;
+  } else {
+    out = (sub && sub.lessons) || [];
   }
-  return (sub && sub.lessons) || [];
+  return out.filter(function (l) { return inTerm(sub, l); });
+}
+function lessonsOfTerm(sub, t) {
+  var secs = sectionsOf(sub);
+  var out = [];
+  if (secs.length) secs.forEach(function (sec) { (sec.lessons || []).forEach(function (l) { out.push(l); }); });
+  else out = (sub && sub.lessons) || [];
+  return out.filter(function (l) { return termOfLesson(sub, l) === t; });
+}
+function hasTermContent(sub, t) {
+  if (lessonsOfTerm(sub, t).length) return true;
+  if (t === 1) return true;
+  return ideasOf(sub).some(function (r) { return termOfIdea(sub, r) === t; });
 }
 function lessonById(sub, id) {
   var vl = virtualLesson(sub, id);
@@ -359,16 +395,17 @@ function subjectStats(sub) {
     var qs = questionsOf(l);
     if (qs.length) ready++;
     totalQ += qs.length;
-    var r = PROGRESS[sub.id + '/' + l.id];
+    var r = PROGRESS[recKey(sub.id, l.id)];
     if (r && r.answers) {
       Object.keys(r.answers).forEach(function (k) {
         if (r.answers[k] !== null && r.answers[k] !== undefined) answered++;
       });
     }
   });
-  totalQ += grammarQs(sub).length + skillQsAll(sub).length;
+  if (curTerm() === 1) totalQ += grammarQs(sub).length + skillQsAll(sub).length;
+  var gpfx = sub.id + termSuffix();
   Object.keys(PROGRESS).forEach(function (k) {
-    if (k.indexOf(sub.id + '/gq/') !== 0 && k.indexOf(sub.id + '/sk/') !== 0) return;
+    if (k.indexOf(gpfx + '/gq/') !== 0 && k.indexOf(gpfx + '/sk/') !== 0) return;
     var gr = PROGRESS[k];
     if (gr && gr.answers) Object.keys(gr.answers).forEach(function (x) {
       if (gr.answers[x] !== null && gr.answers[x] !== undefined) answered++;
@@ -449,6 +486,7 @@ function render() {
     if (p[2] === 'sk' && p[3]) { return renderIdeas(p[1] || null, null, decodeURIComponent(p[3])); }
     return renderIdeas(p[1] || null, (p[2] === 'se' && p[3]) ? p[3] : null, null);
   }
+  if (p[0] === 'term') { setTerm(parseInt(p[1], 10) || 1); return renderSubjects(); }
   if (p[0] === 'plan') return renderPlan();
   if (p[0] === 'exam') {
     if (p[1] === 's' && p[2] && p[3] === 't') { applyType('exam', p[2], null, p[4]); return renderExamScopes(p[2]); }
@@ -465,7 +503,54 @@ function render() {
 window.addEventListener('hashchange', function () { render(); window.scrollTo(0, 0); });
 
 /* ---------- screens ---------- */
+function termStats(sub, t) {
+  var ls = lessonsOfTerm(sub, t);
+  var q = 0, done = 0;
+  ls.forEach(function (l) {
+    q += questionsOf(l).length;
+    var r = PROGRESS[sub.id + (t === 2 ? '@t2' : '') + '/' + l.id];
+    if (r && r.answers) {
+      Object.keys(r.answers).forEach(function (k) {
+        if (r.answers[k] !== null && r.answers[k] !== undefined) done++;
+      });
+    }
+  });
+  var ide = ideasOf(sub).filter(function (r) { return termOfIdea(sub, r) === t; }).length;
+  return { lessons: ls.length, totalQ: q, answered: done, ideas: ide };
+}
+function renderSubjectsTerm2() {
+  setTop(false);
+  var GLYPHS = { history: '📜', programming: '💻', arabic: '📖', english: '🔤' };
+  var any = false;
+  var html = '<div class="hero"><h1>' + esc((DATA.meta && DATA.meta.title) || 'تانية بكالوريا') + '</h1>';
+  html += '<p class="track">الترم الثاني</p>';
+  html += '<p class="sub">مواد الترم التاني لوحدها: دروسها وأسئلتها وأفكارها، وتقدمك فيها منفصل عن الترم الأول.</p></div>';
+  html += '<div class="card"><div class="btnrow"><a class="btn ghost" href="#/term/1">رجوع للترم الأول</a></div></div>';
+  html += '<h2 class="section">مواد الترم التاني</h2><div class="list">';
+  (DATA.subjects || []).forEach(function (sub) {
+    var st = termStats(sub, 2);
+    if (st.lessons || st.totalQ || st.ideas) any = true;
+    var bits = [];
+    if (st.lessons) bits.push(ar(st.lessons) + ' درس');
+    if (st.totalQ) bits.push(ar(st.totalQ) + ' سؤال');
+    if (st.ideas) bits.push(ar(st.ideas) + ' فكرة');
+    if (!bits.length) bits.push('قريب');
+    html += '<a class="card subject" href="#/s/' + esc(sub.id) + '">';
+    html += '<div class="glyph">' + esc(GLYPHS[sub.id] || sub.name.slice(0, 1)) + '</div>';
+    html += '<div class="body"><div class="name" dir="auto">' + esc(sub.name) + '</div>';
+    html += '<div class="meta">' + metaLine(bits) + '</div></div></a>';
+  });
+  html += '</div>';
+  if (!any) {
+    html += '<div class="card"><div class="empty"><div class="big">الترم التاني — قريب</div>' +
+      'محتوى الترم التاني لسه مش متنزل. أول ما يوصل هتلاقي هنا كل مادة بدروسها وأسئلتها وأفكارها لوحدها.</div></div>';
+  }
+  html += '<div class="card"><div class="btnrow"><a class="btn ghost" href="#/term/1">رجوع للترم الأول</a></div></div>';
+  view.innerHTML = html;
+}
+
 function renderSubjects() {
+  if (curTerm() === 2) return renderSubjectsTerm2();
   setTop(false);
   var html = '';
   html += '<div class="hero"><h1>' + esc((DATA.meta && DATA.meta.title) || 'تانية بكالوريا') + '</h1>';
@@ -486,7 +571,7 @@ function renderSubjects() {
     (boxN ? '<div class="badge">' + ar(boxN) + '</div>' : '') + '</div></a>';
   html += '<a class="card subject" href="#/exam"><div class="glyph">⏱️</div><div class="body">' +
     '<div class="name">امتحان بالوقت</div>' +
-    '<div class="meta">' + metaLine(['20 سؤال في 30 دقيقة', examHistory().length ? ar(examHistory().length) + ' امتحان خلصته' : 'لسه ما عملتش امتحان']) + '</div></div></a>';
+    '<div class="meta">' + metaLine(['20 سؤال في 30 دقيقة', examHistory().filter(function (h) { return (h.term || 1) === curTerm(); }).length ? ar(examHistory().filter(function (h) { return (h.term || 1) === curTerm(); }).length) + ' امتحان خلصته' : 'لسه ما عملتش امتحان']) + '</div></div></a>';
   html += '<a class="card subject" href="#/ideas"><div class="glyph">💡</div><div class="body">' +
     '<div class="name">أهم الأفكار</div>' +
     '<div class="meta">' + metaLine([allIdeas().length + ' قاعدة ثابتة', 'صفحة لكل مادة وصفحة مجمعة']) + '</div></div></a>';
@@ -516,6 +601,14 @@ function renderSubjects() {
     if (st.totalQ) html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
     html += '</div></a>';
   });
+  var t2q = 0, t2l = 0;
+  (DATA.subjects || []).forEach(function (sub) {
+    var s2 = termStats(sub, 2);
+    t2q += s2.totalQ; t2l += s2.lessons;
+  });
+  html += '<a class="card subject" href="#/term/2"><div class="glyph">🌙</div><div class="body">' +
+    '<div class="name">الترم الثاني</div>' +
+    '<div class="meta">' + metaLine([(t2l || t2q) ? (ar(t2l) + ' درس · ' + ar(t2q) + ' سؤال') : 'قريب', 'مواد الترم التاني لوحدها']) + '</div></div></a>';
   html += '</div>';
 
   var pl = planGet();
@@ -591,20 +684,31 @@ function cumCardHtml(sub, scope, base, isSubject) {
 function renderSections(sid) {
   var sub = subjectById(sid);
   if (!sub) { go('#/'); return; }
-  setTop(true, sub.name, sub.term ? ('الترم ' + (sub.term === 1 ? 'الأول' : 'التاني') + ' · الأقسام') : 'الأقسام');
-  var secs = sectionsOf(sub);
+  setTop(true, sub.name, termName() + ' · الأقسام');
+  var secs = sectionsOf(sub).filter(function (sec) {
+    return (sec.lessons || []).some(function (l) { return inTerm(sub, l); });
+  });
   var html = '';
+  if (!secs.length) {
+    html += '<div class="card"><div class="empty"><div class="big">' + (curTerm() === 2 ? 'الترم التاني — قريب' : 'المحتوى لسه مش جاهز') + '</div>' +
+      (curTerm() === 2
+        ? 'محتوى ' + esc(sub.name) + ' للترم التاني لسه مش متنزل. هتلاقي هنا دروسه وأسئلته وأفكاره أول ما يوصل.'
+        : 'مفيش أقسام متضافة للمادة دي لحد دلوقتي.') + '</div></div>';
+    html += '<div class="card"><div class="btnrow"><a class="btn ghost" href="#/term/1">رجوع للترم الأول</a></div></div>';
+    view.innerHTML = html;
+    return;
+  }
   if (sub.note) html += '<div class="card"><p class="note" style="font-size:13.5px">' + esc(sub.note) + '</p></div>';
-  if (secs.length && allLessons(sub).length) {
+  if (secs.length && allLessons(sub).length && curTerm() === 1) {
     html += cumCardHtml(sub, subjectScope(sub), '#/s/' + esc(sub.id), true);
   }
   html += '<div class="list">';
   secs.forEach(function (sec, i) {
-    var lessons = sec.lessons || [];
+    var lessons = (sec.lessons || []).filter(function (l) { return inTerm(sub, l); });
     var totalQ = 0, answered = 0;
     lessons.forEach(function (l) {
       totalQ += questionsOf(l).length;
-      var r = PROGRESS[sub.id + '/' + l.id];
+      var r = PROGRESS[recKey(sub.id, l.id)];
       if (r && r.answers) {
         Object.keys(r.answers).forEach(function (k) {
           if (r.answers[k] !== null && r.answers[k] !== undefined) answered++;
@@ -622,7 +726,7 @@ function renderSections(sid) {
     html += '</div></a>';
   });
   html += '</div>';
-  var skGroups = TYPE_ORDER.filter(function (t) { return skillEntriesOf(sub, t).length; });
+  var skGroups = curTerm() === 1 ? TYPE_ORDER.filter(function (t) { return skillEntriesOf(sub, t).length; }) : [];
   if (skGroups.length) {
     html += '<h2 class="section">مهارات</h2><div class="list">';
     skGroups.forEach(function (t) {
@@ -636,7 +740,7 @@ function renderSections(sid) {
     html += '</div>';
   }
   html += '<div class="list">';
-  if (cumOf(sub).length) {
+  if (cumOf(sub).length && curTerm() === 1) {
     var cumN = cumOf(sub).length;
     var cumYrs = CUM_YEARS.filter(function (y) {
       return cumOf(sub).some(function (r) { return r.year === y; });
@@ -661,6 +765,7 @@ function renderLessons(sid, secId) {
   var headSub = sec ? sub.name : (sub.term ? ('الترم ' + (sub.term === 1 ? 'الأول' : 'التاني') + ' · الدروس') : 'الدروس');
   setTop(true, headTitle, headSub);
   var lessons = sec ? (sec.lessons || []) : (sub.lessons || []);
+  lessons = lessons.filter(function (l) { return inTerm(sub, l); });
   var scoped = sec ? yearScopedSection(sec) : false;
   if (scoped) lessons = lessons.filter(function (l) { return inYear(l); });
   var html = '';
@@ -689,7 +794,7 @@ function renderLessons(sid, secId) {
       html += '<div class="unit">' + esc(l.unit) + '</div>';
     }
     var qs = questionsOf(l);
-    var r = PROGRESS[sub.id + '/' + l.id];
+    var r = PROGRESS[recKey(sub.id, l.id)];
     var answered = 0, right = 0;
     if (r && r.answers) {
       Object.keys(r.answers).forEach(function (k) {
@@ -1098,7 +1203,7 @@ function scopeById(sub, scopeId) {
   return sectionById(sub, scopeId);
 }
 function scopeLessons(sub, scope) {
-  var ls = (scope && scope.lessons) || [];
+  var ls = ((scope && scope.lessons) || []).filter(function (l) { return inTerm(sub, l); });
   var f = yearFilter();
   if (f) ls = ls.filter(function (l) {
     var s = sectionOfLesson(sub, l.id);
@@ -1182,7 +1287,7 @@ function mistakesStore() {
   if (!PROGRESS.mistakes || typeof PROGRESS.mistakes !== 'object') PROGRESS.mistakes = {};
   return PROGRESS.mistakes;
 }
-function mk(sid, lid, qi) { return sid + '|' + lid + '|' + qi; }
+function mk(sid, lid, qi) { return sid + termSuffix() + '|' + lid + '|' + qi; }
 function addMistake(sid, lid, qi) { mistakesStore()[mk(sid, lid, qi)] = Date.now(); }
 function removeMistake(sid, lid, qi) { delete mistakesStore()[mk(sid, lid, qi)]; }
 function noteAnswer(sid, lid, qi, chosen, answer) {
@@ -1193,7 +1298,11 @@ function mistakeList(sidFilter) {
   var st = mistakesStore(), out = [];
   Object.keys(st).forEach(function (k) {
     var p = k.split('|');
-    var sid = p[0], lid = p[1], qi = +p[2];
+    var sidRaw = p[0], lid = p[1], qi = +p[2];
+    var keyTerm = 1, at = sidRaw.indexOf('@t');
+    var sid = sidRaw;
+    if (at >= 0) { sid = sidRaw.slice(0, at); keyTerm = +sidRaw.slice(at + 2) || 1; }
+    if (keyTerm !== curTerm()) return;
     if (sidFilter && sid !== sidFilter) return;
     var sub = subjectById(sid);
     if (!sub) return;
@@ -1351,7 +1460,7 @@ function examPool(sid, secId, noFilter) {
       out.push({ sid: sid, lid: l.id, qi: qi, q: q, lesson: l });
     });
   });
-  if (!secId) {
+  if (!secId && curTerm() === 1) {
     virtualGroups(sub).forEach(function (g) {
       var vl = virtualLesson(sub, g.id);
       if (!vl) return;
@@ -1368,7 +1477,7 @@ function startExam(sid, secId) {
   if (!pool.length) return null;
   var picked = shuffle(pool).slice(0, Math.min(EXAM_N, pool.length));
   PROGRESS.exam = {
-    sid: sid, sec: secId || null,
+    sid: sid, sec: secId || null, term: curTerm(),
     items: picked.map(function (x) { return { sid: x.sid, lid: x.lid, qi: x.qi }; }),
     orders: picked.map(function (x) { return shuffle(x.q.options.map(function (_, oi) { return oi; })); }),
     picks: {},
@@ -1409,7 +1518,7 @@ function renderExamHome() {
       '<div class="meta">' + metaLine([ar(n) + ' سؤال متاح', 'امتحان ' + ar(Math.min(EXAM_N, n)) + ' سؤال']) + '</div></div></a>';
   });
   html += '</div></div>';
-  var hist = examHistory();
+  var hist = examHistory().filter(function (h) { return (h.term || 1) === curTerm(); });
   html += '<h2 class="section">امتحاناتك اللي فاتت</h2>';
   if (!hist.length) {
     html += '<div class="card"><div class="empty"><div class="big">لسه ما عملتش امتحان</div>أول ما تخلّص امتحان، نتيجته هتتحفظ هنا على جهازك.</div></div>';
@@ -1545,7 +1654,7 @@ function finishExam() {
   var hist = examHistory();
   var d = new Date();
   hist.push({
-    scope: examScopeLabel(e.sid, e.sec), right: right, total: total,
+    scope: examScopeLabel(e.sid, e.sec), right: right, total: total, term: curTerm(),
     seconds: Math.round(used / 1000), when: ar(d.getDate()) + '/' + ar(d.getMonth() + 1)
   });
   if (hist.length > 30) hist.splice(0, hist.length - 30);
@@ -1596,22 +1705,39 @@ function isoOf(d) { return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' 
 function todayMid() { var d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
 function planGet() {
   var p = PROGRESS.plan;
-  if (!p || typeof p !== 'object' || !p.date) return null;
-  return p;
+  if (!p || typeof p !== 'object') return null;
+  if (p.date && !p.byTerm) return curTerm() === 1 ? p : null;
+  var x = p.byTerm && p.byTerm[curTerm()];
+  return (x && x.date) ? x : null;
 }
 function planSet(dateISO) {
   if (!dateISO) return;
-  PROGRESS.plan = { date: dateISO, setAt: Date.now() };
+  var p = PROGRESS.plan;
+  if (!p || typeof p !== 'object' || (p.date && !p.byTerm)) {
+    p = { byTerm: (p && p.date) ? { 1: { date: p.date, setAt: p.setAt } } : {} };
+  }
+  if (!p.byTerm) p.byTerm = {};
+  p.byTerm[curTerm()] = { date: dateISO, setAt: Date.now() };
+  PROGRESS.plan = p;
   saveProgress();
 }
-function planClear() { PROGRESS.plan = null; saveProgress(); }
+function planClear() {
+  var p = PROGRESS.plan;
+  if (p && p.byTerm) {
+    delete p.byTerm[curTerm()];
+    if (!Object.keys(p.byTerm).length) PROGRESS.plan = null;
+  } else {
+    PROGRESS.plan = null;
+  }
+  saveProgress();
+}
 function planLessons() {
   var out = [];
   (DATA.subjects || []).forEach(function (sub) {
-    allLessons(sub).forEach(function (l) {
+    lessonsOfTerm(sub, curTerm()).forEach(function (l) {
       var bank = questionsOf(l).length;
       if (!bank) return;
-      var r = PROGRESS[sub.id + '/' + l.id];
+      var r = PROGRESS[recKey(sub.id, l.id)];
       var done = r && r.answers ? answeredKeys(r).length : 0;
       out.push({ sub: sub, lesson: l, bank: bank, done: Math.min(done, bank), finished: done >= bank });
     });
@@ -1659,11 +1785,17 @@ function doneWord(n, total) {
   return 'خلصت ' + ar(n) + ' من ' + ar(total);
 }
 function renderPlan() {
-  setTop(true, 'خطة المذاكرة', 'اختيارية — تقدر تمسحها في أي وقت');
+  setTop(true, 'خطة المذاكرة', termName() + ' — اختيارية، تقدر تمسحها في أي وقت');
   var st = planState();
   var html = '';
   if (!st.set) {
     html += '<div class="card"><p class="note">حدد تاريخ امتحانك، والتطبيق هيوزّع الدروس اللي لسه ما خلصتهاش على الأيام الباقية. لو مش عايز، مفيش حاجة هتفضل تفكّرك.</p>';
+    if (!planLessons().length) {
+      html += '<p class="note" style="font-size:13px">مفيش دروس في ' + esc(termName()) + ' لسه، فمفيش حاجة تتوزع. الخطة هتشتغل أول ما المحتوى يوصل.</p>';
+      html += '<div class="btnrow"><a class="btn ghost" href="#/">رجوع</a></div></div>';
+      view.innerHTML = html;
+      return;
+    }
     html += '<label class="note" for="planDate">تاريخ الامتحان</label>';
     html += '<input id="planDate" type="date" dir="ltr" style="font:inherit;padding:10px;border-radius:10px;border:1px solid #ddd;width:100%;margin:6px 0 10px">';
     html += '<div class="btnrow"><button class="btn" type="button" id="planSave">احسب الخطة</button></div>';
@@ -1725,7 +1857,7 @@ function ideasOf(sub) { return (sub && sub.ideas) || []; }
 function allIdeas() {
   var out = [];
   (DATA.subjects || []).forEach(function (sub) {
-    ideasOf(sub).forEach(function (r) { out.push({ sub: sub, rule: r }); });
+    ideasOf(sub).forEach(function (r) { if (inIdeaTerm(sub, r)) out.push({ sub: sub, rule: r }); });
   });
   return out;
 }
@@ -1739,6 +1871,7 @@ function setIdeasYear(n) { PROGRESS.ideasYear = n ? +n : 0; saveProgress(); }
 function ideaSkills(sub) {
   var out = [];
   ideasOf(sub).forEach(function (r) {
+    if (!inIdeaTerm(sub, r)) return;
     if (r.skill && out.indexOf(r.skill) < 0) out.push(r.skill);
   });
   return out;
@@ -1746,6 +1879,7 @@ function ideaSkills(sub) {
 function ideaYears(sub) {
   var out = [];
   ideasOf(sub).forEach(function (r) {
+    if (!inIdeaTerm(sub, r)) return;
     if (r.year === undefined || r.year === null || r.year === '') return;
     var y = yearOf(r);
     if (out.indexOf(y) < 0) out.push(y);
@@ -1978,7 +2112,9 @@ function renderIdeas(sid, secId, skillId) {
   var secDriven = !!(sub && sub.id === 'arabic' && sectionsOf(sub).length);
   var showSkills = useSkills && !(secDriven && !skillId);
   var years = sub ? ideaYears(sub) : [];
-  var items = sid ? ideasOf(sub).map(function (r) { return { sub: sub, rule: r }; }) : allIdeas();
+  var items = sid
+    ? ideasOf(sub).filter(function (r) { return inIdeaTerm(sub, r); }).map(function (r) { return { sub: sub, rule: r }; })
+    : allIdeas();
   items = items.filter(function (it) {
     return !YEAR_SECTIONS[it.rule.secId || ''] || inYear(it.rule);
   });
@@ -2019,7 +2155,7 @@ function renderIdeas(sid, secId, skillId) {
   if (sid && secId && sub) {
     items = items.filter(function (it) { return ideaSectionId(sub, it.rule) === secId; });
   }
-  setTop(true, 'أهم الأفكار', sid ? (sub ? sub.name : '') : 'كل المواد');
+  setTop(true, 'أهم الأفكار', (sid ? (sub ? sub.name : '') : 'كل المواد') + (curTerm() === 2 ? ' — ' + termName() : ''));
   var hasSrc = items.some(function (it) { return !!it.rule.source; });
   var noteTxt = hasSrc
     ? 'قواعد ثابتة ومكتوبة بمصدرها. دوس على أي قاعدة تتفتح لك بتفاصيلها ومصدرها.'
@@ -2075,8 +2211,10 @@ function renderIdeas(sid, secId, skillId) {
   }
   html += '</div>';
   if (!items.length) {
-    html += '<div class="card"><div class="empty"><div class="big">' + ((iy || skillId || secId) ? 'مفيش قواعد هنا لسه' : 'لسه مفيش قواعد') + '</div>' +
-      ((iy || skillId || secId) ? 'مفيش مداخل مطابقة للفلتر ده. جرّب «كل السنين» أو «كل المهارات» أو «كل الأقسام».' : 'أهم أفكار المادة هتظهر هنا أول ما تتضاف.') + '</div></div>';
+    html += '<div class="card"><div class="empty"><div class="big">' + (curTerm() === 2 && !iy && !skillId && !secId ? 'الترم التاني — قريب' : ((iy || skillId || secId) ? 'مفيش قواعد هنا لسه' : 'لسه مفيش قواعد')) + '</div>' +
+      (curTerm() === 2 && !iy && !skillId && !secId
+        ? 'أهم أفكار ' + esc(sub ? sub.name : '') + ' للترم التاني لسه مش متنزلة. هتظهر هنا أول ما توصل.'
+        : ((iy || skillId || secId) ? 'مفيش مداخل مطابقة للفلتر ده. جرّب «كل السنين» أو «كل المهارات» أو «كل الأقسام».' : 'أهم أفكار المادة هتظهر هنا أول ما تتضاف.')) + '</div></div>';
     view.innerHTML = html;
     return;
   }
