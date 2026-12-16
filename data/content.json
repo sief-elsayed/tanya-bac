@@ -25313,6 +25313,782 @@
       "academic"
      ]
     }
+   ],
+   "cum": [
+    {
+     "id": "cum-t01",
+     "title": "Present simple",
+     "title_ar": "المضارع البسيط",
+     "body": "Habits, routines and general truths. He works / They work. Markers: every day, usually, never.",
+     "body_ar": "للعادات والروتين والحقائق العامة. He works / They work. علاماته: every day، usually، never. وبنستخدمه مع when وas soon as في الجمل الزمنية المستقبلية.",
+     "year": "إعدادي",
+     "tags": [
+      "tenses",
+      "present simple"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t02",
+     "title": "Present continuous",
+     "title_ar": "المضارع المستمر",
+     "body": "am/is/are + -ing for actions now, temporary situations and fixed future arrangements.",
+     "body_ar": "am/is/are + الفعل بـ ing للأفعال اللي بتحصل دلوقتي والمواقف المؤقتة والترتيبات المستقبلية الثابتة.",
+     "year": "إعدادي",
+     "tags": [
+      "tenses",
+      "present continuous"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t05",
+     "title": "Past simple",
+     "title_ar": "الماضي البسيط",
+     "body": "Finished actions at a finished past time. Markers: yesterday, last week, in 2020, ago.",
+     "body_ar": "لأفعال منتهية في وقت ماضي منتهي. علاماته: yesterday، last week، in 2020، ago. لو الوقت الماضي مذكور يبقى الماضي البسيط مش المضارع التام.",
+     "year": "إعدادي",
+     "tags": [
+      "tenses",
+      "past simple"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t06",
+     "title": "Past continuous",
+     "title_ar": "الماضي المستمر",
+     "body": "was/were + -ing for an action in progress in the past, often interrupted by a shorter action.",
+     "body_ar": "was/were + الفعل بـ ing لفعل كان شغال في الماضي، وغالبًا بيتقطع بفعل أقصر: «I was cycling when it started to rain».",
+     "year": "إعدادي",
+     "tags": [
+      "tenses",
+      "past continuous"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t09",
+     "title": "Future with will",
+     "title_ar": "المستقبل بـ will",
+     "body": "will + base verb for predictions, promises, offers and instant decisions.",
+     "body_ar": "will + الفعل الأساسي للتوقع والوعد والعرض والقرار اللحظي.",
+     "year": "إعدادي",
+     "tags": [
+      "tenses",
+      "future"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t10",
+     "title": "Future with going to",
+     "title_ar": "المستقبل بـ going to",
+     "body": "am/is/are going to + base verb for plans already decided and for predictions based on evidence.",
+     "body_ar": "am/is/are going to + الفعل الأساسي للخطط اللي اتقررت قبل الكلام وللتوقع المبني على دليل واضح.",
+     "year": "إعدادي",
+     "tags": [
+      "tenses",
+      "future"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-c01",
+     "title": "Comparative adjectives",
+     "title_ar": "المقارنة بين الصفات",
+     "body": "Short adjectives add -er (larger, easier); long adjectives take more (more expensive). Compare with than.",
+     "body_ar": "الصفة القصيرة بتاخد er (larger، easier)، والطويلة بتاخد more (more expensive). والمقارنة بتكتمل بـ than.",
+     "year": "إعدادي",
+     "tags": [
+      "comparatives",
+      "adjectives"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-c02",
+     "title": "Superlative adjectives",
+     "title_ar": "التفضيل",
+     "body": "Short adjectives take the -est (the largest); long adjectives take the most (the most expensive). Use the before the superlative.",
+     "body_ar": "الصفة القصيرة بتاخد the + est (the largest)، والطويلة بتاخد the most (the most expensive). وthe لازم قبل التفضيل.",
+     "year": "إعدادي",
+     "tags": [
+      "superlatives",
+      "adjectives"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-c03",
+     "title": "Irregular comparatives and superlatives",
+     "title_ar": "المقارنة والتفضيل الشاذة",
+     "body": "good → better → the best; bad → worse → the worst; far → farther/further → the farthest/furthest; little → less → the least.",
+     "body_ar": "good → better → the best، وbad → worse → the worst، وfar → farther/further → the farthest/furthest، وlittle → less → the least. مش بنضيف er أو est عليهم.",
+     "year": "إعدادي",
+     "tags": [
+      "comparatives",
+      "irregular"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-m01",
+     "title": "Ability: can, could, be able to",
+     "title_ar": "القدرة: can و could و be able to",
+     "body": "can for present ability, could for past general ability, was able to for a single past achievement, will be able to for the future.",
+     "body_ar": "can للقدرة في الحاضر، could للقدرة العامة في الماضي، was able to لإنجاز واحد في الماضي، وwill be able to للمستقبل.",
+     "year": "إعدادي",
+     "tags": [
+      "modals",
+      "ability"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-pr01",
+     "title": "Prepositions of time",
+     "title_ar": "حروف الجر للزمان",
+     "body": "in with months, years, seasons and parts of the day; on with days and dates; at with clock times and fixed expressions (at night).",
+     "body_ar": "in مع الشهور والسنين والفصول وأجزاء اليوم؛ on مع الأيام والتواريخ؛ at مع أوقات الساعة وتعبيرات ثابتة زي at night.",
+     "year": "إعدادي",
+     "tags": [
+      "prepositions",
+      "time"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-pr02",
+     "title": "Prepositions of place and movement",
+     "title_ar": "حروف الجر للمكان والحركة",
+     "body": "in, on, at for place; to, into, onto for movement; from for origin; through, across, along for path.",
+     "body_ar": "in وon وat للمكان؛ وto وinto وonto للحركة؛ وfrom للأصل؛ وthrough وacross وalong للمسار.",
+     "year": "إعدادي",
+     "tags": [
+      "prepositions",
+      "place"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-qn01",
+     "title": "some, any, no",
+     "title_ar": "some و any و no",
+     "body": "some in positive sentences and offers, any in negatives and questions, no + noun to mean not any.",
+     "body_ar": "some في المثبت والعروض، وany في المنفي والسؤال، وno + اسم بمعنى «مفيش ولا».",
+     "year": "إعدادي",
+     "tags": [
+      "quantifiers"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-qn02",
+     "title": "much, many, a lot of",
+     "title_ar": "much و many و a lot of",
+     "body": "much with uncountable nouns, many with plural countable nouns, a lot of with both in positive sentences.",
+     "body_ar": "much مع غير المعدود، وmany مع الجمع المعدود، وa lot of مع الاتنين في الجمل المثبتة.",
+     "year": "إعدادي",
+     "tags": [
+      "quantifiers"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-av01",
+     "title": "Adverbs of manner",
+     "title_ar": "ظروف الحال",
+     "body": "They describe how: quickly, carefully, well. Formed from the adjective with -ly; irregular: good → well, fast → fast, hard → hard.",
+     "body_ar": "بتوصف إزاي: quickly، carefully، well. بتتكون من الصفة + ly، والشاذة: good → well، fast → fast، hard → hard.",
+     "year": "إعدادي",
+     "tags": [
+      "adverbs",
+      "manner"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-av02",
+     "title": "Position of adverbs of frequency",
+     "title_ar": "مكان ظروف التكرار",
+     "body": "always, usually, often, sometimes, rarely, never go before the main verb and after be.",
+     "body_ar": "always وusually وoften وsometimes وrarely وnever بتيجي قبل الفعل الأساسي وبعد فعل be: «She is always late».",
+     "year": "إعدادي",
+     "tags": [
+      "adverbs",
+      "frequency"
+     ],
+     "source": "قواعد سنوات سابقة (إعدادي) - كتاب اللغة الإنجليزية للصف الإعدادي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t03",
+     "title": "Present perfect",
+     "title_ar": "المضارع التام",
+     "body": "have/has + past participle for a past action connected to now; no finished past time. Markers: for, since, just, already, yet, ever, never.",
+     "body_ar": "have/has + التصريف التالت لفعل في الماضي ليه نتيجة دلوقتي، من غير وقت ماضي منتهي. علاماته: for، since، just، already، yet، ever، never.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "tenses",
+      "present perfect"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t07",
+     "title": "Past perfect",
+     "title_ar": "الماضي التام",
+     "body": "had + past participle for the earlier of two past actions. After it, the later action is in the past simple.",
+     "body_ar": "had + التصريف التالت للأسبق من فعلين في الماضي. الفعل التاني (الأحدث) بيبقى ماضي بسيط: «The film had started when we arrived».",
+     "year": "أولى ثانوي",
+     "tags": [
+      "tenses",
+      "past perfect"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t13",
+     "title": "Time clauses with future meaning",
+     "title_ar": "الجمل الزمنية بمعنى مستقبلي",
+     "body": "After when, as soon as, before, after, until, use the present simple, not will: «When he arrives, we will start».",
+     "body_ar": "بعد when وas soon as وbefore وafter وuntil بنستخدم المضارع البسيط مش will: «لما يوصل هنبدأ». مبنقولش when he will arrive.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "tenses",
+      "time clauses"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-c04",
+     "title": "as ... as / not as ... as",
+     "title_ar": "as ... as و not as ... as",
+     "body": "as + adjective + as shows equality; not as + adjective + as shows less: «Cairo is not as quiet as Aswan».",
+     "body_ar": "as + صفة + as بتوري التساوي، وnot as + صفة + as بتوري إن الأول أقل: «القاهرة مش هادية زي أسوان». وبينهم بنستخدم الصفة في صورتها الأصلية.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "comparatives",
+      "structures"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-k01",
+     "title": "Zero conditional",
+     "title_ar": "الجملة الشرطية الصفرية",
+     "body": "If + present simple, present simple for general truths: «If you heat ice, it melts».",
+     "body_ar": "if + المضارع البسيط، وبعدها مضارع بسيط للحقائق العامة: «لو سخّنت التلج بيسيح». if هنا بمعنى «كل مرة».",
+     "year": "أولى ثانوي",
+     "tags": [
+      "conditionals"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-k02",
+     "title": "First conditional",
+     "title_ar": "الجملة الشرطية الأولى",
+     "body": "If + present simple, will + base verb for a real future possibility.",
+     "body_ar": "if + المضارع البسيط، وwill + الفعل الأساسي لاحتمال مستقبلي واقعي. مبنقولش if + will.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "conditionals"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-k03",
+     "title": "Second conditional",
+     "title_ar": "الجملة الشرطية الثانية",
+     "body": "If + past simple, would + base verb for an unreal or unlikely present.",
+     "body_ar": "if + الماضي البسيط، وwould + الفعل الأساسي لحاضر غير واقعي أو غير محتمل. مع I/he/she/it بنستخدم were في الأسلوب الرسمي.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "conditionals"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-m02",
+     "title": "Obligation and necessity",
+     "title_ar": "الإلزام والضرورة",
+     "body": "must and have to show obligation; must is often the speaker's own view, have to an external rule; needn't and don't have to show no obligation.",
+     "body_ar": "must وhave to بيدّيوا إلزام؛ must غالبًا رأي المتكلم وhave to قاعدة خارجية؛ وneedn't وdon't have to معناهم مفيش إلزام.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "modals",
+      "obligation"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-m03",
+     "title": "Prohibition: mustn't vs don't have to",
+     "title_ar": "التحريم: mustn't مقابل don't have to",
+     "body": "mustn't means it is forbidden; don't have to means it is not necessary. They are not opposites of the same thing.",
+     "body_ar": "mustn't معناها ممنوع، وdon't have to معناها مش ضروري. الاتنين مش عكس بعض: الأول تحريم والتاني نفي للضرورة.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "modals",
+      "obligation"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-m05",
+     "title": "Advice: should, ought to, had better",
+     "title_ar": "النصيحة: should و ought to و had better",
+     "body": "should and ought to give advice; had better warns of a bad consequence and takes the base verb without to.",
+     "body_ar": "should وought to بيدّيوا نصيحة؛ وhad better بتحذّر من نتيجة وحشة وبعدها الفعل الأساسي من غير to: «You had better see a doctor».",
+     "year": "أولى ثانوي",
+     "tags": [
+      "modals",
+      "advice"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-r01",
+     "title": "Reported statements",
+     "title_ar": "الكلام المنقول: الجمل الخبرية",
+     "body": "The tense moves one step back and pronouns and time words change: present → past, past → past perfect, will → would, today → that day.",
+     "body_ar": "الزمن بيرجع خطوة للورا والضمائر وظروف الزمان بتتغير: المضارع → الماضي، الماضي → الماضي التام، will → would، today → that day.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "reported speech"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-r02",
+     "title": "Reported questions",
+     "title_ar": "السؤال المنقول",
+     "body": "asked + if/whether for yes-no questions; asked + question word otherwise; statement word order and no question mark.",
+     "body_ar": "asked + if أو whether في أسئلة نعم/لا، وasked + أداة الاستفهام غير كده؛ وبترتيب الجملة العادية ومن غير علامة استفهام.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "reported speech",
+      "questions"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-r03",
+     "title": "Reported commands and requests",
+     "title_ar": "الأمر والطلب المنقول",
+     "body": "told someone to / not to + verb for commands; asked someone to + verb for requests.",
+     "body_ar": "told someone to / not to + الفعل للأمر، وasked someone to + الفعل للطلب. وbegged وadvised وwarned بتستخدم نفس الشكل.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "reported speech",
+      "commands"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-rc01",
+     "title": "Defining relative clauses",
+     "title_ar": "جمل الوصل المحدِّدة",
+     "body": "who for people, which for things, that for both, whose for possession, where for places, when for time. No commas.",
+     "body_ar": "who للأشخاص، which للأشياء، that للاتنين، whose للملكية، where للأماكن، when للزمن. ومن غير فواصل، لأنها ضرورية لتحديد الاسم.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "relative clauses"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-pr03",
+     "title": "Dependent prepositions",
+     "title_ar": "حروف الجر الملازمة",
+     "body": "Some verbs and adjectives keep a fixed preposition: depend on, interested in, good at, afraid of, succeed in, responsible for.",
+     "body_ar": "فيه أفعال وصفات ليها حرف جر ثابت: depend on، interested in، good at، afraid of، succeed in، responsible for. لازم تتحفظ مع الكلمة نفسها.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "prepositions",
+      "collocations"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-qn03",
+     "title": "few, a few, little, a little",
+     "title_ar": "few و a few و little و a little",
+     "body": "a few and a little mean some (positive); few and little mean almost none (negative). few/a few with countable, little/a little with uncountable.",
+     "body_ar": "a few وa little معناها «شوية» (إيجابي)، وfew وlittle معناها «قليل جدًّا» (سلبي). few/a few مع المعدود، وlittle/a little مع غير المعدود.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "quantifiers"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-av03",
+     "title": "Adverbs of degree",
+     "title_ar": "ظروف الدرجة",
+     "body": "very, quite, rather, extremely, slightly, hardly modify adjectives and adverbs; too means more than necessary; enough comes after the adjective.",
+     "body_ar": "very وquite وrather وextremely وslightly وhardly بتعدّل الصفات والظروف؛ وtoo معناها أكتر من اللازم؛ وenough بتيجي بعد الصفة: «old enough».",
+     "year": "أولى ثانوي",
+     "tags": [
+      "adverbs",
+      "degree"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-av04",
+     "title": "Comparative adverbs",
+     "title_ar": "مقارنة الظروف",
+     "body": "Adverbs take more/most: more carefully, the most carefully; irregular: well → better → best, badly → worse → worst.",
+     "body_ar": "الظروف بتاخد more/most: more carefully، the most carefully؛ والشاذة: well → better → best، badly → worse → worst.",
+     "year": "أولى ثانوي",
+     "tags": [
+      "adverbs",
+      "comparatives"
+     ],
+     "source": "قواعد سنوات سابقة (أولى ثانوي) - كتاب اللغة الإنجليزية للصف الأول الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t04",
+     "title": "Present perfect continuous",
+     "title_ar": "المضارع التام المستمر",
+     "body": "have/has been + -ing for an action that started in the past and is still going on, usually with for or since.",
+     "body_ar": "have/has been + الفعل بـ ing لفعل بدأ في الماضي ولسه مستمر، وغالبًا مع for أو since: «She has been studying for two hours».",
+     "year": "تانية ثانوي",
+     "tags": [
+      "tenses",
+      "present perfect continuous"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t08",
+     "title": "Past perfect continuous",
+     "title_ar": "الماضي التام المستمر",
+     "body": "had been + -ing for an action that had been going on before another past action.",
+     "body_ar": "had been + الفعل بـ ing لفعل كان مستمر قبل فعل تاني في الماضي: «He had been training for months before the race».",
+     "year": "تانية ثانوي",
+     "tags": [
+      "tenses",
+      "past perfect continuous"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t11",
+     "title": "Future continuous",
+     "title_ar": "المستقبل المستمر",
+     "body": "will be + -ing for an action in progress at a future time: «At 8 tomorrow I will be studying».",
+     "body_ar": "will be + الفعل بـ ing لفعل هيكون شغال في وقت مستقبلي: «الساعة 8 بكرة هكون بذاكر».",
+     "year": "تانية ثانوي",
+     "tags": [
+      "tenses",
+      "future continuous"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-t12",
+     "title": "Future perfect",
+     "title_ar": "المستقبل التام",
+     "body": "will have + past participle for an action finished before a future point: «By 2030 they will have built the plant».",
+     "body_ar": "will have + التصريف التالت لفعل هيخلص قبل نقطة مستقبلية: «بحلول 2030 هيكونوا بنوا المحطة».",
+     "year": "تانية ثانوي",
+     "tags": [
+      "tenses",
+      "future perfect"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-p01",
+     "title": "Passive: present and past simple",
+     "title_ar": "المبني للمجهول: المضارع والماضي البسيط",
+     "body": "am/is/are + past participle (present), was/were + past participle (past): «Food is thrown away» / «The temple was built in 1952».",
+     "body_ar": "am/is/are + التصريف التالت للمضارع، وwas/were + التصريف التالت للماضي: «الأكل بيترمى» / «المعبد اتبنى سنة 1952». المفعول بيبقى فاعل الجملة.",
+     "year": "تانية ثانوي",
+     "tags": [
+      "passive",
+      "tenses"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-p02",
+     "title": "Passive in other tenses",
+     "title_ar": "المبني للمجهول في الأزمنة الأخرى",
+     "body": "The verb be changes tense, the main verb stays past participle: has been done, had been done, is being done, was being done, will be done.",
+     "body_ar": "فعل be هو اللي بيتغير حسب الزمن، والفعل الأساسي بيفضل التصريف التالت: has been done، had been done، is being done، was being done، will be done.",
+     "year": "تانية ثانوي",
+     "tags": [
+      "passive",
+      "tenses"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-p03",
+     "title": "Passive with modals",
+     "title_ar": "المبني للمجهول مع الأفعال الناقصة",
+     "body": "modal + be + past participle: «The waste must be recycled», «Nothing could be seen».",
+     "body_ar": "فعل ناقص + be + التصريف التالت: «المخلفات لازم تتدوّر»، «مفيش حاجة كانت بتتشاف».",
+     "year": "تانية ثانوي",
+     "tags": [
+      "passive",
+      "modals"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-p04",
+     "title": "Passive with two objects and the agent",
+     "title_ar": "المبني للمجهول مع مفعولين والوكيل",
+     "body": "With give, send, offer either object can become the subject; the doer is added with by only when it matters: «He was given a prize».",
+     "body_ar": "مع give وsend وoffer أي مفعول ينفع يبقى فاعل الجملة المجهولة. واللي عمل الفعل بيتضاف بـ by بس لو مهم: «هو ادا جايزة» / «الجايزة اتدت له».",
+     "year": "تانية ثانوي",
+     "tags": [
+      "passive",
+      "word order"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-p05",
+     "title": "Impersonal passive (It is said that ...)",
+     "title_ar": "المبني للمجهول غير الشخصي",
+     "body": "Reporting verbs take an impersonal passive: «It is said that the river is drying up» / «The river is said to be drying up».",
+     "body_ar": "أفعال القول والاعتقاد ليها مبني للمجهول غير شخصي: «بيقال إن النهر بينشف» أو «النهر بيقال إنه بينشف». مستخدمة كتير في النصوص الأكاديمية.",
+     "year": "تانية ثانوي",
+     "tags": [
+      "passive",
+      "reported speech"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-c05",
+     "title": "Double comparatives and intensifiers",
+     "title_ar": "المقارنة المزدوجة والتوكيد",
+     "body": "the more ... the more shows a linked change; much, far, a lot, slightly, a bit can come before the comparative: «much cheaper».",
+     "body_ar": "«the more ... the more» بتوري تغيّر مرتبط: «كل ما تذاكر أكتر، تنجح أكتر». وقبل المقارنة بنحط much أو far أو a lot أو slightly أو a bit للتوكيد: «much cheaper».",
+     "year": "تانية ثانوي",
+     "tags": [
+      "comparatives",
+      "adverbs"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-q01",
+     "title": "Question tags: form",
+     "title_ar": "السؤال المذيّل: التكوين",
+     "body": "A tag repeats the auxiliary and the pronoun, with the opposite sign: «She has finished, hasn't she?», «They don't recycle, do they?».",
+     "body_ar": "السؤال المذيّل بيعيد الفعل المساعد والضمير بعكس الإشارة: «She has finished, hasn't she?»، «They don't recycle, do they?». لو الجملة مثبتة التاج منفي والعكس.",
+     "year": "تانية ثانوي",
+     "tags": [
+      "question tags",
+      "questions"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-q02",
+     "title": "Question tags: special cases",
+     "title_ar": "السؤال المذيّل: الحالات الخاصة",
+     "body": "I am → aren't I; Let's → shall we; imperatives → will you; nothing/nobody → it/they: «Nothing happened, did it?».",
+     "body_ar": "I am → aren't I، وLet's → shall we، والأمر → will you، وnothing/nobody → it/they: «Nothing happened, did it?».",
+     "year": "تانية ثانوي",
+     "tags": [
+      "question tags",
+      "questions"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-k04",
+     "title": "Third conditional",
+     "title_ar": "الجملة الشرطية الثالثة",
+     "body": "If + past perfect, would have + past participle for an imagined past that did not happen.",
+     "body_ar": "if + الماضي التام، وwould have + التصريف التالت لماضي متخيل محصلش: «لو كنت عرفت، كنت جيت».",
+     "year": "تانية ثانوي",
+     "tags": [
+      "conditionals"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-k05",
+     "title": "Mixed conditional",
+     "title_ar": "الجملة الشرطية المختلطة",
+     "body": "Mixing times: if + past perfect, would + base verb (past cause, present result): «If I had studied medicine, I would be a doctor now».",
+     "body_ar": "خلط الأزمنة: if + الماضي التام مع would + الفعل الأساسي (سبب في الماضي ونتيجة في الحاضر): «لو كنت درست طب، كنت دكتور دلوقتي».",
+     "year": "تانية ثانوي",
+     "tags": [
+      "conditionals"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-k06",
+     "title": "unless, provided that, in case",
+     "title_ar": "unless و provided that و in case",
+     "body": "unless = if not; provided that = only if; in case = as a precaution. None of them takes will.",
+     "body_ar": "unless معناها if not، وprovided that معناها only if، وin case معناها «احتياطًا». ومفيش will بعدهم.",
+     "year": "تانية ثانوي",
+     "tags": [
+      "conditionals",
+      "connectors"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-m04",
+     "title": "Deduction: must be, can't be, may be",
+     "title_ar": "الاستنتاج: must be و can't be و may be",
+     "body": "must be = certain it is true; can't be = certain it is not true; may/might/could be = possible.",
+     "body_ar": "must be = متأكد إنها صح، وcan't be = متأكد إنها غلط، وmay/might/could be = محتمل.",
+     "year": "تانية ثانوي",
+     "tags": [
+      "modals",
+      "deduction"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-m06",
+     "title": "Past modals",
+     "title_ar": "الأفعال الناقصة في الماضي",
+     "body": "modal + have + past participle: should have (regret or criticism), must have (certain about the past), could have (past possibility), needn't have (did it but it was unnecessary).",
+     "body_ar": "فعل ناقص + have + التصريف التالت: should have (ندم أو لوم)، must have (تأكيد على الماضي)، could have (احتمال في الماضي)، needn't have (عملتها وكان مش ضروري).",
+     "year": "تانية ثانوي",
+     "tags": [
+      "modals",
+      "past modals"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-r04",
+     "title": "Reporting verbs with gerund or that-clause",
+     "title_ar": "أفعال القول مع المصدر أو that",
+     "body": "suggest, recommend, admit take -ing or that; advise, warn, remind take object + to; agree, promise take to.",
+     "body_ar": "suggest وrecommend وadmit بعدهم ing أو that؛ وadvise وwarn وremind بعدهم مفعول + to؛ وagree وpromise بعدهم to.",
+     "year": "تانية ثانوي",
+     "tags": [
+      "reported speech",
+      "verbs"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-rc02",
+     "title": "Non-defining relative clauses",
+     "title_ar": "جمل الوصل غير المحدِّدة",
+     "body": "Extra information between commas; that is not used; the clause cannot be left out without losing detail.",
+     "body_ar": "معلومة زيادة بين فاصلتين؛ ومبنستعملش معاها that؛ والجملة بتتشال من غير ما يتغير المعنى الأساسي، بس بتضيع تفصيلة.",
+     "year": "تانية ثانوي",
+     "tags": [
+      "relative clauses"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-rc03",
+     "title": "Omitting the relative pronoun",
+     "title_ar": "حذف ضمير الوصل",
+     "body": "The pronoun can be left out when it is the object of the clause: «the book (which) I read»; never when it is the subject.",
+     "body_ar": "ضمير الوصل بيتشال لو هو مفعول في الجملة: «the book (which) I read»؛ ومبيتشالش لو هو الفاعل: «the man who called».",
+     "year": "تانية ثانوي",
+     "tags": [
+      "relative clauses",
+      "word order"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-qn04",
+     "title": "both, either, neither, all, none",
+     "title_ar": "both و either و neither و all و none",
+     "body": "both for two, either for one of two, neither for none of two; all and none for more than two. None can take a singular or plural verb.",
+     "body_ar": "both للاتنين، وeither لواحد من اتنين، وneither لمفيش من اتنين؛ وall وnone لأكتر من اتنين. none ينفع بعدها فعل مفرد أو جمع.",
+     "year": "تانية ثانوي",
+     "tags": [
+      "quantifiers",
+      "determiners"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    },
+    {
+     "id": "cum-gi01",
+     "title": "Verbs that change meaning with gerund or infinitive",
+     "title_ar": "أفعال بيتغير معناها بين ing وto",
+     "body": "stop doing (end) vs stop to do (pause in order to); remember doing (recall) vs remember to do (not forget); forget and try follow the same pattern.",
+     "body_ar": "stop doing (توقف عن الحاجة) مقابل stop to do (وقف عشان يعمل حاجة)؛ وremember doing (يفتكر حاجة حصلت) مقابل remember to do (ماينساش يعملها)؛ وforget وtry بنفس النمط.",
+     "year": "تانية ثانوي",
+     "tags": [
+      "gerund",
+      "infinitive",
+      "verbs"
+     ],
+     "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
+     "skill": "grammar_cumulative"
+    }
    ]
   }
  ]

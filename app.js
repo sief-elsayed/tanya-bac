@@ -263,6 +263,7 @@ function render() {
   if (p[0] === 's' && p[2] === 'c' && p[3] === 'q') return renderCumQuestion(p[1], SUBJ_SCOPE, parseInt(p[4], 10) || 0);
   if (p[0] === 's' && p[2] === 'c' && p[3] === 'r') return renderCumResult(p[1], SUBJ_SCOPE);
   if (p[0] === 's' && p[2] === 'pick') return renderSecPicker(p[1], SUBJ_SCOPE);
+  if (p[0] === 's' && p[2] === 'cum') return renderCum(p[1]);
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'y') { setYearFilter(p[5]); return renderLessons(p[1], p[3]); }
   if (p[0] === 's' && p[2] === 'se') return renderLessons(p[1], p[3]);
   if (p[0] === 's') return renderLessons(p[1]);
@@ -443,6 +444,17 @@ function renderSections(sid) {
     if (totalQ) html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
     html += '</div></a>';
   });
+  if (cumOf(sub).length) {
+    var cumN = cumOf(sub).length;
+    var cumYrs = CUM_YEARS.filter(function (y) {
+      return cumOf(sub).some(function (r) { return r.year === y; });
+    });
+    html += '<a class="card lesson" href="#/s/' + esc(sub.id) + '/cum">';
+    html += '<div class="num">' + ar(secs.length + 1) + '</div>';
+    html += '<div class="body"><div class="title">قواعد تراكمية</div>';
+    html += '<div class="meta">' + metaLine([ar(cumN) + ' قاعدة', cumYrs.join(' · ')]) + '</div>';
+    html += '</div></a>';
+  }
   html += '</div>';
   view.innerHTML = html;
 }
@@ -1536,7 +1548,8 @@ function ruleCard(sub, r, showSub) {
   html += '<span class="chev" aria-hidden="true">+</span></button>';
   if (r.title_ar) html += '<div class="arline artitle" dir="auto">' + esc(r.title_ar) + '</div>';
   if (showSub) html += '<div class="rsub">' + esc(sub.name) + (r.sec ? ' — ' + esc(r.sec) : '') + '</div>';
-  if (r.year !== undefined && r.year !== null && r.year !== '') html += '<div class="rsub">' + esc(yearName(yearOf(r))) + '</div>';
+  var yl = (r.year !== undefined && r.year !== null && r.year !== '') ? yearName(yearOf(r)) : '';
+  if (yl) html += '<div class="rsub">' + esc(yl) + '</div>';
   if (r.body) html += '<p class="rbody clamp" dir="auto">' + esc(r.body) + '</p>';
   if (r.body_ar) html += '<p class="rbody arline arbody" dir="auto">' + esc(r.body_ar) + '</p>';
   if (r.source) html += '<p class="rsrc" hidden dir="auto">المصدر: ' + esc(r.source) + '</p>';
@@ -1567,6 +1580,33 @@ function bindRuleToggles() {
       if (chev) chev.textContent = open ? '+' : '−';
     });
   });
+}
+var CUM_YEARS = ['إعدادي', 'أولى ثانوي', 'تانية ثانوي'];
+function cumOf(sub) { return (sub && sub.cum) || []; }
+function cumYearOrder(r) { var i = CUM_YEARS.indexOf(r && r.year); return i < 0 ? 99 : i; }
+function renderCum(sid) {
+  var sub = sid ? subjectById(sid) : null;
+  if (!sub || !cumOf(sub).length) { go('#/'); return; }
+  var items = cumOf(sub).slice().sort(function (a, b) { return cumYearOrder(a) - cumYearOrder(b); });
+  var yrs = CUM_YEARS.filter(function (y) {
+    return items.some(function (r) { return r.year === y; });
+  });
+  setTop(true, 'قواعد تراكمية', sub.name);
+  var html = '<div class="card"><p class="note">قواعد من سنوات سابقة بيتوقعها الكتاب ويعتمد عليها، منفصلة عن قواعد الكتاب في أهم الأفكار. دوس على أي قاعدة تتفتح لك بتفاصيلها ومصدرها.</p>';
+  html += '<div class="meta">' + metaLine([ar(items.length) + ' قاعدة', yrs.join(' · ')]) + '</div>';
+  html += '<div class="filters"><a class="chip" href="#/s/' + esc(sid) + '">رجوع لمادة ' + esc(sub.name) + '</a></div>';
+  html += '</div>';
+  var lastY = null;
+  items.forEach(function (r) {
+    if (r.year !== lastY) {
+      var n = items.filter(function (x) { return x.year === r.year; }).length;
+      html += '<h2 class="section">' + esc(r.year) + ' <span class="cnt">(' + ar(n) + ')</span></h2>';
+      lastY = r.year;
+    }
+    html += ruleCard(sub, r, false);
+  });
+  view.innerHTML = html;
+  bindRuleToggles();
 }
 function renderIdeas(sid, secId, skillId) {
   var sub = sid ? subjectById(sid) : null;
