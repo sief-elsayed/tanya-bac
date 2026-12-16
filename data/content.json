@@ -18059,7 +18059,7 @@
    "name": "اللغة الإنجليزية (لغة أولى)",
    "term": 1,
    "kind": "practice",
-   "note": "منهج اللغة الإنجليزية للترم الأول — 33 درس · 330 سؤال بشرح، وفيها 12 سؤال من كتاب التقييمات الوزاري.",
+   "note": "منهج اللغة الإنجليزية للترم الأول — 33 درس، وفيها 12 سؤال من كتاب التقييمات الوزاري. وأسئلة القواعد على القواعد نفسها في «أهم الأفكار» و«قواعد تراكمية».",
    "sections": [
     {
      "id": "units",
@@ -18207,7 +18207,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 2
       },
       {
        "id": "e2",
@@ -18350,7 +18351,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 3
       },
       {
        "id": "e3",
@@ -18494,7 +18496,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 7
       },
       {
        "id": "e4",
@@ -18638,7 +18641,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 8
       },
       {
        "id": "e5",
@@ -18782,7 +18786,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 16
       },
       {
        "id": "e6",
@@ -18931,7 +18936,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 17
       },
       {
        "id": "e7",
@@ -19074,7 +19080,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 21
       },
       {
        "id": "e8",
@@ -19217,7 +19224,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 22
       },
       {
        "id": "e9",
@@ -19360,7 +19368,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 35
       },
       {
        "id": "e10",
@@ -19503,7 +19512,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 36
       },
       {
        "id": "e11",
@@ -19651,7 +19661,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 40
       },
       {
        "id": "e12",
@@ -19794,7 +19805,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 41
       },
       {
        "id": "e13",
@@ -19942,7 +19954,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 49
       },
       {
        "id": "e14",
@@ -20084,7 +20097,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 50
       },
       {
        "id": "e15",
@@ -20227,7 +20241,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 54
       },
       {
        "id": "e16",
@@ -20370,7 +20385,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 55
       },
       {
        "id": "e17",
@@ -20513,7 +20529,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 68
       },
       {
        "id": "e18",
@@ -20656,7 +20673,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 69
       },
       {
        "id": "e19",
@@ -20800,7 +20818,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 73
       },
       {
        "id": "e20",
@@ -20943,7 +20962,8 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 74
       }
      ]
     },
@@ -21097,7 +21117,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 12,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 1"
       },
       {
        "id": "e22",
@@ -21240,7 +21262,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 26,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 2"
       },
       {
        "id": "e23",
@@ -21383,7 +21407,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 45,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 3"
       },
       {
        "id": "e24",
@@ -21526,7 +21552,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 60,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Story: The Lost World, Chapter 4"
       },
       {
        "id": "e25",
@@ -21669,7 +21697,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 78,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول — Story: The Lost World, Chapter 5 (ص 79-82)"
       }
      ]
     },
@@ -21817,7 +21847,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 51,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, weekly assessment, Group A items 3-5 and Home Assessment (ص 51-52)"
       },
       {
        "id": "w2",
@@ -21959,7 +21991,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 37,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 3, writing task (ص 37)"
       },
       {
        "id": "w3",
@@ -22101,7 +22135,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 70,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 5, writing tasks (ص 70، 74) and Unit 5 weekly assessment (ص 78)"
       },
       {
        "id": "w4",
@@ -22243,7 +22279,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 9,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 1 and Unit 2, writing tasks (ص 9، 24، 35)"
       },
       {
        "id": "w5",
@@ -22385,7 +22423,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 43,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 3 and Unit 4, writing tasks (ص 43، 68)"
       },
       {
        "id": "w6",
@@ -22527,7 +22567,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 51,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, writing task (ص 51)"
       },
       {
        "id": "w7",
@@ -22669,7 +22711,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 56,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, writing task (ص 56)"
       },
       {
        "id": "w8",
@@ -22811,7 +22855,9 @@
          "origin": "practice",
          "source": "تدريب من عندنا على منهج المادة"
         }
-       ]
+       ],
+       "page": 52,
+       "source": "كتاب الأداءات والتقييمات — اللغة الإنجليزية، الجزء الأول، الفصل الدراسي الأول — Unit 4, Home Assessment (ص 52)"
       }
      ]
     }
@@ -26088,6 +26134,5414 @@
      ],
      "source": "قواعد سنوات سابقة (تانية ثانوي) - كتاب اللغة الإنجليزية للصف الثاني الثانوي",
      "skill": "grammar_cumulative"
+    }
+   ],
+   "grammar_questions": [
+    {
+     "id": "u1-participial-phrases-q1",
+     "rule_id": "u1-participial-phrases",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct participial phrase: ............ in a crowded city, many teenagers feel constant pressure.",
+     "options": [
+      "To live",
+      "Lived",
+      "Living",
+      "Live"
+     ],
+     "answer": 2,
+     "explain": "The -ing participle describes the subject teenagers who are living there.",
+     "explain_ar": "الوصف بالفعل + ing (Living) هو اللي يوصف الفاعل teenagers لأنه هو اللي عايش، مش Lived.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-participial-phrases-q2",
+     "rule_id": "u1-participial-phrases",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the best completion: ............ by social media, some students compare themselves with influencers.",
+     "options": [
+      "Influencing",
+      "To influence",
+      "Influence",
+      "Influenced"
+     ],
+     "answer": 3,
+     "explain": "The -ed participle is used because the students are affected, not doing the influencing.",
+     "explain_ar": "هنا الطلبة هما اللي متأثرين، فبنستخدم التصريف التالت (Influenced) مش ing.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-participial-phrases-q3",
+     "rule_id": "u1-participial-phrases",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence uses a participial phrase correctly?",
+     "options": [
+      "Walking to school, she listens to music.",
+      "Walked to school, she listens to music.",
+      "She walking to school listens to music.",
+      "To walking to school, she listens."
+     ],
+     "answer": 0,
+     "explain": "An -ing participial phrase at the start describes the subject she.",
+     "explain_ar": "العبارة الوصفية بـ ing في أول الجملة بتوصف الفاعل she، والشكل ده هو الصح.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-relative-clauses-q1",
+     "rule_id": "u1-relative-clauses",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct relative pronoun: Students ............ sit for hours need breaks.",
+     "options": [
+      "who",
+      "which",
+      "where",
+      "whose"
+     ],
+     "answer": 0,
+     "explain": "Who refers to people (students).",
+     "explain_ar": "who بتستخدم للأشخاص، وstudents أشخاص فبنختار who.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-relative-clauses-q2",
+     "rule_id": "u1-relative-clauses",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct relative pronoun: The app ............ removes likes was designed for teenagers.",
+     "options": [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     "answer": 1,
+     "explain": "Which refers to things (the app).",
+     "explain_ar": "which للأشياء، وthe app شيء فبنختار which.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-relative-clauses-q3",
+     "rule_id": "u1-relative-clauses",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence needs commas because the clause is non-defining?",
+     "options": [
+      "The app that I use every day is free.",
+      "The student who won the prize is my cousin.",
+      "My school, which opened in 2010, has a new library.",
+      "The place where we met is closed."
+     ],
+     "answer": 2,
+     "explain": "A non-defining clause adds extra information and is separated by commas; that is not used in it.",
+     "explain_ar": "الجملة غير المحدِّدة بتدي معلومة زيادة وبتحط بين فاصلتين، والجملة الأولى هي اللي فيها الفواصل.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-first-conditional-q1",
+     "rule_id": "u1-first-conditional",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: If schools ............ free counselling, stress levels will fall.",
+     "options": [
+      "offer",
+      "will offer",
+      "offered",
+      "had offered"
+     ],
+     "answer": 0,
+     "explain": "The if-clause of the first conditional takes the present simple, not will.",
+     "explain_ar": "في الشرط الأول بعد if بنستخدم المضارع البسيط (offer) ومبنحطش will.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-first-conditional-q2",
+     "rule_id": "u1-first-conditional",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: If you eat too much fast food, you ............ weight.",
+     "options": [
+      "would gain",
+      "will gain",
+      "gained",
+      "would have gained"
+     ],
+     "answer": 1,
+     "explain": "The result clause of the first conditional takes will + base verb.",
+     "explain_ar": "جواب الشرط الأول بياخد will + الفعل الأساسي، فالاختيار will gain.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-first-conditional-q3",
+     "rule_id": "u1-first-conditional",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is a correct first conditional?",
+     "options": [
+      "If she studied hard, she will pass.",
+      "If she will study hard, she passes.",
+      "If she studies hard, she will pass.",
+      "If she studies hard, she would pass."
+     ],
+     "answer": 2,
+     "explain": "Both halves must match: present simple in the if-clause, will in the result.",
+     "explain_ar": "لازم النصين يتطابقوا: مضارع بسيط بعد if وwill في الجواب، وده اللي في الجملة الأولى.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-second-conditional-q1",
+     "rule_id": "u1-second-conditional",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: If I ............ more time, I would join the club.",
+     "options": [
+      "have",
+      "had",
+      "will have",
+      "would have"
+     ],
+     "answer": 1,
+     "explain": "The second conditional uses the past simple in the if-clause.",
+     "explain_ar": "الشرط التاني بياخد الماضي البسيط بعد if، فبنختار had.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-second-conditional-q2",
+     "rule_id": "u1-second-conditional",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: If schools offered free clubs, fewer students ............ isolated.",
+     "options": [
+      "will feel",
+      "feel",
+      "would feel",
+      "would have felt"
+     ],
+     "answer": 2,
+     "explain": "The result of the second conditional takes would + base verb.",
+     "explain_ar": "جواب الشرط التاني بياخد would + الفعل الأساسي، فبنختار would feel.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-second-conditional-q3",
+     "rule_id": "u1-second-conditional",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is an unreal present situation?",
+     "options": [
+      "If I had been taller, I would have played.",
+      "If I am taller, I will play basketball.",
+      "If I will be taller, I play.",
+      "If I were taller, I would play basketball."
+     ],
+     "answer": 3,
+     "explain": "Were + would marks an imaginary present, which is the second conditional.",
+     "explain_ar": "were مع would بتوري موقف حاضر متخيل، وده الشرط التاني.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-third-conditional-q1",
+     "rule_id": "u1-third-conditional",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: If the study ............ a larger sample, the results would have been stronger.",
+     "options": [
+      "has included",
+      "included",
+      "had included",
+      "would include"
+     ],
+     "answer": 2,
+     "explain": "The third conditional uses the past perfect in the if-clause.",
+     "explain_ar": "الشرط التالت بياخد الماضي التام (had + التصريف التالت) بعد if، فبنختار had included.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-third-conditional-q2",
+     "rule_id": "u1-third-conditional",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: If she had known the answer, she ............ it.",
+     "options": [
+      "would say",
+      "said",
+      "will say",
+      "would have said"
+     ],
+     "answer": 3,
+     "explain": "The result of the third conditional is would have + past participle.",
+     "explain_ar": "جواب الشرط التالت بيبقى would have + التصريف التالت، فبنختار would have said.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-third-conditional-q3",
+     "rule_id": "u1-third-conditional",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence describes an imagined past that did not happen?",
+     "options": [
+      "If they had left earlier, they would have caught the train.",
+      "If they leave earlier, they will catch the train.",
+      "If they left earlier, they would catch the train.",
+      "If they leave earlier, they catch the train."
+     ],
+     "answer": 0,
+     "explain": "Had + past participle with would have marks an unreal past.",
+     "explain_ar": "had + التصريف التالت مع would have بتوري ماضي متخيل محصلش، وده الشرط التالت.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-hedging-q1",
+     "rule_id": "u1-hedging",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is the most hedged?",
+     "options": [
+      "All students find an early routine helpful.",
+      "Some students may find an early routine helpful.",
+      "Every student always needs an early routine.",
+      "No student can succeed without an early routine."
+     ],
+     "answer": 1,
+     "explain": "Some and may soften the claim; the other options are absolute.",
+     "explain_ar": "some وmay بيلطّفوا الادعاء، والباقي كله كلام مطلق (all، every، always، no).",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-hedging-q2",
+     "rule_id": "u1-hedging",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which word is a hedge rather than an absolute?",
+     "options": [
+      "always",
+      "never",
+      "often",
+      "everyone"
+     ],
+     "answer": 2,
+     "explain": "Often shows frequency without claiming certainty.",
+     "explain_ar": "often بتوري التكرار من غير تأكيد، أما always وnever وeveryone فكلمات مطلقة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-hedging-q3",
+     "rule_id": "u1-hedging",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Why is «Every teenager is addicted to social media» a weak claim?",
+     "options": [
+      "It contains a modal verb.",
+      "It is too short to be a claim.",
+      "It has no verb.",
+      "The absolute «every» makes one exception enough to disprove it."
+     ],
+     "answer": 3,
+     "explain": "An absolute word leaves the claim open to a single counter-example.",
+     "explain_ar": "كلمة every مطلقة، فمثال واحد بس يخالفها يهدم الادعاء كله.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-persuasive-language-q1",
+     "rule_id": "u1-persuasive-language",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "«Can any teenager really keep this routine every day?» uses which technique?",
+     "options": [
+      "A relative clause",
+      "An intensifier",
+      "An absolute word",
+      "A rhetorical question"
+     ],
+     "answer": 3,
+     "explain": "It is a question asked for effect, not for an answer.",
+     "explain_ar": "ده سؤال بيتسأل للتأثير مش لإجابة، فهو سؤال بلاغي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-persuasive-language-q2",
+     "rule_id": "u1-persuasive-language",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which word is an intensifier?",
+     "options": [
+      "absolutely",
+      "some",
+      "may",
+      "often"
+     ],
+     "answer": 0,
+     "explain": "Absolutely strengthens the meaning; the others soften it.",
+     "explain_ar": "absolutely بتقوّي المعنى، أما some وmay وoften فبتلطّف الكلام.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u1-persuasive-language-q3",
+     "rule_id": "u1-persuasive-language",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence uses evaluative language?",
+     "options": [
+      "The survey had 40 students.",
+      "This harmful routine damages students' sleep.",
+      "Students sleep seven hours.",
+      "The lesson is on page 14."
+     ],
+     "answer": 1,
+     "explain": "Harmful and damages judge the routine rather than just describing it.",
+     "explain_ar": "harmful وdamages بتحكم على الروتين، وده تقييم مش وصف محايد.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-gerund-after-verbs-q1",
+     "rule_id": "u2-gerund-after-verbs",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: She enjoys ............ short films.",
+     "options": [
+      "to create",
+      "creating",
+      "create",
+      "created"
+     ],
+     "answer": 1,
+     "explain": "Enjoy is followed by a gerund.",
+     "explain_ar": "الفعل enjoy بعده لازم مصدر بـ ing، فبنختار creating.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-gerund-after-verbs-q2",
+     "rule_id": "u2-gerund-after-verbs",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: They avoid ............ late at night.",
+     "options": [
+      "to study",
+      "study",
+      "studying",
+      "studied"
+     ],
+     "answer": 2,
+     "explain": "Avoid takes a gerund.",
+     "explain_ar": "avoid بعده مصدر بـ ing، فبنختار studying.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-gerund-after-verbs-q3",
+     "rule_id": "u2-gerund-after-verbs",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which verb is followed by a gerund?",
+     "options": [
+      "hope",
+      "decide",
+      "plan",
+      "finish"
+     ],
+     "answer": 3,
+     "explain": "Finish takes -ing (finish reading); decide, hope and plan take to + verb.",
+     "explain_ar": "finish بعده ing، أما decide وhope وplan فبعدهم to + الفعل.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-gerund-after-prepositions-q1",
+     "rule_id": "u2-gerund-after-prepositions",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: She is interested in ............ about mental health.",
+     "options": [
+      "learning",
+      "learn",
+      "to learn",
+      "learned"
+     ],
+     "answer": 0,
+     "explain": "After the preposition in, the verb takes -ing.",
+     "explain_ar": "بعد حرف الجر in الفعل بياخد ing، فبنختار learning.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-gerund-after-prepositions-q2",
+     "rule_id": "u2-gerund-after-prepositions",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: He is good at ............ problems.",
+     "options": [
+      "solve",
+      "solving",
+      "to solve",
+      "solved"
+     ],
+     "answer": 1,
+     "explain": "After the preposition at, the verb takes -ing.",
+     "explain_ar": "بعد at الفعل بياخد ing، فبنختار solving.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-gerund-after-prepositions-q3",
+     "rule_id": "u2-gerund-after-prepositions",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: Instead of ............ TV, she went for a walk.",
+     "options": [
+      "to watch",
+      "watch",
+      "watching",
+      "watched"
+     ],
+     "answer": 2,
+     "explain": "Instead of ends in a preposition, so the verb takes -ing.",
+     "explain_ar": "instead of بتنتهي بحرف جر، فالفعل بعدها بياخد ing.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-gerund-after-adjectives-q1",
+     "rule_id": "u2-gerund-after-adjectives",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: They are keen on ............ the school club.",
+     "options": [
+      "joined",
+      "join",
+      "to join",
+      "joining"
+     ],
+     "answer": 3,
+     "explain": "Keen on = adjective + preposition, so the verb takes -ing.",
+     "explain_ar": "keen on صفة + حرف جر، فالفعل بعدها بياخد ing.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-gerund-after-adjectives-q2",
+     "rule_id": "u2-gerund-after-adjectives",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: She is capable of ............ the task alone.",
+     "options": [
+      "finishing",
+      "finish",
+      "to finish",
+      "finished"
+     ],
+     "answer": 0,
+     "explain": "Capable of takes a gerund.",
+     "explain_ar": "capable of بعدها مصدر بـ ing، فبنختار finishing.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-gerund-after-adjectives-q3",
+     "rule_id": "u2-gerund-after-adjectives",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is correct?",
+     "options": [
+      "He is afraid to failing the test.",
+      "He is afraid of failing the test.",
+      "He is afraid of fail the test.",
+      "He is afraid fail the test."
+     ],
+     "answer": 1,
+     "explain": "Afraid of is followed by -ing.",
+     "explain_ar": "afraid of بعدها الفعل بـ ing، وده اللي في الجملة الأولى.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-infinitives-q1",
+     "rule_id": "u2-infinitives",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: He decided ............ cycling.",
+     "options": [
+      "take up",
+      "taking up",
+      "to take up",
+      "took up"
+     ],
+     "answer": 2,
+     "explain": "Decide is followed by the infinitive.",
+     "explain_ar": "decide بعدها to + الفعل الأساسي، فبنختار to take up.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-infinitives-q2",
+     "rule_id": "u2-infinitives",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: It is difficult ............ a routine every day.",
+     "options": [
+      "maintaining",
+      "maintained",
+      "maintain",
+      "to maintain"
+     ],
+     "answer": 3,
+     "explain": "After the adjective difficult, the infinitive is used.",
+     "explain_ar": "بعد الصفة difficult بنستخدم to + الفعل، فبنختار to maintain.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u2-infinitives-q3",
+     "rule_id": "u2-infinitives",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: They hope ............ the competition.",
+     "options": [
+      "to win",
+      "winning",
+      "win",
+      "won"
+     ],
+     "answer": 0,
+     "explain": "Hope takes the infinitive.",
+     "explain_ar": "hope بعدها to + الفعل، فبنختار to win.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-prep-place-q1",
+     "rule_id": "u3-prep-place",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct preposition: The temple stands ............ the foot of the cliffs.",
+     "options": [
+      "in",
+      "at",
+      "on",
+      "by"
+     ],
+     "answer": 1,
+     "explain": "At the foot of is the fixed phrase for position at the base of something.",
+     "explain_ar": "التعبير الثابت هو at the foot of بمعنى «عند سفح»، فبنختار at.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-prep-place-q2",
+     "rule_id": "u3-prep-place",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct preposition: The museum is ............ the heart of the city.",
+     "options": [
+      "on",
+      "at",
+      "in",
+      "to"
+     ],
+     "answer": 2,
+     "explain": "In the heart of is the fixed phrase for the centre of a place.",
+     "explain_ar": "التعبير الثابت in the heart of بمعنى «في قلب المدينة»، فبنختار in.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-prep-place-q3",
+     "rule_id": "u3-prep-place",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct phrase: The village lies ............ of the Nile.",
+     "options": [
+      "at the east bank",
+      "in the east bank",
+      "to east bank",
+      "on the east bank"
+     ],
+     "answer": 3,
+     "explain": "On the bank of a river is the correct collocation.",
+     "explain_ar": "بنقول on the bank of بمعنى «على ضفة النهر»، فبنختار on the east bank.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-prep-time-q1",
+     "rule_id": "u3-prep-time",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct preposition: The temple was built ............ the third century BC.",
+     "options": [
+      "at",
+      "on",
+      "in",
+      "for"
+     ],
+     "answer": 2,
+     "explain": "In is used with centuries and years.",
+     "explain_ar": "بنستخدم in مع القرون والسنين، فبنختار in.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-prep-time-q2",
+     "rule_id": "u3-prep-time",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct preposition: The exhibition opened ............ 25 December.",
+     "options": [
+      "in",
+      "during",
+      "at",
+      "on"
+     ],
+     "answer": 3,
+     "explain": "On is used with dates and days.",
+     "explain_ar": "بنستخدم on مع التواريخ والأيام، فبنختار on.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-prep-time-q3",
+     "rule_id": "u3-prep-time",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct preposition: Many objects were found ............ the excavation.",
+     "options": [
+      "during",
+      "for",
+      "since",
+      "until"
+     ],
+     "answer": 0,
+     "explain": "During + noun means throughout a period or event.",
+     "explain_ar": "during + اسم معناها «أثناء» الحدث، وده اللي يناسب الجملة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-concession-clause-q1",
+     "rule_id": "u3-concession-clause",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: ............ the museum is new, it already attracts visitors.",
+     "options": [
+      "Because of",
+      "Despite",
+      "In spite of",
+      "Although"
+     ],
+     "answer": 3,
+     "explain": "Although is followed by a full clause with subject and verb.",
+     "explain_ar": "بعدها جملة كاملة فيها فاعل وفعل، فبنستخدم Although مش Despite.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-concession-clause-q2",
+     "rule_id": "u3-concession-clause",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: Even ............ the route was long, they walked it.",
+     "options": [
+      "though",
+      "despite",
+      "in spite",
+      "because"
+     ],
+     "answer": 0,
+     "explain": "Even though introduces a concessive clause.",
+     "explain_ar": "even though تعبير كامل بيقدم جملة تنازل، فبنختار though.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-concession-clause-q3",
+     "rule_id": "u3-concession-clause",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is correct?",
+     "options": [
+      "Despite it was raining, they continued.",
+      "Though it was raining, they continued.",
+      "Though the rain, they continued.",
+      "In spite of it was raining, they continued."
+     ],
+     "answer": 1,
+     "explain": "Though takes a clause; despite and in spite of take a noun or -ing.",
+     "explain_ar": "though بعدها جملة كاملة، أما despite وin spite of فبعدهم اسم أو ing، فالجملة الأولى هي الصح.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-concession-despite-q1",
+     "rule_id": "u3-concession-despite",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: ............ its modern design, the museum places history at its centre.",
+     "options": [
+      "Despite",
+      "Although",
+      "Even though",
+      "Though"
+     ],
+     "answer": 0,
+     "explain": "Despite is followed by a noun phrase, not a clause.",
+     "explain_ar": "بعدها اسم (its modern design) مش جملة، فبنستخدم Despite.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-concession-despite-q2",
+     "rule_id": "u3-concession-despite",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: In spite of ............ tired, she finished the report.",
+     "options": [
+      "be",
+      "being",
+      "was",
+      "she was"
+     ],
+     "answer": 1,
+     "explain": "In spite of is followed by -ing when the subject is the same.",
+     "explain_ar": "in spite of بعدها فعل بـ ing لما الفاعل واحد، فبنختار being.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u3-concession-despite-q3",
+     "rule_id": "u3-concession-despite",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is correct?",
+     "options": [
+      "Although the high cost, they bought it.",
+      "Despite the cost was high, they bought it.",
+      "Despite the high cost, they bought the equipment.",
+      "Despite of the high cost, they bought it."
+     ],
+     "answer": 2,
+     "explain": "Despite + noun phrase is correct; despite of is wrong and although needs a clause.",
+     "explain_ar": "despite بعدها اسم، و«despite of» غلط، وalthough محتاجة جملة كاملة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-present-perfect-q1",
+     "rule_id": "u4-present-perfect",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: Food waste ............ a serious problem in many schools.",
+     "options": [
+      "have become",
+      "has become",
+      "is become",
+      "became already"
+     ],
+     "answer": 1,
+     "explain": "Singular subject food waste takes has + past participle.",
+     "explain_ar": "الفاعل مفرد (food waste) فبياخد has + التصريف التالت، يعني has become.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-present-perfect-q2",
+     "rule_id": "u4-present-perfect",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: Many families ............ to reduce waste this year.",
+     "options": [
+      "has tried",
+      "is trying",
+      "have tried",
+      "tries already"
+     ],
+     "answer": 2,
+     "explain": "A plural subject takes have + past participle.",
+     "explain_ar": "الفاعل جمع (Many families) فبياخد have + التصريف التالت، يعني have tried.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-present-perfect-q3",
+     "rule_id": "u4-present-perfect",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence uses the present perfect correctly?",
+     "options": [
+      "She bought three items since morning.",
+      "She has bought three items yesterday.",
+      "She has buy three items.",
+      "She has bought three items today."
+     ],
+     "answer": 3,
+     "explain": "The present perfect cannot take a finished past marker such as yesterday.",
+     "explain_ar": "المضارع التام مبياخدش وقت ماضي منتهي زي yesterday، والصيغة الصح has + bought.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-present-perfect-time-q1",
+     "rule_id": "u4-present-perfect-time",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: They have lived here ............ 2020.",
+     "options": [
+      "from",
+      "for",
+      "since",
+      "during"
+     ],
+     "answer": 2,
+     "explain": "Since is used with a starting point.",
+     "explain_ar": "since بتستخدم مع نقطة بداية (2020)، أما for فمع المدة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-present-perfect-time-q2",
+     "rule_id": "u4-present-perfect-time",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: She has worked at the school ............ three years.",
+     "options": [
+      "since",
+      "ago",
+      "during",
+      "for"
+     ],
+     "answer": 3,
+     "explain": "For is used with a length of time.",
+     "explain_ar": "for بتستخدم مع المدة (three years)، أما since فمع نقطة البداية.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-present-perfect-time-q3",
+     "rule_id": "u4-present-perfect-time",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: He hasn't finished the report ............",
+     "options": [
+      "yet",
+      "already",
+      "just",
+      "since"
+     ],
+     "answer": 0,
+     "explain": "Yet is used in negatives and questions.",
+     "explain_ar": "yet بتستخدم في المنفي والسؤال، أما already وjust ففي المثبت.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-linking-words-q1",
+     "rule_id": "u4-linking-words",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the best linker: The school reduced waste; ............, it saved money.",
+     "options": [
+      "as a result",
+      "however",
+      "for example",
+      "in addition"
+     ],
+     "answer": 0,
+     "explain": "The second clause is a result of the first.",
+     "explain_ar": "الجملة التانية نتيجة للأولى، فبنستخدم as a result مش however.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-linking-words-q2",
+     "rule_id": "u4-linking-words",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the best linker: Recycling helps the environment. ............, it saves energy.",
+     "options": [
+      "However",
+      "Moreover",
+      "Therefore",
+      "Although"
+     ],
+     "answer": 1,
+     "explain": "Moreover adds a second supporting point.",
+     "explain_ar": "الجملة بتضيف نقطة تانية مؤيدة، فبنستخدم Moreover.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-linking-words-q3",
+     "rule_id": "u4-linking-words",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the best linker: The plan is cheap. ............, it is difficult to apply.",
+     "options": [
+      "As a result",
+      "Moreover",
+      "However",
+      "For example"
+     ],
+     "answer": 2,
+     "explain": "The second sentence contrasts with the first.",
+     "explain_ar": "الجملة التانية بتعارض الأولى، فبنستخدم However.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-fronting-q1",
+     "rule_id": "u4-fronting",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence uses fronting?",
+     "options": [
+      "Money is lost by schools.",
+      "Schools lose money as a result of food waste.",
+      "Schools lose money every day.",
+      "As a result of food waste, schools lose money."
+     ],
+     "answer": 3,
+     "explain": "Fronting moves the phrase to the start for emphasis.",
+     "explain_ar": "التقديم معناه نقل العبارة لأول الجملة للتوكيد، وده اللي في الجملة الأولى.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-fronting-q2",
+     "rule_id": "u4-fronting",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Why does a writer use fronting?",
+     "options": [
+      "To emphasise a phrase by placing it first.",
+      "To shorten the sentence.",
+      "To avoid using verbs.",
+      "To make the tone informal."
+     ],
+     "answer": 0,
+     "explain": "Fronting is an emphasis device in formal writing.",
+     "explain_ar": "التقديم أداة توكيد في الأسلوب الرسمي، وبيتحقق بنقل العبارة لأول الجملة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u4-fronting-q3",
+     "rule_id": "u4-fronting",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is fronted correctly?",
+     "options": [
+      "Has doubled food waste in the last ten years.",
+      "In the last ten years, food waste has doubled.",
+      "Food waste in the last ten years has doubled it.",
+      "Food waste has doubled in the last ten years it."
+     ],
+     "answer": 1,
+     "explain": "The time phrase is moved to the front and the rest keeps normal order.",
+     "explain_ar": "عبارة الزمن انتقلت لأول الجملة والباقي فضل بترتيبه الطبيعي، فدي الصيغة الصح.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-cause-noun-q1",
+     "rule_id": "u5-cause-noun",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: ............ rising temperatures, many crops fail.",
+     "options": [
+      "Because",
+      "Due to",
+      "Since",
+      "Therefore"
+     ],
+     "answer": 1,
+     "explain": "Due to is followed by a noun phrase.",
+     "explain_ar": "بعدها عبارة اسمية (rising temperatures) مش جملة، فبنستخدم Due to.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-cause-noun-q2",
+     "rule_id": "u5-cause-noun",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: The match was cancelled ............ the heavy rain.",
+     "options": [
+      "because",
+      "since",
+      "because of",
+      "as"
+     ],
+     "answer": 2,
+     "explain": "Because of takes a noun phrase.",
+     "explain_ar": "because of بعدها اسم (the heavy rain)، أما because وsince فبعدهم جملة كاملة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-cause-noun-q3",
+     "rule_id": "u5-cause-noun",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is correct?",
+     "options": [
+      "Because the drought, farmers lost crops.",
+      "Because of the drought happened, farmers lost crops.",
+      "Due to it rained, farmers lost crops.",
+      "Because of the drought, farmers lost their crops."
+     ],
+     "answer": 3,
+     "explain": "Because of + noun phrase is correct; due to cannot take a clause.",
+     "explain_ar": "because of بعدها اسم، و«due to it rained» غلط لأن بعدها جملة كاملة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-cause-result-q1",
+     "rule_id": "u5-cause-result",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the best completion: Burning fossil fuels ............ higher emissions.",
+     "options": [
+      "results",
+      "leads",
+      "leads to",
+      "because"
+     ],
+     "answer": 2,
+     "explain": "Leads to joins a cause to its result.",
+     "explain_ar": "leads to بتربط السبب بالنتيجة، فبنختار leads to.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-cause-result-q2",
+     "rule_id": "u5-cause-result",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct linker: Emissions rose. ............, temperatures increased.",
+     "options": [
+      "However",
+      "In contrast",
+      "For example",
+      "As a result"
+     ],
+     "answer": 3,
+     "explain": "The second sentence is a result of the first.",
+     "explain_ar": "الجملة التانية نتيجة الأولى، فبنستخدم As a result.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-cause-result-q3",
+     "rule_id": "u5-cause-result",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which word introduces a result, not a cause?",
+     "options": [
+      "therefore",
+      "because",
+      "since",
+      "due to"
+     ],
+     "answer": 0,
+     "explain": "Therefore introduces the result.",
+     "explain_ar": "therefore بتقدم النتيجة، أما because وsince وdue to فبيقدموا السبب.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-adverbs-degree-q1",
+     "rule_id": "u5-adverbs-degree",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the best adverb: Emissions have fallen ............ since the new law.",
+     "options": [
+      "occasionally",
+      "regularly",
+      "rarely",
+      "significantly"
+     ],
+     "answer": 3,
+     "explain": "Significantly answers to what extent, which fits a change in amount.",
+     "explain_ar": "significantly بترد على «لأي درجة»، وهي اللي تناسب التغير في الكمية.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-adverbs-degree-q2",
+     "rule_id": "u5-adverbs-degree",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the best adverb: The cost rose ............, by only two percent.",
+     "options": [
+      "slightly",
+      "greatly",
+      "significantly",
+      "frequently"
+     ],
+     "answer": 0,
+     "explain": "Slightly shows a small degree, matching two percent.",
+     "explain_ar": "slightly معناها بشكل بسيط، وده اللي يناسب نسبة 2% بس.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-adverbs-degree-q3",
+     "rule_id": "u5-adverbs-degree",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which question does an adverb of degree answer?",
+     "options": [
+      "Where?",
+      "To what extent?",
+      "How often?",
+      "Who?"
+     ],
+     "answer": 1,
+     "explain": "Degree adverbs answer to what extent.",
+     "explain_ar": "ظروف الدرجة بترد على سؤال «لأي درجة»، أما «كام مرة» فبترد عليها ظروف التكرار.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-adverbs-frequency-q1",
+     "rule_id": "u5-adverbs-frequency",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the best adverb: Volunteers ............ clean the beach every Friday.",
+     "options": [
+      "regularly",
+      "significantly",
+      "extremely",
+      "slightly"
+     ],
+     "answer": 0,
+     "explain": "Regularly answers how often, which fits every Friday.",
+     "explain_ar": "regularly معناها بانتظام وبترد على «كام مرة»، وده اللي يناسب every Friday.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-adverbs-frequency-q2",
+     "rule_id": "u5-adverbs-frequency",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Where does the adverb usually go? «She ............ walks to school.» (always)",
+     "options": [
+      "always walks to",
+      "always",
+      "walks always",
+      "to always"
+     ],
+     "answer": 1,
+     "explain": "Adverbs of frequency come before the main verb.",
+     "explain_ar": "ظرف التكرار بييجي قبل الفعل الأساسي، فبنقول She always walks.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u5-adverbs-frequency-q3",
+     "rule_id": "u5-adverbs-frequency",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the best adverb: The centre ............ runs workshops for students.",
+     "options": [
+      "significantly",
+      "greatly",
+      "frequently",
+      "hardly ever not"
+     ],
+     "answer": 2,
+     "explain": "Frequently answers how often.",
+     "explain_ar": "frequently معناها كثيرًا وبترد على «كام مرة»، وده المطلوب هنا.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-reported-statements-q1",
+     "rule_id": "u6-reported-statements",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Report: «The river is shared,» he said.",
+     "options": [
+      "He said the river is shared yesterday.",
+      "He said the river was shared.",
+      "He says the river was shared.",
+      "He told the river was shared."
+     ],
+     "answer": 1,
+     "explain": "Present becomes past in reported speech after a past reporting verb.",
+     "explain_ar": "بعد فعل قول في الماضي، المضارع بيرجع ماضي: is تبقى was.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-reported-statements-q2",
+     "rule_id": "u6-reported-statements",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Report: «I will send the report,» she said.",
+     "options": [
+      "She said she will send the report.",
+      "She said she sends the report.",
+      "She said she would send the report.",
+      "She said she has sent the report."
+     ],
+     "answer": 2,
+     "explain": "Will becomes would in reported speech.",
+     "explain_ar": "will بترجع would في الكلام المنقول، فبنقول would send.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-reported-statements-q3",
+     "rule_id": "u6-reported-statements",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Report: «They finished the work,» he said.",
+     "options": [
+      "He said they have finished yesterday.",
+      "He said they finished the work tomorrow.",
+      "He says they had finished.",
+      "He said they had finished the work."
+     ],
+     "answer": 3,
+     "explain": "Past simple becomes past perfect.",
+     "explain_ar": "الماضي البسيط بيرجع ماضي تام (had finished) في الكلام المنقول.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-say-tell-q1",
+     "rule_id": "u6-say-tell",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct verb: She ............ the class that the lake was shrinking.",
+     "options": [
+      "spoke",
+      "said",
+      "told",
+      "talked"
+     ],
+     "answer": 2,
+     "explain": "Tell takes a person as object: tell someone something.",
+     "explain_ar": "tell بعدها شخص (the class)، أما say فبعدها الكلام مباشرة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-say-tell-q2",
+     "rule_id": "u6-say-tell",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct verb: He ............ that the birds had returned.",
+     "options": [
+      "told",
+      "said to",
+      "told to",
+      "said"
+     ],
+     "answer": 3,
+     "explain": "Say is not followed by a person without to.",
+     "explain_ar": "say بعدها الكلام مباشرة من غير شخص، فبنختار said.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-say-tell-q3",
+     "rule_id": "u6-say-tell",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is correct?",
+     "options": [
+      "He told me the truth.",
+      "He said me the truth.",
+      "He told to me the truth.",
+      "He said to me the truth is."
+     ],
+     "answer": 0,
+     "explain": "Tell + person + thing is the correct pattern.",
+     "explain_ar": "الصيغة الصح tell + شخص + الكلام، فبنقول He told me the truth.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-reported-questions-q1",
+     "rule_id": "u6-reported-questions",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Report: «Did the birds return?» he asked.",
+     "options": [
+      "He asked whether the birds had returned.",
+      "He asked did the birds return.",
+      "He asked whether did the birds return.",
+      "He asked if the birds return?"
+     ],
+     "answer": 0,
+     "explain": "Reported yes-no questions use asked + if/whether with statement order.",
+     "explain_ar": "السؤال المنقول بيستخدم asked + whether وبترتيب الجملة العادية، والماضي التام بدل الماضي البسيط.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-reported-questions-q2",
+     "rule_id": "u6-reported-questions",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Report: «Where is the camp?» she asked.",
+     "options": [
+      "She asked where was the camp.",
+      "She asked where the camp was.",
+      "She asked where is the camp?",
+      "She asked if where the camp was."
+     ],
+     "answer": 1,
+     "explain": "The question word stays but the word order becomes statement order.",
+     "explain_ar": "أداة الاستفهام بتفضل، لكن الترتيب بيبقى ترتيب الجملة العادية: where the camp was.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-reported-questions-q3",
+     "rule_id": "u6-reported-questions",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which is correct in reported questions?",
+     "options": [
+      "Do and did are kept.",
+      "The auxiliary comes before the subject.",
+      "No question mark is used.",
+      "The tense never changes."
+     ],
+     "answer": 2,
+     "explain": "Reported questions keep statement order, drop do/did and take no question mark.",
+     "explain_ar": "السؤال المنقول من غير علامة استفهام، وبيرجع الزمن، وبيتشال منه do/did.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-reported-commands-q1",
+     "rule_id": "u6-reported-commands",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Report: «Close the gate,» he told them.",
+     "options": [
+      "He told to close the gate them.",
+      "He told them close the gate.",
+      "He said them to close the gate.",
+      "He told them to close the gate."
+     ],
+     "answer": 3,
+     "explain": "Reported commands use told + person + to + verb.",
+     "explain_ar": "الأمر المنقول: told + الشخص + to + الفعل، فبنقول told them to close.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-reported-commands-q2",
+     "rule_id": "u6-reported-commands",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Report: «Don't cut the trees,» she told us.",
+     "options": [
+      "She told us not to cut the trees.",
+      "She told us to not cut the trees.",
+      "She said us not cut the trees.",
+      "She told not to cut the trees us."
+     ],
+     "answer": 0,
+     "explain": "Negative commands use not to + verb.",
+     "explain_ar": "النهي المنقول بيبقى not to + الفعل: told us not to cut.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u6-reported-commands-q3",
+     "rule_id": "u6-reported-commands",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Report a request: «Please help me,» he said to her.",
+     "options": [
+      "He said her to help him.",
+      "He asked her to help him.",
+      "He told her help him.",
+      "He asked that she helps him please."
+     ],
+     "answer": 1,
+     "explain": "Requests are reported with asked + person + to + verb.",
+     "explain_ar": "الطلب المنقول بيستخدم asked + الشخص + to + الفعل.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u7-used-to-q1",
+     "rule_id": "u7-used-to",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: She ............ paint every weekend.",
+     "options": [
+      "used",
+      "use to",
+      "is used to",
+      "used to"
+     ],
+     "answer": 3,
+     "explain": "Used to + base verb describes a past habit.",
+     "explain_ar": "used to + الفعل الأساسي للعادات اللي وقفت، وبنختار used to.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u7-used-to-q2",
+     "rule_id": "u7-used-to",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct question: ............ play the piano?",
+     "options": [
+      "Did you use to",
+      "Did you used to",
+      "Do you used to",
+      "Were you use to"
+     ],
+     "answer": 0,
+     "explain": "After did, used returns to use.",
+     "explain_ar": "بعد did الفعل بيرجع لأصله use، فبنقول Did you use to.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u7-used-to-q3",
+     "rule_id": "u7-used-to",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct negative: He ............ like coffee.",
+     "options": [
+      "doesn't used to",
+      "didn't use to",
+      "didn't used to",
+      "not used to"
+     ],
+     "answer": 1,
+     "explain": "The negative is didn't use to + base verb.",
+     "explain_ar": "المنفي هو didn't use to + الفعل الأساسي، من غير d في use.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u7-would-q1",
+     "rule_id": "u7-would",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: Every summer we ............ visit my grandmother.",
+     "options": [
+      "will",
+      "would",
+      "used",
+      "are used to"
+     ],
+     "answer": 1,
+     "explain": "Would + base verb describes repeated past actions.",
+     "explain_ar": "would + الفعل الأساسي بتوصف أفعال متكررة في الماضي، فبنختار would.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u7-would-q2",
+     "rule_id": "u7-would",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which verb cannot follow «would» for a past habit?",
+     "options": [
+      "visit",
+      "play",
+      "know",
+      "travel"
+     ],
+     "answer": 2,
+     "explain": "Would is not used with state verbs such as know.",
+     "explain_ar": "would مبتنفعش مع أفعال الحالة زي know، وبنستخدم معاها used to.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u7-would-q3",
+     "rule_id": "u7-would",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is correct?",
+     "options": [
+      "We would live there in 2010.",
+      "We would know the answer then.",
+      "We would have a car when we were young.",
+      "We would go to the beach every July."
+     ],
+     "answer": 3,
+     "explain": "Would fits repeated actions, not past states.",
+     "explain_ar": "would تنفع مع الأفعال المتكررة (go) مش مع الحالات (know، live، have).",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u7-used-to-vs-would-q1",
+     "rule_id": "u7-used-to-vs-would",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is correct for a past state?",
+     "options": [
+      "I used to live in Aswan.",
+      "I would live in Aswan.",
+      "I used to living in Aswan.",
+      "I would lived in Aswan."
+     ],
+     "answer": 0,
+     "explain": "Only used to can describe a past state.",
+     "explain_ar": "الحالات الثابتة بتاخد used to مش would، فبنقول I used to live.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u7-used-to-vs-would-q2",
+     "rule_id": "u7-used-to-vs-would",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Both used to and would can describe ............",
+     "options": [
+      "past states",
+      "repeated past actions",
+      "present habits",
+      "future plans"
+     ],
+     "answer": 1,
+     "explain": "Both describe repeated past actions; only used to covers states.",
+     "explain_ar": "الاتنين بيوصفوا الأفعال المتكررة في الماضي، لكن used to بس هي اللي تنفع للحالات.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u7-used-to-vs-would-q3",
+     "rule_id": "u7-used-to-vs-would",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the best completion: My grandfather ............ own a small shop.",
+     "options": [
+      "will",
+      "would",
+      "used to",
+      "is used to"
+     ],
+     "answer": 2,
+     "explain": "Own is a state verb, so used to is required.",
+     "explain_ar": "own فعل حالة، فبياخد used to مش would.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u8-present-continuous-form-q1",
+     "rule_id": "u8-present-continuous-form",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: She ............ at the vocational centre this term.",
+     "options": [
+      "are training",
+      "trains now",
+      "is training",
+      "is train"
+     ],
+     "answer": 2,
+     "explain": "She takes is + verb-ing.",
+     "explain_ar": "الفاعل she مفرد فبياخد is + الفعل بـ ing، يعني is training.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u8-present-continuous-form-q2",
+     "rule_id": "u8-present-continuous-form",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: They ............ for their exams at the moment.",
+     "options": [
+      "is revising",
+      "are revise",
+      "revise now already",
+      "are revising"
+     ],
+     "answer": 3,
+     "explain": "A plural subject takes are + verb-ing.",
+     "explain_ar": "الفاعل جمع (They) فبياخد are + الفعل بـ ing.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u8-present-continuous-form-q3",
+     "rule_id": "u8-present-continuous-form",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is correct?",
+     "options": [
+      "I am writing a report now.",
+      "I writing a report now.",
+      "I am write a report now.",
+      "I is writing a report now."
+     ],
+     "answer": 0,
+     "explain": "The present continuous needs am/is/are + -ing.",
+     "explain_ar": "المضارع المستمر محتاج am + الفعل بـ ing، وده اللي في الجملة الأولى.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u8-present-continuous-use-q1",
+     "rule_id": "u8-present-continuous-use",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the best sentence: The action happens right now.",
+     "options": [
+      "He is talking on the phone now.",
+      "He talks on the phone every day.",
+      "He talked on the phone yesterday.",
+      "He will talk on the phone."
+     ],
+     "answer": 0,
+     "explain": "Now signals an action in progress.",
+     "explain_ar": "now بتحتاج مضارع مستمر، فبنقول is talking.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u8-present-continuous-use-q2",
+     "rule_id": "u8-present-continuous-use",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: These days she ............ with a local company.",
+     "options": [
+      "works every day",
+      "is working",
+      "worked",
+      "has worked yesterday"
+     ],
+     "answer": 1,
+     "explain": "These days signals a temporary situation.",
+     "explain_ar": "these days بتوري موقف مؤقت، فبنستخدم المضارع المستمر is working.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u8-present-continuous-use-q3",
+     "rule_id": "u8-present-continuous-use",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which time marker fits the present continuous?",
+     "options": [
+      "last week",
+      "yesterday",
+      "at the moment",
+      "in 2019"
+     ],
+     "answer": 2,
+     "explain": "At the moment signals an action happening now.",
+     "explain_ar": "at the moment بتوري إن الفعل بيحصل دلوقتي، وهي اللي تناسب المضارع المستمر.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u8-present-continuous-future-q1",
+     "rule_id": "u8-present-continuous-future",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: We ............ the EJS next Tuesday.",
+     "options": [
+      "have visited next Tuesday",
+      "visit yesterday",
+      "visited",
+      "are visiting"
+     ],
+     "answer": 3,
+     "explain": "A fixed future arrangement takes the present continuous.",
+     "explain_ar": "الترتيب المستقبلي الثابت بياخد مضارع مستمر: are visiting.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u8-present-continuous-future-q2",
+     "rule_id": "u8-present-continuous-future",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence describes a future arrangement?",
+     "options": [
+      "I am meeting the manager tomorrow at ten.",
+      "I meet the manager every week.",
+      "I met the manager last week.",
+      "I would meet the manager."
+     ],
+     "answer": 0,
+     "explain": "A time in the future with a fixed plan takes the present continuous.",
+     "explain_ar": "خطة ثابتة بوقت مستقبلي بتاخد المضارع المستمر.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u8-present-continuous-future-q3",
+     "rule_id": "u8-present-continuous-future",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Why is the present continuous used in «They are arriving at six»?",
+     "options": [
+      "It shows a general truth.",
+      "It shows a fixed arrangement.",
+      "It shows a past habit.",
+      "It shows an unreal situation."
+     ],
+     "answer": 1,
+     "explain": "The present continuous can mark a fixed future plan.",
+     "explain_ar": "المضارع المستمر هنا بيوري ترتيب مستقبلي ثابت، مش حقيقة عامة ولا عادة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u9-so-that-q1",
+     "rule_id": "u9-so-that",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: The room was ............ noisy that she could not concentrate.",
+     "options": [
+      "very",
+      "such",
+      "so",
+      "too"
+     ],
+     "answer": 2,
+     "explain": "So comes before an adjective with that.",
+     "explain_ar": "so بتيجي قبل الصفة لوحدها مع that، فبنقول so noisy that.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u9-so-that-q2",
+     "rule_id": "u9-so-that",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: He ran ............ fast that nobody could catch him.",
+     "options": [
+      "such",
+      "too",
+      "such a",
+      "so"
+     ],
+     "answer": 3,
+     "explain": "So also comes before an adverb.",
+     "explain_ar": "so بتيجي كمان قبل الظرف: so fast that.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u9-so-that-q3",
+     "rule_id": "u9-so-that",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which sentence is correct?",
+     "options": [
+      "The test was so hard that many students failed.",
+      "The test was such hard that many failed.",
+      "The test was so a hard that many failed.",
+      "The test was such that hard many failed."
+     ],
+     "answer": 0,
+     "explain": "So + adjective + that is the correct pattern.",
+     "explain_ar": "الصيغة الصح so + صفة + that، من غير a ومن غير such.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u9-such-that-q1",
+     "rule_id": "u9-such-that",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: It was ............ useful group that everyone joined.",
+     "options": [
+      "such",
+      "so",
+      "so a",
+      "such a"
+     ],
+     "answer": 3,
+     "explain": "Such a comes before an adjective and singular noun.",
+     "explain_ar": "such a بتيجي قبل صفة + اسم مفرد، فبنقول such a useful group.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u9-such-that-q2",
+     "rule_id": "u9-such-that",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: They were ............ kind people that we stayed for hours.",
+     "options": [
+      "such",
+      "so",
+      "such a",
+      "so much"
+     ],
+     "answer": 0,
+     "explain": "Such is used before an adjective and plural noun.",
+     "explain_ar": "مع الجمع بنستخدم such من غير a: such kind people.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u9-such-that-q3",
+     "rule_id": "u9-such-that",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which pattern is correct?",
+     "options": [
+      "such + adjective + that",
+      "such + (a/an) + adjective + noun + that",
+      "so + noun + that",
+      "so + a + adjective + noun"
+     ],
+     "answer": 1,
+     "explain": "Such needs a noun after the adjective.",
+     "explain_ar": "such محتاجة اسم بعد الصفة، أما so فبتيجي قبل الصفة أو الظرف لوحدهم.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u9-causative-q1",
+     "rule_id": "u9-causative",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: She ............ her CV checked before the interview.",
+     "options": [
+      "has checked",
+      "had",
+      "did",
+      "made check"
+     ],
+     "answer": 1,
+     "explain": "Have + object + past participle is the causative.",
+     "explain_ar": "صيغة التسبيب have + المفعول + التصريف التالت: had her CV checked.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u9-causative-q2",
+     "rule_id": "u9-causative",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct form: We are ............ the classroom painted.",
+     "options": [
+      "get paint",
+      "got paint",
+      "getting",
+      "get to paint"
+     ],
+     "answer": 2,
+     "explain": "Get + object + past participle is also causative.",
+     "explain_ar": "get + المفعول + التصريف التالت صيغة تسبيب كمان: getting the classroom painted.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u9-causative-q3",
+     "rule_id": "u9-causative",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "What does «She had her hair cut» mean?",
+     "options": [
+      "She will cut her hair.",
+      "She cut her hair herself.",
+      "Her hair fell out.",
+      "Someone else cut her hair."
+     ],
+     "answer": 3,
+     "explain": "The causative shows the subject arranged the action, not performed it.",
+     "explain_ar": "صيغة التسبيب معناها إن حد تاني عمل الحاجة، مش هي بنفسها.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-stative-action-q1",
+     "rule_id": "u10-stative-action",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which is a stative verb?",
+     "options": [
+      "run",
+      "believe",
+      "buy",
+      "wear"
+     ],
+     "answer": 1,
+     "explain": "Believe describes a thought, so it is stative.",
+     "explain_ar": "believe فعل حالة (تفكير)، أما run وbuy وwear فأفعال حركة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-stative-action-q2",
+     "rule_id": "u10-stative-action",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which is an action verb?",
+     "options": [
+      "know",
+      "seem",
+      "wear",
+      "own"
+     ],
+     "answer": 2,
+     "explain": "Wear describes an activity.",
+     "explain_ar": "wear فعل حركة (نشاط)، أما know وseem وown فأفعال حالة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-stative-action-q3",
+     "rule_id": "u10-stative-action",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct sentence.",
+     "options": [
+      "I am own a shop.",
+      "I am owning a small shop.",
+      "I owning a shop.",
+      "I own a small shop."
+     ],
+     "answer": 3,
+     "explain": "Own is stative and is not used in the continuous.",
+     "explain_ar": "own فعل حالة ومبيستخدمش في المستمر، فالصح I own.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-stative-continuous-q1",
+     "rule_id": "u10-stative-continuous",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct sentence.",
+     "options": [
+      "I am know the answer.",
+      "I am knowing the answer.",
+      "I know the answer.",
+      "I knowing the answer."
+     ],
+     "answer": 2,
+     "explain": "Know is stative and takes no continuous form.",
+     "explain_ar": "know فعل حالة ومبياخدش صيغة مستمرة، فالصح I know.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-stative-continuous-q2",
+     "rule_id": "u10-stative-continuous",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct sentence for «considering it now».",
+     "options": [
+      "I think about your offer now.",
+      "I thinking about your offer.",
+      "I am think about your offer.",
+      "I am thinking about your offer."
+     ],
+     "answer": 3,
+     "explain": "Think in the continuous means considering, not opinion.",
+     "explain_ar": "think في المستمر معناها «بفكر في»، أما think من غير مستمر فمعناها رأي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-stative-continuous-q3",
+     "rule_id": "u10-stative-continuous",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which verb changes meaning in the continuous form?",
+     "options": [
+      "think",
+      "run",
+      "walk",
+      "read"
+     ],
+     "answer": 0,
+     "explain": "Think means consider in the continuous and believe in the simple.",
+     "explain_ar": "think معناها بيتغير: في المستمر «بفكر في»، وفي البسيط «رأيي».",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-quantifiers-much-many-q1",
+     "rule_id": "u10-quantifiers-much-many",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: There is too ............ waste in the school canteen.",
+     "options": [
+      "much",
+      "many",
+      "few",
+      "a number of"
+     ],
+     "answer": 0,
+     "explain": "Waste is uncountable, so much is used.",
+     "explain_ar": "waste اسم غير معدود، فبنستخدم much مش many.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-quantifiers-much-many-q2",
+     "rule_id": "u10-quantifiers-much-many",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: There are too ............ adverts before the video.",
+     "options": [
+      "much",
+      "many",
+      "little",
+      "an amount of"
+     ],
+     "answer": 1,
+     "explain": "Adverts is a plural countable noun, so many is used.",
+     "explain_ar": "adverts جمع معدود، فبنستخدم many مش much.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-quantifiers-much-many-q3",
+     "rule_id": "u10-quantifiers-much-many",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Which pair is correct?",
+     "options": [
+      "too much bottles / too many water",
+      "too many water / too much bottles",
+      "too much water / too many bottles",
+      "too much water / too much bottles"
+     ],
+     "answer": 2,
+     "explain": "Much goes with uncountable nouns and many with plural countables.",
+     "explain_ar": "much مع غير المعدود (water) وmany مع الجمع المعدود (bottles).",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-quantifiers-amount-few-q1",
+     "rule_id": "u10-quantifiers-amount-few",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct phrase: A large ............ of energy is wasted.",
+     "options": [
+      "few",
+      "number",
+      "many",
+      "amount"
+     ],
+     "answer": 3,
+     "explain": "A large amount of goes with uncountable nouns.",
+     "explain_ar": "a large amount of مع غير المعدود (energy)، أما a large number of فمع الجمع.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-quantifiers-amount-few-q2",
+     "rule_id": "u10-quantifiers-amount-few",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: There is ............ hope of finishing today; we have no time.",
+     "options": [
+      "little",
+      "few",
+      "many",
+      "a few"
+     ],
+     "answer": 0,
+     "explain": "Hope is uncountable, so little is used.",
+     "explain_ar": "hope غير معدود فبياخد little، أما few فمع المعدود.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "u10-quantifiers-amount-few-q3",
+     "rule_id": "u10-quantifiers-amount-few",
+     "rule_set": "book",
+     "type": "grammar",
+     "q": "Choose the correct word: ............ students came, so the room looked empty.",
+     "options": [
+      "A little",
+      "Few",
+      "Little",
+      "Much"
+     ],
+     "answer": 1,
+     "explain": "Students is plural countable, so few is used.",
+     "explain_ar": "students جمع معدود فبياخد Few، أما Little فمع غير المعدود.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t01-q1",
+     "rule_id": "cum-t01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She ............ to school every day.",
+     "options": [
+      "has walked",
+      "is walking",
+      "walked",
+      "walks"
+     ],
+     "answer": 3,
+     "explain": "Every day marks a habit, so the present simple is used.",
+     "explain_ar": "every day بتوري عادة، فبنستخدم المضارع البسيط walks.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t01-q2",
+     "rule_id": "cum-t01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: Water ............ at 100 degrees.",
+     "options": [
+      "boils",
+      "is boiling",
+      "boiled",
+      "has boiled"
+     ],
+     "answer": 0,
+     "explain": "General truths take the present simple.",
+     "explain_ar": "الحقائق العامة بتاخد المضارع البسيط، فبنقول Water boils.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t02-q1",
+     "rule_id": "cum-t02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: Look! The bus ............",
+     "options": [
+      "is coming",
+      "comes",
+      "came",
+      "has come"
+     ],
+     "answer": 0,
+     "explain": "An action happening now takes the present continuous.",
+     "explain_ar": "الفعل بيحصل دلوقتي (Look!) فبنستخدم المضارع المستمر is coming.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t02-q2",
+     "rule_id": "cum-t02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: They ............ with a local team these days.",
+     "options": [
+      "train always",
+      "are training",
+      "trained",
+      "have trained yesterday"
+     ],
+     "answer": 1,
+     "explain": "These days marks a temporary situation.",
+     "explain_ar": "these days بتوري موقف مؤقت، فبنستخدم are training.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t03-q1",
+     "rule_id": "cum-t03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: I ............ my homework already.",
+     "options": [
+      "finished already yesterday",
+      "have finished",
+      "has finished",
+      "am finishing"
+     ],
+     "answer": 1,
+     "explain": "Already with a present result takes the present perfect.",
+     "explain_ar": "already مع نتيجة حاضرة بتاخد المضارع التام، والفاعل I بياخد have.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t03-q2",
+     "rule_id": "cum-t03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: He ............ in Cairo since 2019.",
+     "options": [
+      "lives",
+      "lived",
+      "has lived",
+      "is living since"
+     ],
+     "answer": 2,
+     "explain": "Since + starting point takes the present perfect.",
+     "explain_ar": "since + نقطة بداية بتاخد المضارع التام has lived.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t04-q1",
+     "rule_id": "cum-t04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She ............ for two hours.",
+     "options": [
+      "is studying since",
+      "has studied for two hours ago",
+      "has been studying",
+      "studies for two hours"
+     ],
+     "answer": 2,
+     "explain": "An action still going on with for takes the present perfect continuous.",
+     "explain_ar": "فعل بدأ ولسه مستمر مع for بياخد المضارع التام المستمر has been studying.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t04-q2",
+     "rule_id": "cum-t04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: They ............ since morning.",
+     "options": [
+      "have worked since morning ago",
+      "are work",
+      "work since",
+      "have been working"
+     ],
+     "answer": 3,
+     "explain": "Since morning with a continuing action takes have been + -ing.",
+     "explain_ar": "since morning مع فعل مستمر بياخد have been + الفعل بـ ing.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t05-q1",
+     "rule_id": "cum-t05",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: We ............ the museum last Friday.",
+     "options": [
+      "were visiting last Friday ago",
+      "have visited",
+      "visit",
+      "visited"
+     ],
+     "answer": 3,
+     "explain": "A finished past time takes the past simple.",
+     "explain_ar": "last Friday وقت ماضي منتهي فبياخد الماضي البسيط visited.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t05-q2",
+     "rule_id": "cum-t05",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She ............ school in 2020.",
+     "options": [
+      "finished",
+      "has finished",
+      "finishes",
+      "is finishing"
+     ],
+     "answer": 0,
+     "explain": "In 2020 is a finished past time, so the past simple is used.",
+     "explain_ar": "سنة 2020 وقت ماضي منتهي، فبنستخدم الماضي البسيط finished.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t06-q1",
+     "rule_id": "cum-t06",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: I ............ when the phone rang.",
+     "options": [
+      "was cooking",
+      "cooked",
+      "am cooking",
+      "have cooked"
+     ],
+     "answer": 0,
+     "explain": "An action in progress interrupted by another past action takes the past continuous.",
+     "explain_ar": "فعل كان شغال واتقطع بفعل تاني في الماضي بياخد الماضي المستمر was cooking.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t06-q2",
+     "rule_id": "cum-t06",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: While they ............, it started to rain.",
+     "options": [
+      "walked",
+      "were walking",
+      "walk",
+      "have walked"
+     ],
+     "answer": 1,
+     "explain": "While + past continuous for the longer background action.",
+     "explain_ar": "while بتاخد الماضي المستمر للفعل الأطول: were walking.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t07-q1",
+     "rule_id": "cum-t07",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: The film ............ when we arrived.",
+     "options": [
+      "started already after",
+      "had started",
+      "has started",
+      "starts"
+     ],
+     "answer": 1,
+     "explain": "The earlier of two past actions takes the past perfect.",
+     "explain_ar": "الأسبق من فعلين في الماضي بياخد الماضي التام had started.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t07-q2",
+     "rule_id": "cum-t07",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She ............ the report before the meeting began.",
+     "options": [
+      "wrote before ago",
+      "has written",
+      "had written",
+      "writes"
+     ],
+     "answer": 2,
+     "explain": "The action finished before another past action takes had + past participle.",
+     "explain_ar": "الفعل اللي خلص قبل فعل ماضي تاني بياخد had + التصريف التالت.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t08-q1",
+     "rule_id": "cum-t08",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: He ............ for months before the race.",
+     "options": [
+      "was training ago",
+      "has been training",
+      "had been training",
+      "trains"
+     ],
+     "answer": 2,
+     "explain": "An action continuing up to a past point takes the past perfect continuous.",
+     "explain_ar": "فعل كان مستمر لحد نقطة في الماضي بياخد had been + الفعل بـ ing.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t08-q2",
+     "rule_id": "cum-t08",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: They ............ all morning before the guests came.",
+     "options": [
+      "have been cooking",
+      "were cook",
+      "cook",
+      "had been cooking"
+     ],
+     "answer": 3,
+     "explain": "Had been + -ing marks duration before a past event.",
+     "explain_ar": "had been + الفعل بـ ing بتوري مدة قبل حدث ماضي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t09-q1",
+     "rule_id": "cum-t09",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: I think it ............ rain tomorrow.",
+     "options": [
+      "was",
+      "am going to be",
+      "would",
+      "will"
+     ],
+     "answer": 3,
+     "explain": "Will is used for a prediction based on opinion.",
+     "explain_ar": "التوقع المبني على رأي بياخد will.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t09-q2",
+     "rule_id": "cum-t09",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: Don't worry, I ............ help you.",
+     "options": [
+      "will",
+      "am going",
+      "would",
+      "was"
+     ],
+     "answer": 0,
+     "explain": "Will is used for a promise or an offer made now.",
+     "explain_ar": "الوعد أو العرض اللحظي بياخد will.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t10-q1",
+     "rule_id": "cum-t10",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: Look at those clouds! It ............ rain.",
+     "options": [
+      "is going to",
+      "will",
+      "would",
+      "was going"
+     ],
+     "answer": 0,
+     "explain": "Going to is used for a prediction based on present evidence.",
+     "explain_ar": "التوقع المبني على دليل واضح (السحب) بياخد is going to.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t10-q2",
+     "rule_id": "cum-t10",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: We ............ move to a new flat next month; we have already paid.",
+     "options": [
+      "will maybe",
+      "are going to",
+      "would",
+      "were"
+     ],
+     "answer": 1,
+     "explain": "A plan already decided takes going to.",
+     "explain_ar": "الخطة اللي اتقررت بالفعل بتاخد are going to.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t11-q1",
+     "rule_id": "cum-t11",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: At 8 tomorrow I ............ for the exam.",
+     "options": [
+      "will revise now",
+      "will be revising",
+      "am revise",
+      "revise"
+     ],
+     "answer": 1,
+     "explain": "An action in progress at a future time takes the future continuous.",
+     "explain_ar": "فعل هيكون شغال في وقت مستقبلي بياخد will be + الفعل بـ ing.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t11-q2",
+     "rule_id": "cum-t11",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: This time next week they ............ on the beach.",
+     "options": [
+      "will lie already",
+      "are lie",
+      "will be lying",
+      "have lain"
+     ],
+     "answer": 2,
+     "explain": "This time next week marks an action in progress in the future.",
+     "explain_ar": "«This time next week» بتوري فعل هيبقى شغال في المستقبل، فبنستخدم will be lying.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t12-q1",
+     "rule_id": "cum-t12",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: By 2030 they ............ the new plant.",
+     "options": [
+      "are building by",
+      "will build already",
+      "will have built",
+      "have built by 2030 tomorrow"
+     ],
+     "answer": 2,
+     "explain": "By + future time with a finished action takes the future perfect.",
+     "explain_ar": "by + وقت مستقبلي مع فعل هيخلص بياخد will have + التصريف التالت.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t12-q2",
+     "rule_id": "cum-t12",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She ............ the course by next June.",
+     "options": [
+      "will complete already",
+      "is completing by",
+      "completes",
+      "will have completed"
+     ],
+     "answer": 3,
+     "explain": "An action finished before a future point takes will have + past participle.",
+     "explain_ar": "الفعل اللي هيخلص قبل نقطة مستقبلية بياخد will have completed.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t13-q1",
+     "rule_id": "cum-t13",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: When he ............, we will start.",
+     "options": [
+      "is arriving will",
+      "will arrive",
+      "arrived",
+      "arrives"
+     ],
+     "answer": 3,
+     "explain": "Time clauses take the present simple, not will.",
+     "explain_ar": "بعد when بنستخدم المضارع البسيط مش will، فبنقول When he arrives.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-t13-q2",
+     "rule_id": "cum-t13",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: I will call you as soon as I ............ home.",
+     "options": [
+      "get",
+      "will get",
+      "got",
+      "am get"
+     ],
+     "answer": 0,
+     "explain": "As soon as takes the present simple for future meaning.",
+     "explain_ar": "بعد as soon as بنستخدم المضارع البسيط get.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-p01-q1",
+     "rule_id": "cum-p01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct passive: Food ............ away every day.",
+     "options": [
+      "is throwing",
+      "throws",
+      "is thrown",
+      "has throw"
+     ],
+     "answer": 2,
+     "explain": "Present simple passive is am/is/are + past participle.",
+     "explain_ar": "المبني للمجهول في المضارع البسيط: is + التصريف التالت، يعني is thrown.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-p01-q2",
+     "rule_id": "cum-p01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct passive: The temple ............ in 1952.",
+     "options": [
+      "built",
+      "is built in 1952 ago",
+      "was building",
+      "was built"
+     ],
+     "answer": 3,
+     "explain": "Past simple passive is was/were + past participle.",
+     "explain_ar": "الماضي البسيط مبني للمجهول: was + التصريف التالت، يعني was built.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-p02-q1",
+     "rule_id": "cum-p02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct passive: The report ............ yet.",
+     "options": [
+      "was not wrote",
+      "has not written",
+      "is not write",
+      "has not been written"
+     ],
+     "answer": 3,
+     "explain": "Present perfect passive is has been + past participle.",
+     "explain_ar": "المضارع التام مبني للمجهول: has been + التصريف التالت.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-p02-q2",
+     "rule_id": "cum-p02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct passive: The road ............ at the moment.",
+     "options": [
+      "is being repaired",
+      "is repairing",
+      "has repairing",
+      "repairs"
+     ],
+     "answer": 0,
+     "explain": "Present continuous passive is is being + past participle.",
+     "explain_ar": "المضارع المستمر مبني للمجهول: is being + التصريف التالت.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-p03-q1",
+     "rule_id": "cum-p03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct passive: The waste ............ recycled.",
+     "options": [
+      "must be",
+      "must",
+      "must is",
+      "must been"
+     ],
+     "answer": 0,
+     "explain": "Modal passive is modal + be + past participle.",
+     "explain_ar": "المبني للمجهول مع الأفعال الناقصة: must + be + التصريف التالت.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-p03-q2",
+     "rule_id": "cum-p03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct passive: Nothing ............ from the window.",
+     "options": [
+      "could saw",
+      "could be seen",
+      "could seen",
+      "can saw"
+     ],
+     "answer": 1,
+     "explain": "Could be + past participle forms the modal passive.",
+     "explain_ar": "could be + التصريف التالت هو الصح، مش could saw.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-p04-q1",
+     "rule_id": "cum-p04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct passive: He ............ a prize last year.",
+     "options": [
+      "gave",
+      "was given",
+      "was gave",
+      "is given last year"
+     ],
+     "answer": 1,
+     "explain": "With give, the person can become the subject of a passive sentence.",
+     "explain_ar": "مع give ينفع الشخص يبقى فاعل الجملة المجهولة: was given.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-p04-q2",
+     "rule_id": "cum-p04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct sentence.",
+     "options": [
+      "The letter was sent from the manager.",
+      "The letter sent by manager.",
+      "The letter was sent by the manager.",
+      "The letter was send by the manager."
+     ],
+     "answer": 2,
+     "explain": "The doer is added with by, and the verb stays a past participle.",
+     "explain_ar": "اللي عمل الفعل بيتضاف بـ by، والفعل بيفضل التصريف التالت sent.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-p05-q1",
+     "rule_id": "cum-p05",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct impersonal passive: ............ that the river is drying up.",
+     "options": [
+      "It is saying",
+      "It says",
+      "It is said",
+      "They is said"
+     ],
+     "answer": 2,
+     "explain": "Impersonal passive begins with It is said that.",
+     "explain_ar": "المبني غير الشخصي بيبدأ بـ It is said that.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-p05-q2",
+     "rule_id": "cum-p05",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: The river ............ to be drying up.",
+     "options": [
+      "says",
+      "said it",
+      "is saying",
+      "is said"
+     ],
+     "answer": 3,
+     "explain": "Subject + is said + to + infinitive is the personal passive form.",
+     "explain_ar": "الصيغة الشخصية: الفاعل + is said + to + الفعل الأساسي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-c01-q1",
+     "rule_id": "cum-c01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: This bag is ............ than that one.",
+     "options": [
+      "cheaper",
+      "cheapest",
+      "more cheap",
+      "cheap"
+     ],
+     "answer": 0,
+     "explain": "Short adjectives take -er before than.",
+     "explain_ar": "الصفة القصيرة بتاخد er مع than، فبنقول cheaper.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-c01-q2",
+     "rule_id": "cum-c01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: The exam was ............ than we expected.",
+     "options": [
+      "difficulter",
+      "more difficult",
+      "most difficult",
+      "difficult"
+     ],
+     "answer": 1,
+     "explain": "Long adjectives take more before than.",
+     "explain_ar": "الصفة الطويلة بتاخد more مع than: more difficult.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-c02-q1",
+     "rule_id": "cum-c02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: It is ............ building in the city.",
+     "options": [
+      "taller",
+      "the tallest",
+      "the most tall",
+      "most tallest"
+     ],
+     "answer": 1,
+     "explain": "Short adjectives take the + -est for the superlative.",
+     "explain_ar": "التفضيل للصفة القصيرة: the + est، يعني the tallest.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-c02-q2",
+     "rule_id": "cum-c02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: This is ............ question in the paper.",
+     "options": [
+      "the importantest",
+      "more important",
+      "the most important",
+      "most important than"
+     ],
+     "answer": 2,
+     "explain": "Long adjectives take the most for the superlative.",
+     "explain_ar": "الصفة الطويلة بتاخد the most في التفضيل.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-c03-q1",
+     "rule_id": "cum-c03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: Her second essay was ............ than the first.",
+     "options": [
+      "more good",
+      "gooder",
+      "better",
+      "best"
+     ],
+     "answer": 2,
+     "explain": "Good has the irregular comparative better.",
+     "explain_ar": "good صفة شاذة ومقارنتها better مش gooder.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-c03-q2",
+     "rule_id": "cum-c03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: It was ............ film I have ever seen.",
+     "options": [
+      "the baddest",
+      "most bad",
+      "worse",
+      "the worst"
+     ],
+     "answer": 3,
+     "explain": "Bad has the irregular superlative the worst.",
+     "explain_ar": "bad شاذة وتفضيلها the worst مش the baddest.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-c04-q1",
+     "rule_id": "cum-c04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: Cairo is not ............ quiet as Aswan.",
+     "options": [
+      "most",
+      "so much",
+      "more",
+      "as"
+     ],
+     "answer": 3,
+     "explain": "The negative comparison is not as + adjective + as.",
+     "explain_ar": "المقارنة المنفية بتبقى not as + صفة + as.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-c04-q2",
+     "rule_id": "cum-c04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She is ............ tall as her brother.",
+     "options": [
+      "as",
+      "more",
+      "most",
+      "so"
+     ],
+     "answer": 0,
+     "explain": "Equality takes as + adjective + as.",
+     "explain_ar": "التساوي بياخد as + الصفة الأصلية + as.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-c05-q1",
+     "rule_id": "cum-c05",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: The ............ you study, the better your marks.",
+     "options": [
+      "more",
+      "most",
+      "much",
+      "many"
+     ],
+     "answer": 0,
+     "explain": "The more ... the more shows a linked change.",
+     "explain_ar": "«the more ... the more» بتوري تغير مرتبط: كل ما تذاكر أكتر، درجاتك أحسن.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-c05-q2",
+     "rule_id": "cum-c05",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: This phone is ............ more expensive than that one.",
+     "options": [
+      "very",
+      "much",
+      "too",
+      "so"
+     ],
+     "answer": 1,
+     "explain": "Much can intensify a comparative; very cannot.",
+     "explain_ar": "قبل المقارنة بنستخدم much للتوكيد، ومبنستخدمش very معاها.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-q01-q1",
+     "rule_id": "cum-q01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct tag: She has finished, ............?",
+     "options": [
+      "isn't she",
+      "has she",
+      "hasn't she",
+      "didn't she"
+     ],
+     "answer": 2,
+     "explain": "A positive sentence takes a negative tag with the same auxiliary.",
+     "explain_ar": "الجملة مثبتة فالتاج منفي بنفس الفعل المساعد: hasn't she.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-q01-q2",
+     "rule_id": "cum-q01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct tag: They don't recycle, ............?",
+     "options": [
+      "don't they",
+      "did they",
+      "are they",
+      "do they"
+     ],
+     "answer": 3,
+     "explain": "A negative sentence takes a positive tag.",
+     "explain_ar": "الجملة منفية فالتاج مثبت: do they.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-q02-q1",
+     "rule_id": "cum-q02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct tag: I am late, ............?",
+     "options": [
+      "isn't I",
+      "amn't I",
+      "am I",
+      "aren't I"
+     ],
+     "answer": 3,
+     "explain": "The tag for I am is aren't I.",
+     "explain_ar": "تاج I am بيبقى aren't I في الإنجليزية القياسية.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-q02-q2",
+     "rule_id": "cum-q02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct tag: Let's start, ............?",
+     "options": [
+      "shall we",
+      "will we",
+      "don't we",
+      "do we"
+     ],
+     "answer": 0,
+     "explain": "The tag for Let's is shall we.",
+     "explain_ar": "تاج Let's بيبقى shall we.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k01-q1",
+     "rule_id": "cum-k01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: If you heat ice, it ............",
+     "options": [
+      "melted",
+      "will melt",
+      "melts",
+      "would melt"
+     ],
+     "answer": 2,
+     "explain": "The zero conditional uses the present simple in both parts.",
+     "explain_ar": "الشرط الصفري بياخد مضارع بسيط في النصين، فبنقول it melts.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k01-q2",
+     "rule_id": "cum-k01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "The zero conditional is used for ............",
+     "options": [
+      "unreal past",
+      "future plans",
+      "polite requests",
+      "general truths"
+     ],
+     "answer": 3,
+     "explain": "It states what always happens.",
+     "explain_ar": "الشرط الصفري للحقائق العامة اللي بتحصل كل مرة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k02-q1",
+     "rule_id": "cum-k02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: If it rains, we ............ at home.",
+     "options": [
+      "had stayed",
+      "would stay",
+      "stayed",
+      "will stay"
+     ],
+     "answer": 3,
+     "explain": "The first conditional result takes will + base verb.",
+     "explain_ar": "جواب الشرط الأول بياخد will + الفعل الأساسي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k02-q2",
+     "rule_id": "cum-k02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Which sentence is a correct first conditional?",
+     "options": [
+      "If you hurry, you will catch the bus.",
+      "If you will hurry, you catch the bus.",
+      "If you hurried, you will catch it.",
+      "If you hurry, you would catch it."
+     ],
+     "answer": 0,
+     "explain": "Present simple after if with will in the result.",
+     "explain_ar": "بعد if مضارع بسيط، والجواب بـ will.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k03-q1",
+     "rule_id": "cum-k03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: If I ............ rich, I would travel the world.",
+     "options": [
+      "were",
+      "am",
+      "will be",
+      "would be"
+     ],
+     "answer": 0,
+     "explain": "The second conditional uses the past simple, often were.",
+     "explain_ar": "الشرط التاني بياخد الماضي البسيط، ومع I بنستخدم were في الأسلوب الرسمي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k03-q2",
+     "rule_id": "cum-k03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: If she studied, she ............ better marks.",
+     "options": [
+      "will get",
+      "would get",
+      "gets",
+      "would have got"
+     ],
+     "answer": 1,
+     "explain": "The second conditional result takes would + base verb.",
+     "explain_ar": "جواب الشرط التاني: would + الفعل الأساسي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k04-q1",
+     "rule_id": "cum-k04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: If they had left earlier, they ............ the train.",
+     "options": [
+      "would catch",
+      "would have caught",
+      "will catch",
+      "caught"
+     ],
+     "answer": 1,
+     "explain": "The third conditional result takes would have + past participle.",
+     "explain_ar": "جواب الشرط التالت: would have + التصريف التالت.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k04-q2",
+     "rule_id": "cum-k04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Which sentence is a third conditional?",
+     "options": [
+      "If I knew, I would call.",
+      "If I know, I will call.",
+      "If I had known, I would have called.",
+      "If I know, I call."
+     ],
+     "answer": 2,
+     "explain": "Past perfect with would have marks an unreal past.",
+     "explain_ar": "had known مع would have بتوري ماضي متخيل، وده الشرط التالت.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k05-q1",
+     "rule_id": "cum-k05",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct mixed conditional: If I had studied medicine, I ............ a doctor now.",
+     "options": [
+      "will be",
+      "would have been",
+      "would be",
+      "am"
+     ],
+     "answer": 2,
+     "explain": "A past cause with a present result takes would + base verb.",
+     "explain_ar": "سبب في الماضي ونتيجة في الحاضر: would + الفعل الأساسي مع now.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k05-q2",
+     "rule_id": "cum-k05",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Which sentence is a mixed conditional?",
+     "options": [
+      "If she takes the job, she will be in Cairo.",
+      "If she had taken the job, she would have been in Cairo then.",
+      "If she took the job, she would be in Cairo.",
+      "If she had taken the job, she would be in Cairo now."
+     ],
+     "answer": 3,
+     "explain": "Past perfect with would + base verb and now marks mixed time.",
+     "explain_ar": "الماضي التام مع would + فعل أساسي وnow بتوري خلط الأزمنة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k06-q1",
+     "rule_id": "cum-k06",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: You won't pass ............ you study.",
+     "options": [
+      "provided",
+      "if",
+      "in case",
+      "unless"
+     ],
+     "answer": 3,
+     "explain": "Unless means if not.",
+     "explain_ar": "unless معناها if not، فمعناها «لو مذاكرتش مش هتنجح».",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-k06-q2",
+     "rule_id": "cum-k06",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: Take an umbrella ............ it rains.",
+     "options": [
+      "in case",
+      "unless",
+      "provided that",
+      "if not"
+     ],
+     "answer": 0,
+     "explain": "In case means as a precaution.",
+     "explain_ar": "in case معناها «احتياطًا» لو حصل حاجة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m01-q1",
+     "rule_id": "cum-m01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: When she was five, she ............ swim.",
+     "options": [
+      "could",
+      "can",
+      "will can",
+      "is able"
+     ],
+     "answer": 0,
+     "explain": "Could marks general past ability.",
+     "explain_ar": "could بتوري القدرة العامة في الماضي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m01-q2",
+     "rule_id": "cum-m01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: After months of practice, he ............ pass the test.",
+     "options": [
+      "could",
+      "was able to",
+      "can",
+      "is able to"
+     ],
+     "answer": 1,
+     "explain": "A single past achievement takes was able to.",
+     "explain_ar": "الإنجاز الواحد في الماضي بياخد was able to مش could.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m02-q1",
+     "rule_id": "cum-m02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: Students ............ wear a uniform at this school; it is a rule.",
+     "options": [
+      "needn't",
+      "have to",
+      "mustn't",
+      "might"
+     ],
+     "answer": 1,
+     "explain": "An external rule takes have to.",
+     "explain_ar": "القاعدة الخارجية بتاخد have to.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m02-q2",
+     "rule_id": "cum-m02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: You ............ bring a pen; I have two.",
+     "options": [
+      "mustn't",
+      "have to",
+      "needn't",
+      "should"
+     ],
+     "answer": 2,
+     "explain": "No obligation is expressed with needn't.",
+     "explain_ar": "عدم الضرورة بيتعبر عنه بـ needn't، مش mustn't اللي معناها ممنوع.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m03-q1",
+     "rule_id": "cum-m03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: You ............ smoke here; it is forbidden.",
+     "options": [
+      "needn't",
+      "don't have to",
+      "mustn't",
+      "shouldn't have"
+     ],
+     "answer": 2,
+     "explain": "Mustn't expresses prohibition.",
+     "explain_ar": "mustn't بتحريم، أما don't have to فمعناها مش ضروري.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m03-q2",
+     "rule_id": "cum-m03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Which sentence means it is not necessary?",
+     "options": [
+      "You mustn't come.",
+      "You shouldn't come.",
+      "You can't come.",
+      "You don't have to come."
+     ],
+     "answer": 3,
+     "explain": "Don't have to removes obligation without forbidding.",
+     "explain_ar": "don't have to معناها مش ضروري، مش ممنوع زي mustn't.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m04-q1",
+     "rule_id": "cum-m04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: He has been travelling all day; he ............ be tired.",
+     "options": [
+      "mustn't",
+      "can't",
+      "needn't",
+      "must"
+     ],
+     "answer": 3,
+     "explain": "Must be expresses a certain deduction.",
+     "explain_ar": "must be بتوري استنتاج مؤكد إنه تعبان.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m04-q2",
+     "rule_id": "cum-m04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She can't be at home; her car is here, so she ............ be out.",
+     "options": [
+      "must",
+      "can't",
+      "needn't",
+      "shouldn't"
+     ],
+     "answer": 0,
+     "explain": "Must be marks a confident conclusion from evidence.",
+     "explain_ar": "الدليل بيوصلنا لاستنتاج مؤكد، فبنستخدم must be.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m05-q1",
+     "rule_id": "cum-m05",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: You ............ see a doctor about that cough.",
+     "options": [
+      "should",
+      "must to",
+      "ought",
+      "had better to"
+     ],
+     "answer": 0,
+     "explain": "Should gives advice and takes the base verb.",
+     "explain_ar": "should للنصيحة وبعدها الفعل الأساسي من غير to.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m05-q2",
+     "rule_id": "cum-m05",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: You ............ hurry, or you will miss the train.",
+     "options": [
+      "had better to",
+      "had better",
+      "should to",
+      "ought"
+     ],
+     "answer": 1,
+     "explain": "Had better warns of a bad consequence and takes the base verb.",
+     "explain_ar": "had better بتحذّر من نتيجة وحشة وبعدها الفعل الأساسي من غير to.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m06-q1",
+     "rule_id": "cum-m06",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: I ............ studied harder; I failed.",
+     "options": [
+      "should",
+      "should have",
+      "must have",
+      "can have"
+     ],
+     "answer": 1,
+     "explain": "Should have expresses regret about the past.",
+     "explain_ar": "should have بتوري ندم على حاجة في الماضي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-m06-q2",
+     "rule_id": "cum-m06",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She isn't answering; she ............ left her phone at home.",
+     "options": [
+      "must",
+      "should have",
+      "must have",
+      "needn't"
+     ],
+     "answer": 2,
+     "explain": "Must have marks a certain deduction about the past.",
+     "explain_ar": "must have بتوري استنتاج مؤكد عن الماضي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-r01-q1",
+     "rule_id": "cum-r01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Report: «I am tired,» he said.",
+     "options": [
+      "He said he was tired.",
+      "He said he is tired yesterday.",
+      "He said I am tired.",
+      "He told he was tired."
+     ],
+     "answer": 0,
+     "explain": "Present becomes past and the pronoun changes.",
+     "explain_ar": "المضارع بيرجع ماضي والضمير بيتغير: he was tired.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-r01-q2",
+     "rule_id": "cum-r01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Report: «We will come tomorrow,» they said.",
+     "options": [
+      "They said they will come tomorrow.",
+      "They said they would come the next day.",
+      "They said we would come tomorrow.",
+      "They told they would come."
+     ],
+     "answer": 1,
+     "explain": "Will becomes would and tomorrow becomes the next day.",
+     "explain_ar": "will تبقى would، وtomorrow تبقى the next day.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-r02-q1",
+     "rule_id": "cum-r02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Report: «Are you ready?» she asked me.",
+     "options": [
+      "She asked me was I ready.",
+      "She asked me if I was ready.",
+      "She asked me if am I ready.",
+      "She asked that I am ready."
+     ],
+     "answer": 1,
+     "explain": "Asked + if with statement order and backshift.",
+     "explain_ar": "asked + if وبترتيب الجملة العادية مع رجوع الزمن.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-r02-q2",
+     "rule_id": "cum-r02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Report: «Why did you leave?» he asked.",
+     "options": [
+      "He asked why did I leave.",
+      "He asked why I leave.",
+      "He asked why I had left.",
+      "He asked if why I had left."
+     ],
+     "answer": 2,
+     "explain": "The question word stays and did + past becomes past perfect.",
+     "explain_ar": "أداة الاستفهام بتفضل، وdid + ماضي بيرجع ماضي تام.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-r03-q1",
+     "rule_id": "cum-r03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Report: «Sit down,» the teacher told us.",
+     "options": [
+      "The teacher said us to sit down.",
+      "The teacher told us sit down.",
+      "The teacher told us to sit down.",
+      "The teacher asked us sit down."
+     ],
+     "answer": 2,
+     "explain": "Commands take told + person + to + verb.",
+     "explain_ar": "الأمر: told + الشخص + to + الفعل.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-r03-q2",
+     "rule_id": "cum-r03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Report: «Please wait,» he said to me.",
+     "options": [
+      "He told me wait.",
+      "He asked that I wait please.",
+      "He said me to wait.",
+      "He asked me to wait."
+     ],
+     "answer": 3,
+     "explain": "Requests take asked + person + to + verb.",
+     "explain_ar": "الطلب: asked + الشخص + to + الفعل.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-r04-q1",
+     "rule_id": "cum-r04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She suggested ............ the meeting.",
+     "options": [
+      "postponed",
+      "to postpone",
+      "postpone",
+      "postponing"
+     ],
+     "answer": 3,
+     "explain": "Suggest takes a gerund.",
+     "explain_ar": "suggest بعدها مصدر بـ ing، فبنقول suggested postponing.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-r04-q2",
+     "rule_id": "cum-r04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: He advised me ............ the offer.",
+     "options": [
+      "to accept",
+      "accepting",
+      "accept",
+      "accepted"
+     ],
+     "answer": 0,
+     "explain": "Advise takes object + to + verb.",
+     "explain_ar": "advise بعدها مفعول + to + الفعل.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-rc01-q1",
+     "rule_id": "cum-rc01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct pronoun: The man ............ helped me was a teacher.",
+     "options": [
+      "who",
+      "which",
+      "whose",
+      "where"
+     ],
+     "answer": 0,
+     "explain": "Who refers to people as the subject of the clause.",
+     "explain_ar": "who للأشخاص لما يكونوا فاعل الجملة الوصلية.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-rc01-q2",
+     "rule_id": "cum-rc01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct pronoun: The house ............ roof is red is mine.",
+     "options": [
+      "who",
+      "whose",
+      "which",
+      "where"
+     ],
+     "answer": 1,
+     "explain": "Whose shows possession.",
+     "explain_ar": "whose للملكية: السقف بتاع البيت.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-rc02-q1",
+     "rule_id": "cum-rc02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct sentence.",
+     "options": [
+      "My brother who lives in Aswan, is a doctor.",
+      "My brother, who lives in Aswan, is a doctor.",
+      "My brother, that lives in Aswan, is a doctor.",
+      "My brother which lives in Aswan is a doctor."
+     ],
+     "answer": 1,
+     "explain": "A non-defining clause sits between commas and never uses that.",
+     "explain_ar": "الجملة غير المحدِّدة بين فاصلتين ومبتستخدمش that.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-rc02-q2",
+     "rule_id": "cum-rc02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Non-defining relative clauses ............",
+     "options": [
+      "identify which person",
+      "use that",
+      "add extra information",
+      "take no commas"
+     ],
+     "answer": 2,
+     "explain": "They add information and are separated by commas.",
+     "explain_ar": "الجملة غير المحدِّدة بتضيف معلومة زيادة وبتتحط بين فاصلتين.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-rc03-q1",
+     "rule_id": "cum-rc03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct sentence where the pronoun can be left out.",
+     "options": [
+      "The girl is here is my sister.",
+      "The man called me is my uncle.",
+      "The book I read was useful.",
+      "The place is famous is Cairo."
+     ],
+     "answer": 2,
+     "explain": "The pronoun can be dropped when it is the object of the clause.",
+     "explain_ar": "ضمير الوصل بيتشال لو هو مفعول، وده اللي في الجملة الأولى.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-rc03-q2",
+     "rule_id": "cum-rc03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "The relative pronoun cannot be left out when it is ............",
+     "options": [
+      "the object of the clause",
+      "before a noun",
+      "after a comma",
+      "the subject of the clause"
+     ],
+     "answer": 3,
+     "explain": "A subject pronoun must stay: the man who called.",
+     "explain_ar": "ضمير الوصل مبيتشالش لو هو فاعل الجملة الوصلية.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-pr01-q1",
+     "rule_id": "cum-pr01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct preposition: The course starts ............ September.",
+     "options": [
+      "by",
+      "on",
+      "at",
+      "in"
+     ],
+     "answer": 3,
+     "explain": "In is used with months.",
+     "explain_ar": "بنستخدم in مع الشهور.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-pr01-q2",
+     "rule_id": "cum-pr01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct preposition: We met ............ Friday morning.",
+     "options": [
+      "on",
+      "in",
+      "at",
+      "during"
+     ],
+     "answer": 0,
+     "explain": "On is used with days and parts of days in this pattern.",
+     "explain_ar": "مع الأيام بنستخدم on: on Friday morning.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-pr02-q1",
+     "rule_id": "cum-pr02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct preposition: She went ............ the room and sat down.",
+     "options": [
+      "into",
+      "in",
+      "at",
+      "on"
+     ],
+     "answer": 0,
+     "explain": "Into shows movement towards the inside.",
+     "explain_ar": "into بتوري حركة للداخل، أما in فبتوري المكان.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-pr02-q2",
+     "rule_id": "cum-pr02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct preposition: The book is ............ the table.",
+     "options": [
+      "in",
+      "on",
+      "into",
+      "through"
+     ],
+     "answer": 1,
+     "explain": "On shows position on a surface.",
+     "explain_ar": "on بتوري إن الحاجة على سطح، وده المطلوب.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-pr03-q1",
+     "rule_id": "cum-pr03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct preposition: It depends ............ the weather.",
+     "options": [
+      "of",
+      "on",
+      "for",
+      "at"
+     ],
+     "answer": 1,
+     "explain": "Depend takes the preposition on.",
+     "explain_ar": "depend بتاخد on بشكل ثابت.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-pr03-q2",
+     "rule_id": "cum-pr03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct preposition: She is good ............ maths.",
+     "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+     ],
+     "answer": 2,
+     "explain": "Good at is the fixed collocation for skills.",
+     "explain_ar": "التعبير الثابت هو good at مع المهارات.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-qn01-q1",
+     "rule_id": "cum-qn01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: I have ............ questions about the lesson.",
+     "options": [
+      "some",
+      "any",
+      "much",
+      "a little"
+     ],
+     "answer": 0,
+     "explain": "Some is used in positive sentences with plural nouns.",
+     "explain_ar": "some في المثبت مع الجمع المعدود.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-qn01-q2",
+     "rule_id": "cum-qn01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: There isn't ............ milk in the fridge.",
+     "options": [
+      "some",
+      "any",
+      "many",
+      "few"
+     ],
+     "answer": 1,
+     "explain": "Any is used in negatives.",
+     "explain_ar": "any بتستخدم في المنفي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-qn02-q1",
+     "rule_id": "cum-qn02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: How ............ money do you need?",
+     "options": [
+      "many",
+      "much",
+      "few",
+      "a few"
+     ],
+     "answer": 1,
+     "explain": "Money is uncountable, so much is used.",
+     "explain_ar": "money غير معدود فبنستخدم much.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-qn02-q2",
+     "rule_id": "cum-qn02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: There are ............ books on the shelf.",
+     "options": [
+      "much",
+      "a little",
+      "a lot of",
+      "a great deal of"
+     ],
+     "answer": 2,
+     "explain": "A lot of works with plural countable nouns.",
+     "explain_ar": "a lot of بتستخدم مع الجمع المعدود.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-qn03-q1",
+     "rule_id": "cum-qn03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: I have ............ time, so I can help you.",
+     "options": [
+      "few",
+      "a few",
+      "a little",
+      "many"
+     ],
+     "answer": 2,
+     "explain": "A little is used with uncountable nouns and has a positive sense.",
+     "explain_ar": "a little مع غير المعدود وبمعنى إيجابي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-qn03-q2",
+     "rule_id": "cum-qn03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: ............ people came, so the hall was almost empty.",
+     "options": [
+      "A few",
+      "A little",
+      "Little",
+      "Few"
+     ],
+     "answer": 3,
+     "explain": "Few with a plural noun gives a negative sense of almost none.",
+     "explain_ar": "few مع الجمع بتوري إن العدد قليل جدًّا (سلبي).",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-qn04-q1",
+     "rule_id": "cum-qn04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: ............ of the two answers is correct.",
+     "options": [
+      "All",
+      "None",
+      "Both",
+      "Neither"
+     ],
+     "answer": 3,
+     "explain": "Neither refers to none of two.",
+     "explain_ar": "neither بتستخدم مع اتنين بمعنى «ولا واحد».",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-qn04-q2",
+     "rule_id": "cum-qn04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: ............ students passed, but two failed.",
+     "options": [
+      "All",
+      "None",
+      "Neither",
+      "Either"
+     ],
+     "answer": 0,
+     "explain": "All refers to the whole group of more than two.",
+     "explain_ar": "all بتشير للمجموعة كلها لما يكونوا أكتر من اتنين.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-av01-q1",
+     "rule_id": "cum-av01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She speaks English ............",
+     "options": [
+      "fluently",
+      "fluent",
+      "fluentness",
+      "more fluent"
+     ],
+     "answer": 0,
+     "explain": "Adverbs of manner are formed with -ly and describe the verb.",
+     "explain_ar": "ظرف الحال بيتكون بـ ly وبيوصف الفعل: fluently.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-av01-q2",
+     "rule_id": "cum-av01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: He works ............",
+     "options": [
+      "hardly",
+      "hard",
+      "hardly ever",
+      "hardness"
+     ],
+     "answer": 1,
+     "explain": "Hard is the adverb; hardly means almost not.",
+     "explain_ar": "hard نفسها ظرف، أما hardly فمعناها «تقريبًا مش».",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-av02-q1",
+     "rule_id": "cum-av02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct position: She ............ late.",
+     "options": [
+      "always is",
+      "is always",
+      "always be",
+      "be always"
+     ],
+     "answer": 1,
+     "explain": "The adverb comes after the verb be.",
+     "explain_ar": "ظرف التكرار بييجي بعد فعل be: she is always late.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-av02-q2",
+     "rule_id": "cum-av02",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct sentence.",
+     "options": [
+      "They visit often their grandmother.",
+      "They visit their grandmother often not.",
+      "They often visit their grandmother.",
+      "Often they visits their grandmother."
+     ],
+     "answer": 2,
+     "explain": "The adverb goes before the main verb.",
+     "explain_ar": "الظرف بييجي قبل الفعل الأساسي: often visit.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-av03-q1",
+     "rule_id": "cum-av03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: The bag is ............ heavy to carry.",
+     "options": [
+      "very much",
+      "enough",
+      "too",
+      "so much"
+     ],
+     "answer": 2,
+     "explain": "Too means more than necessary.",
+     "explain_ar": "too معناها أكتر من اللازم، وهي اللي تناسب هنا.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-av03-q2",
+     "rule_id": "cum-av03",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct word: He is old ............ to drive.",
+     "options": [
+      "too",
+      "much",
+      "very",
+      "enough"
+     ],
+     "answer": 3,
+     "explain": "Enough comes after the adjective.",
+     "explain_ar": "enough بتيجي بعد الصفة: old enough.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-av04-q1",
+     "rule_id": "cum-av04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She drives ............ than her brother.",
+     "options": [
+      "careful",
+      "carefullier",
+      "most carefully",
+      "more carefully"
+     ],
+     "answer": 3,
+     "explain": "Adverbs take more for the comparative.",
+     "explain_ar": "الظروف بتاخد more في المقارنة: more carefully.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-av04-q2",
+     "rule_id": "cum-av04",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: Of all the students, he works ............",
+     "options": [
+      "the most carefully",
+      "more carefully",
+      "most careful",
+      "carefully most"
+     ],
+     "answer": 0,
+     "explain": "The superlative of an adverb is the most + adverb.",
+     "explain_ar": "تفضيل الظرف: the most + الظرف.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-gi01-q1",
+     "rule_id": "cum-gi01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: He stopped ............ because he was tired.",
+     "options": [
+      "to work",
+      "working",
+      "work",
+      "worked"
+     ],
+     "answer": 1,
+     "explain": "Stop + gerund means end the activity.",
+     "explain_ar": "stop + ing معناها وقف النشاط نفسه.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "cum-gi01-q2",
+     "rule_id": "cum-gi01",
+     "rule_set": "cumulative",
+     "type": "grammar",
+     "q": "Choose the correct form: She stopped ............ a drink.",
+     "options": [
+      "having",
+      "have",
+      "to have",
+      "had"
+     ],
+     "answer": 2,
+     "explain": "Stop + infinitive means pause in order to do something.",
+     "explain_ar": "stop + to معناها وقف عشان يعمل حاجة تانية.",
+     "src": "ours",
+     "origin": "practice"
+    }
+   ],
+   "skills": [
+    {
+     "id": "sk-w-email",
+     "skill": "writing",
+     "title": "Formal and informal email",
+     "title_ar": "الإيميل الرسمي وغير الرسمي",
+     "body": "A formal email has a fixed frame: Dear Sir/Madam, the purpose in the first line, impersonal body paragraphs, Yours faithfully. An informal email to a friend uses a greeting, contractions and a friendly closing.",
+     "body_ar": "الإيميل الرسمي ليه إطار ثابت: Dear Sir/Madam، والغرض في أول سطر، وجسم غير شخصي، وYours faithfully. أما الإيميل غير الرسمي لصديق ففيه تحية واختصارات وخاتمة ودودة.",
+     "structure": [
+      "Greeting: Dear Sir/Madam (formal) or Hi + name (informal)",
+      "Line 1: state the purpose (I am writing to ask about ...)",
+      "Body: one idea per short paragraph, formal linkers",
+      "Close: Yours faithfully / Best wishes + name"
+     ],
+     "phrases": [
+      "I am writing to enquire about ...",
+      "I would be grateful if you could ...",
+      "Thank you for your prompt reply.",
+      "Please let me know if you need further details."
+     ],
+     "mistakes": [
+      "Mixing Dear Sir/Madam with Yours sincerely, or Dear Mr Ali with Yours faithfully.",
+      "Using contractions (I'm, don't) and slang in a formal email."
+     ],
+     "model_answer": "Dear Sir/Madam,\nI am writing to ask about the vocational training course advertised on your website. I would be grateful if you could send me the timetable and the entry requirements. I would also like to know whether the course is open to second-year students.\nThank you for your help.\nYours faithfully,\nSief El-Sayed",
+     "source": "كتاب التلاميذ - الجزء الأول - دروس الكتابة (Writing)؛ وكتاب التقييم - الترم الأول",
+     "tags": [
+      "email",
+      "formal",
+      "informal"
+     ]
+    },
+    {
+     "id": "sk-w-opinion",
+     "skill": "writing",
+     "title": "Opinion article",
+     "title_ar": "مقال الرأي",
+     "body": "An opinion article of 150-180 words carries a short headline, a clear opinion in the opening, two reasons with examples or evidence, one concession, and a strong closing that repeats the position.",
+     "body_ar": "مقال الرأي من 150 لـ180 كلمة فيه عنوان قصير، ورأي واضح في البداية، وسببين بأمثلة أو أدلة، وتنازل واحد، وخاتمة قوية بتعيد الموقف.",
+     "structure": [
+      "Headline: signals the position briefly",
+      "Paragraph 1: the opinion stated plainly",
+      "Paragraph 2: reason one + example",
+      "Paragraph 3: reason two + concession and answer",
+      "Closing: the position restated in one sentence"
+     ],
+     "phrases": [
+      "In my view, ...",
+      "The main reason is that ...",
+      "Although some argue that ..., the evidence suggests ...",
+      "For these reasons, I believe ..."
+     ],
+     "mistakes": [
+      "Writing a headline that gives no position.",
+      "Listing reasons without any example."
+     ],
+     "model_answer": "Why Brand Names Do Not Buy Quality\nIn my view, teenagers pay for brand names far more than for quality. The main reason is that a logo sells a feeling of belonging, not a better product. For example, two identical T-shirts can differ in price only because of the label. Although some argue that brands guarantee quality, the evidence suggests that cheaper alternatives often last just as long. For these reasons, I believe buyers should judge the product, not the label.",
+     "source": "كتاب التلاميذ - الجزء الأول - دروس الكتابة (Writing)؛ وكتاب التقييم - الترم الأول",
+     "tags": [
+      "opinion",
+      "article"
+     ]
+    },
+    {
+     "id": "sk-w-report",
+     "skill": "writing",
+     "title": "Formal report",
+     "title_ar": "التقرير الرسمي",
+     "body": "A formal report of 150-180 words names the problem, gives two main causes, two realistic recommendations and a clear conclusion, in an impersonal tone with at least one fronting.",
+     "body_ar": "التقرير الرسمي من 150 لـ180 كلمة بيحدد المشكلة، وبيدي سببين رئيسيين وتوصيتين واقعيتين وخاتمة واضحة، بأسلوب غير شخصي وفيه تقديم (fronting) واحد على الأقل.",
+     "structure": [
+      "Heading and subject line",
+      "Introduction: the problem and where it was observed",
+      "Findings: cause one, cause two",
+      "Recommendations: two realistic actions",
+      "Conclusion: expected result"
+     ],
+     "phrases": [
+      "This report examines ...",
+      "The main causes are ...",
+      "It is recommended that ...",
+      "As a result of ..., the school ..."
+     ],
+     "mistakes": [
+      "Writing «I think» and personal stories in a report.",
+      "Giving recommendations that are impossible or too expensive."
+     ],
+     "model_answer": "Food Waste in Our School\nThis report examines food waste in the school canteen. The main causes are large portion sizes and the absence of a sharing table. As a result of uneaten meals, the school throws away food daily. It is recommended that portions be reduced and that a sharing table be placed near the exit. If both measures are applied, waste should fall within one term.",
+     "source": "كتاب التلاميذ - الجزء الأول - دروس الكتابة (Writing)؛ وكتاب التقييم - الترم الأول",
+     "tags": [
+      "report",
+      "formal"
+     ]
+    },
+    {
+     "id": "sk-w-review",
+     "skill": "writing",
+     "title": "Review",
+     "title_ar": "المراجعة",
+     "body": "A review names the app or product, gives an overall impression, two benefits with examples, two drawbacks including design effects, then a recommendation and who it suits.",
+     "body_ar": "المراجعة بتسمّي التطبيق أو المنتج، وبتدي انطباعًا عامًّا، وميزتين بأمثلة، وعيبين ومنهم أثر التصميم، وبعدين توصية وبتقول مين يناسبه.",
+     "structure": [
+      "Opening: name it and give the overall impression",
+      "Benefits: two, each with an example",
+      "Drawbacks: two, including a design effect",
+      "Closing: recommendation and who it suits"
+     ],
+     "phrases": [
+      "Overall, ...",
+      "One clear benefit is ...",
+      "The main drawback is ...",
+      "I would recommend it to ..."
+     ],
+     "mistakes": [
+      "Listing only benefits, which makes the review unbalanced.",
+      "Forgetting to say who the app suits."
+     ],
+     "model_answer": "Review: FocusFlow\nOverall, FocusFlow is a simple study app that helps students plan revision. One clear benefit is its timer, which blocks notifications for 25 minutes. Another is the weekly report that shows lost time. The main drawback is that the free version shows adverts, and the design pushes users towards the paid plan. I would recommend it to students who lose track of time, not to those who need a full planner.",
+     "source": "كتاب التلاميذ - الجزء الأول - دروس الكتابة (Writing)؛ وكتاب التقييم - الترم الأول",
+     "tags": [
+      "review"
+     ]
+    },
+    {
+     "id": "sk-w-description",
+     "skill": "writing",
+     "title": "Descriptive and analytical paragraph about a place",
+     "title_ar": "الفقرة الوصفية والتحليلية عن مكان",
+     "body": "The term-1 task asks for an Egyptian historical site: where it is, its historical importance, the memory it keeps and why it still matters, with at least three prepositional phrases of place and time.",
+     "body_ar": "مهمة الترم الأول بتطلب موقعًا مصريًّا تاريخيًّا: مكانه، وأهميته التاريخية، والذاكرة اللي بيحفظها، وليه لسه مهم، مع ثلاث عبارات جر على الأقل للمكان والزمان.",
+     "structure": [
+      "Sentence 1: name the site and locate it",
+      "Sentence 2-3: what happened there and when",
+      "Sentence 4: the memory it keeps",
+      "Sentence 5: why it still matters today"
+     ],
+     "phrases": [
+      "... stands at the foot of ...",
+      "In the third century BC, ...",
+      "It preserves the memory of ...",
+      "It still matters today because ..."
+     ],
+     "mistakes": [
+      "Describing without analysing, so the paragraph never explains significance.",
+      "Using only one prepositional phrase."
+     ],
+     "model_answer": "The Temple of Philae stands on an island at the foot of the Nile cataracts near Aswan. In the third century BC, priests built it as a centre of worship, and during the Roman period it was enlarged. It preserves the memory of a faith that survived for centuries. It still matters today because it shows how a monument can be rescued and moved rather than lost under water.",
+     "source": "كتاب التلاميذ - الجزء الأول - دروس الكتابة (Writing)؛ وكتاب التقييم - الترم الأول",
+     "tags": [
+      "description",
+      "place",
+      "analysis"
+     ]
+    },
+    {
+     "id": "sk-w-biography",
+     "skill": "writing",
+     "title": "Biography and profile",
+     "title_ar": "السيرة الذاتية للشخصيات",
+     "body": "A short biography moves in time order: who the person is, what they did, the difficulties they faced, their main achievement and why it matters. Past simple carries the events; present perfect links the achievement to now.",
+     "body_ar": "السيرة المختصرة بتسير بترتيب زمني: مين الشخص، وعمل إيه، والصعوبات اللي واجهها، وأهم إنجاز، وليه مهم. الماضي البسيط بيحمل الأحداث، والمضارع التام بيربط الإنجاز بالحاضر.",
+     "structure": [
+      "Sentence 1: name, dates and field",
+      "Sentence 2-3: key events in time order",
+      "Sentence 4: the main achievement",
+      "Sentence 5: present relevance"
+     ],
+     "phrases": [
+      "... was born in ...",
+      "In 1952, he ...",
+      "His greatest achievement was ...",
+      "His work still influences ..."
+     ],
+     "mistakes": [
+      "Mixing tenses randomly inside the biography.",
+      "Listing dates without saying what they mean."
+     ],
+     "model_answer": "Sameera Moussa was born in 1917 and became the first Egyptian woman to lecture in nuclear science. She studied radioactivity and campaigned for the peaceful use of atomic energy. Her greatest achievement was organising a conference on atomic energy for peace. Her work still influences how scientists speak about the responsibility that comes with knowledge.",
+     "source": "كتاب التلاميذ - الجزء الأول - دروس الكتابة (Writing)؛ وكتاب التقييم - الترم الأول",
+     "tags": [
+      "biography",
+      "profile"
+     ]
+    },
+    {
+     "id": "sk-e-analytical",
+     "skill": "essay",
+     "title": "Analytical essay",
+     "title_ar": "المقال التحليلي",
+     "body": "The analytical essay of 150-180 words takes a choice or a question, explains why, and judges. It states which option should be chosen and who is responsible, then supports the judgement with reasons and evidence from the units.",
+     "body_ar": "المقال التحليلي من 150 لـ180 كلمة بياخد اختيار أو سؤال، وبيشرح ليه، وبيحكم. بيقول أنهي خيار يتختار ومين المسؤول، وبعدين بيدعم الحكم بأسباب وأدلة من الوحدات.",
+     "structure": [
+      "Introduction: the choice and the judgement in one sentence",
+      "Body 1: reason one with evidence from a unit",
+      "Body 2: reason two, or the responsibility argument",
+      "Conclusion: the judgement restated, no new argument"
+     ],
+     "phrases": [
+      "This essay argues that ...",
+      "The evidence from Unit 4 suggests ...",
+      "A second reason is ...",
+      "On balance, ..."
+     ],
+     "mistakes": [
+      "Describing the options without ever judging.",
+      "Adding a new idea in the conclusion."
+     ],
+     "model_answer": "The school should fund the recycling scheme rather than a second vending machine. First, the Unit 4 report shows that most waste in schools is packaging that can be recycled. Second, a recycling scheme involves students in a daily habit, while a vending machine only adds waste. Although a machine would raise money, the cost of disposing of the extra packaging is higher. On balance, the scheme is the better use of the budget, and the school council should run it.",
+     "source": "كتاب التلاميذ - الجزء الأول - دروس المقال (Essay)",
+     "tags": [
+      "essay",
+      "analytical"
+     ]
+    },
+    {
+     "id": "sk-e-discursive",
+     "skill": "essay",
+     "title": "Discursive essay",
+     "title_ar": "المقال الجدلي المتوازن",
+     "body": "A discursive essay presents more than one view, weighs the views against each other, and reaches a balanced conclusion that still states a position. Evidence usually comes from two named sources or two units.",
+     "body_ar": "المقال الجدلي المتوازن بيعرض أكتر من رأي، وبيوازن بينهم، وبيوصل لخاتمة متوازنة بتبقى فيها موقف واضح. والأدلة غالبًا من مصدرين مسمّيين أو وحدتين.",
+     "structure": [
+      "Introduction: the question and the two views",
+      "Body 1: view one with evidence",
+      "Body 2: view two with evidence",
+      "Body 3 or closing: the weighing",
+      "Conclusion: the balanced position"
+     ],
+     "phrases": [
+      "On the one hand, ...",
+      "On the other hand, ...",
+      "While this view has merit, ...",
+      "Taking both views into account, ..."
+     ],
+     "mistakes": [
+      "Presenting one view and ignoring the other.",
+      "Ending without any position at all."
+     ],
+     "model_answer": "Social media has changed how Egyptian discoveries reach the public. On the one hand, a single post can take a find to millions before a museum opens its doors, as coverage of recent excavations shows. On the other hand, the same speed spreads unverified claims, and a viral story can bury the careful report. While the second risk is real, the first has widened access to history. Taking both views into account, the balance favours the platforms, provided that museums verify what they share.",
+     "source": "كتاب التلاميذ - الجزء الأول - دروس المقال (Essay)",
+     "tags": [
+      "essay",
+      "discursive"
+     ]
+    },
+    {
+     "id": "sk-c-ch1",
+     "skill": "criticism",
+     "title": "Chapter 1: characters, event, themes",
+     "title_ar": "الفصل الأول: الشخصيات والحدث والثيمات",
+     "body": "Chapter 1 introduces Malone, a young journalist who wants a dangerous assignment, and Gladys, whose idea of courage pushes him to seek danger. He writes to Professor Challenger pretending to understand his work, and Part 1 closes with Mrs Challenger's warning and Challenger's first appearance.",
+     "body_ar": "الفصل الأول بيقدم مالون، صحفي شاب عايز مهمة خطرة، وجلاديس اللي فكرتها عن الشجاعة بتدفعه للمخاطرة. بيكتب لتشالنجر مدّعيًا إنه بيفهم شغله، والجزء الأول بيقفل بتحذير السيدة تشالنجر وظهور تشالنجر.",
+     "structure": [
+      "Character: Malone, motive and change",
+      "Character: Gladys and her definition of courage",
+      "Event: the letter and the deception",
+      "Theme: courage as a test",
+      "Key quote: choose a line that shows Malone's motive"
+     ],
+     "phrases": [
+      "Malone is driven by ...",
+      "This shows that courage, for Gladys, means ...",
+      "The chapter establishes ...",
+      "The warning creates suspense because ..."
+     ],
+     "mistakes": [
+      "Retelling the chapter instead of analysing it.",
+      "Quoting a whole paragraph with no explanation."
+     ],
+     "model_answer": "In Chapter 1 Malone is presented as a journalist who wants a challenge rather than a quiet job. His motive is not curiosity about science but the wish to prove himself to Gladys, whose idea of courage means facing danger. This matters because the novel then tests that definition against real risk on the plateau. The chapter also uses Mrs Challenger's warning and Challenger's sudden appearance to build suspense before the expedition begins.",
+     "source": "رواية The Lost World - كتاب التلاميذ الجزء الأول (Story)",
+     "tags": [
+      "novel",
+      "chapter1",
+      "characters",
+      "theme"
+     ]
+    },
+    {
+     "id": "sk-c-ch2",
+     "skill": "criticism",
+     "title": "Chapter 2: Challenger's evidence",
+     "title_ar": "الفصل الثاني: أدلة تشالنجر",
+     "body": "Challenger presents three pieces of evidence: a sketchbook, a damaged photograph and a wing fragment. His theory is that prehistoric animals survive on an isolated plateau. After the fight, he invites Malone back to show him the evidence, and Malone moves from scepticism towards belief.",
+     "body_ar": "تشالنجر بيعرض تلات أدلة: كشكول رسم، وصورة تالفة، وجزء من جناح. نظريته إن حيوانات ما قبل التاريخ عايشة على هضبة معزولة. وبعد الخناق بيدعو مالون تاني عشان يوريه الأدلة، ومالون بيتحول من الشك لدرجة من التصديق.",
+     "structure": [
+      "Event: the evidence presented one by one",
+      "Character: Challenger's manner vs his evidence",
+      "Character: Malone's shift from doubt",
+      "Theme: what counts as proof"
+     ],
+     "phrases": [
+      "The evidence includes ...",
+      "His manner is aggressive, yet ...",
+      "Malone begins to doubt his own doubt because ...",
+      "Taken together, the evidence ..."
+     ],
+     "mistakes": [
+      "Judging the claim by Challenger's rudeness instead of by the evidence.",
+      "Forgetting that the evidence works as a set."
+     ],
+     "model_answer": "Chapter 2 separates Challenger's manner from his evidence. He is aggressive and convinced of his own rightness, yet he offers a sketchbook, a damaged photograph and a wing fragment that are hard to dismiss one by one. The chapter's argument is that proof works as a set: any single item can be questioned, but together they carry weight. Malone's move from doubt to partial belief measures how strong that set is.",
+     "source": "رواية The Lost World - كتاب التلاميذ الجزء الأول (Story)",
+     "tags": [
+      "novel",
+      "chapter2",
+      "evidence",
+      "theme"
+     ]
+    },
+    {
+     "id": "sk-c-ch3",
+     "skill": "criticism",
+     "title": "Chapter 3: the expedition forms",
+     "title_ar": "الفصل الثالث: تكوين البعثة",
+     "body": "Summerlee agrees to test the claims in person because he is a sceptic who demands proof, and the expedition brings together Challenger, Summerlee, Lord John Roxton and Malone. Challenger sends a blank sheet of paper and then appears in Manaos himself, keeping control of the arrangements.",
+     "body_ar": "سمرلي بيوافق يختبر الادعاءات بنفسه لأنه متشكك بيطلب دليل، والبعثة بتجمع تشالنجر وسمرلي واللورد جون روكستون ومالون. وتشالنجر بيبعت ورقة فاضية وبعدين يظهر في ماناوس بنفسه، وماسك الترتيبات في إيده.",
+     "structure": [
+      "Characters: the four members and what each contributes",
+      "Contrast: Challenger and Summerlee",
+      "Event: the blank paper and the arrival in Manaos",
+      "Theme: proof tested in person"
+     ],
+     "phrases": [
+      "Summerlee agrees because ...",
+      "The team balances ... against ...",
+      "Challenger keeps control by ...",
+      "The contrast between the two scientists shows ..."
+     ],
+     "mistakes": [
+      "Treating the expedition as a list of names without their roles.",
+      "Missing the contrast between belief and scepticism."
+     ],
+     "model_answer": "Chapter 3 assembles a team that works by contrast. Challenger supplies conviction, Summerlee demands proof, Roxton brings practical judgement and Malone records what happens. Summerlee's agreement to test the claims in person is the turning point, because it moves the argument from words to evidence. Challenger's blank sheet and his own arrival in Manaos show that he keeps control of the arrangements, which keeps the others dependent on him.",
+     "source": "رواية The Lost World - كتاب التلاميذ الجزء الأول (Story)",
+     "tags": [
+      "novel",
+      "chapter3",
+      "characters"
+     ]
+    },
+    {
+     "id": "sk-c-ch4",
+     "skill": "criticism",
+     "title": "Chapter 4: into the unknown",
+     "title_ar": "الفصل الرابع: الدخول للمجهول",
+     "body": "The explorers leave the Esmeralda and continue by canoe and then on foot. They reach the plateau by using a tree on a rock tower as a bridge, and Gomez destroys that bridge, trapping them with no way back. Zambo and Gomez are set against each other as loyalty against betrayal.",
+     "body_ar": "البعثة بتسيب السفينة إسميرالدا وتكمل بالكانو وبعدين على الرجل. وبتوصل للهضبة عن طريق شجرة على برج صخري كجسر، وجوميز بيدمّر الجسر فيتحبسوا من غير طريق رجوع. وزامبو وجوميز متقابلين كتضاد بين الوفاء والخيانة.",
+     "structure": [
+      "Journey: ship, canoe, foot",
+      "Event: the tree bridge onto the plateau",
+      "Turning point: Gomez destroys the bridge",
+      "Theme: loyalty against betrayal"
+     ],
+     "phrases": [
+      "The journey narrows from ... to ...",
+      "The bridge is the only way back because ...",
+      "Gomez's act turns the plateau into a trap",
+      "Zambo's loyalty is shown by ..."
+     ],
+     "mistakes": [
+      "Describing the journey without saying what the bridge means.",
+      "Ignoring the loyalty/betrayal contrast."
+     ],
+     "model_answer": "Chapter 4 turns exploration into entrapment. The journey narrows from a ship to a canoe to walking, and the tree on the rock tower is the single point that connects the explorers to the world they know. When Gomez destroys it, the plateau stops being a destination and becomes a prison. Set against him, Zambo's loyalty shows that the expedition's real safety depends on people, not on equipment.",
+     "source": "رواية The Lost World - كتاب التلاميذ الجزء الأول (Story)",
+     "tags": [
+      "novel",
+      "chapter4",
+      "theme",
+      "setting"
+     ]
+    },
+    {
+     "id": "sk-c-ch5",
+     "skill": "criticism",
+     "title": "Chapter 5: trapped in the lost world",
+     "title_ar": "الفصل الخامس: الحبس في العالم المفقود",
+     "body": "The iguanodons provide strong evidence that Challenger's story is true, the pterodactyl swamp forces a fast escape, and damaged supplies at Fort Challenger point to another danger on the plateau. Summerlee changes from the expedition's sceptic to a believer.",
+     "body_ar": "الإيجوانودون بتبقى دليل قوي على صحة كلام تشالنجر، ومستنقع التيروداكتيل بيجبرهم على هروب سريع، والإمدادات التالفة في حصن تشالنجر بتشير لخطر تاني على الهضبة. وسمرلي بيتحول من متشكك لمؤمن.",
+     "structure": [
+      "Event: the iguanodons seen alive",
+      "Event: escape from the pterodactyl swamp",
+      "Detail: damaged supplies as a new threat",
+      "Character: Summerlee's conversion",
+      "Theme: the cost of proof"
+     ],
+     "phrases": [
+      "The living animals settle the argument because ...",
+      "The swamp shows that the plateau is ...",
+      "Summerlee's change measures ...",
+      "The damaged supplies create ..."
+     ],
+     "mistakes": [
+      "Calling Summerlee's change sudden without showing the evidence that caused it.",
+      "Reading the chapter as pure adventure with no idea behind it."
+     ],
+     "model_answer": "Chapter 5 pays off the argument of the first two chapters. The iguanodons are the evidence no one can dismiss, and Summerlee's conversion is the measure of how strong it is: a sceptic changes because he has seen, not because he was persuaded. At the same time the pterodactyl swamp and the damaged supplies keep the plateau dangerous, so the proof arrives with a cost. The chapter's idea is that knowledge of this world is possible, but never safe.",
+     "source": "رواية The Lost World - كتاب التلاميذ الجزء الأول (Story)",
+     "tags": [
+      "novel",
+      "chapter5",
+      "theme",
+      "characters"
+     ]
+    },
+    {
+     "id": "sk-r-mainidea",
+     "skill": "reading",
+     "title": "Main idea",
+     "title_ar": "الفكرة العامة",
+     "body": "A main-idea question asks what the passage is about as a whole. The right answer covers the whole text; a wrong answer covers one paragraph, one example or one detail.",
+     "body_ar": "سؤال الفكرة العامة بيسأل النص بيتكلم عن إيه ككل. الإجابة الصح بتغطي النص كله، والغلط بيغطي براجراف واحد أو مثال واحد أو تفصيلة.",
+     "structure": [
+      "Read the title and the first and last sentence of each paragraph",
+      "Ask: what do all the paragraphs have in common?",
+      "Reject options that fit only one paragraph",
+      "Choose the option that covers the whole text"
+     ],
+     "phrases": [
+      "The passage is mainly about ...",
+      "The writer's main point is that ...",
+      "Which sentence best summarises the text?"
+     ],
+     "mistakes": [
+      "Choosing a true detail and calling it the main idea.",
+      "Choosing an option that is wider than the text."
+     ],
+     "model_answer": "Passage: «Food waste starts in shops, continues in kitchens and ends in landfill. Schools throw away meals daily, and families cook more than they eat.» Main idea: food waste happens at every stage, not only in one place. A detail answer such as «schools throw away meals» is true but too narrow.",
+     "source": "كتاب التلاميذ والتقييم - مهارات القراءة والفهم",
+     "tags": [
+      "reading",
+      "main idea"
+     ]
+    },
+    {
+     "id": "sk-r-detail",
+     "skill": "reading",
+     "title": "Detail questions",
+     "title_ar": "أسئلة التفاصيل",
+     "body": "A detail question asks for information stated in the text. Locate the sentence, then match the option by meaning, not by repeated words.",
+     "body_ar": "سؤال التفصيل بيسأل عن معلومة مذكورة في النص. لاقي الجملة، وبعدين طابق الاختيار بالمعنى مش بالكلمات المكررة.",
+     "structure": [
+      "Find the key word of the question",
+      "Scan for it and read the whole sentence",
+      "Match the meaning of the option to the sentence",
+      "Reject options that copy the words but change the meaning"
+     ],
+     "phrases": [
+      "According to the passage, ...",
+      "The text states that ...",
+      "Which detail is given about ...?"
+     ],
+     "mistakes": [
+      "Choosing the option that repeats the passage's words.",
+      "Reading half a sentence and stopping."
+     ],
+     "model_answer": "Text: «The survey covered forty students in one school.» Question: how many students took part? Answer: forty. An option saying «students from several schools» repeats the topic but contradicts the detail.",
+     "source": "كتاب التلاميذ والتقييم - مهارات القراءة والفهم",
+     "tags": [
+      "reading",
+      "detail"
+     ]
+    },
+    {
+     "id": "sk-r-inference",
+     "skill": "reading",
+     "title": "Inference",
+     "title_ar": "الاستنتاج",
+     "body": "An inference question asks what follows from the text without being stated. The answer must be supported by a line in the text, not by general knowledge.",
+     "body_ar": "سؤال الاستنتاج بيسأل عن حاجة بتفهم من النص من غير ما تكون مذكورة. والإجابة لازم تكون مدعومة بسطر في النص، مش بمعلومات عامة.",
+     "structure": [
+      "Find the lines the question points at",
+      "Ask what they imply",
+      "Reject options that need outside knowledge",
+      "Check that one line supports your choice"
+     ],
+     "phrases": [
+      "It can be inferred that ...",
+      "The writer suggests that ...",
+      "What does the passage imply about ...?"
+     ],
+     "mistakes": [
+      "Choosing an option that is true in real life but not supported by the text.",
+      "Treating a guess as an inference."
+     ],
+     "model_answer": "Text: «She checked the forecast three times before leaving.» Inference: she was worried about the weather. The inference is allowed because the detail of checking three times supports it.",
+     "source": "كتاب التلاميذ والتقييم - مهارات القراءة والفهم",
+     "tags": [
+      "reading",
+      "inference"
+     ]
+    },
+    {
+     "id": "sk-r-reference",
+     "skill": "reading",
+     "title": "Reference questions",
+     "title_ar": "أسئلة المرجع",
+     "body": "A reference question asks what a pronoun refers to. Go back to the previous sentence and check number and gender before choosing.",
+     "body_ar": "سؤال المرجع بيسأل الضمير بيرجع لإيه. ارجع للجملة اللي قبلها واتأكد من العدد والنوع قبل ما تختار.",
+     "structure": [
+      "Locate the pronoun",
+      "Read the sentence before it",
+      "Check singular or plural",
+      "Check that the noun makes sense in the sentence"
+     ],
+     "phrases": [
+      "The word «it» refers to ...",
+      "«They» in line 4 refers to ...",
+      "What does «this» refer to?"
+     ],
+     "mistakes": [
+      "Choosing the nearest noun when a plural pronoun needs an earlier plural.",
+      "Ignoring number agreement."
+     ],
+     "model_answer": "Text: «The museums opened new halls. They attract many visitors.» «They» refers to the museums, not to the halls, because the following verb and the meaning point to the institutions.",
+     "source": "كتاب التلاميذ والتقييم - مهارات القراءة والفهم",
+     "tags": [
+      "reading",
+      "reference"
+     ]
+    },
+    {
+     "id": "sk-r-tone",
+     "skill": "reading",
+     "title": "Tone and purpose",
+     "title_ar": "النبرة والغرض",
+     "body": "Tone is the writer's attitude: neutral, critical, enthusiastic, ironic. Purpose is what the text is doing: informing, persuading, warning, describing. Verbs and evaluative adjectives carry both.",
+     "body_ar": "النبرة هي موقف الكاتب: محايد، ناقد، متحمس، ساخر. والغرض هو اللي النص بيعمله: إعلام، إقناع، تحذير، وصف. الأفعال والصفات التقييمية بتبين الاتنين.",
+     "structure": [
+      "Look at evaluative adjectives and verbs",
+      "Ask what the writer wants the reader to do",
+      "Separate neutral reporting from judgement",
+      "Match the tone word to the evidence"
+     ],
+     "phrases": [
+      "The tone of the passage is ...",
+      "The writer's purpose is to ...",
+      "The writer's attitude towards X is ..."
+     ],
+     "mistakes": [
+      "Calling a text neutral when it is full of judgement words.",
+      "Confusing tone with topic."
+     ],
+     "model_answer": "Text: «The campaign was a predictable failure, and the same mistakes were repeated for the third year.» The evaluative words «predictable failure» make the tone critical, and the purpose is to criticise rather than to inform neutrally.",
+     "source": "كتاب التلاميذ والتقييم - مهارات القراءة والفهم",
+     "tags": [
+      "reading",
+      "tone",
+      "purpose"
+     ]
+    },
+    {
+     "id": "sk-r-vocab",
+     "skill": "reading",
+     "title": "Vocabulary in context",
+     "title_ar": "المعنى من السياق",
+     "body": "The dictionary meaning of a word may not fit the sentence. Test each option by putting it back into the sentence and checking that the whole sentence still makes sense.",
+     "body_ar": "المعنى القاموسي للكلمة ممكن ميناسبش الجملة. جرّب تحط كل اختيار مكان الكلمة في الجملة وتشوف الجملة كلها لسه منطقية ولا لأ.",
+     "structure": [
+      "Read the sentence around the word",
+      "Look for a definition, contrast or example nearby",
+      "Substitute each option into the sentence",
+      "Choose the option that keeps the meaning of the whole sentence"
+     ],
+     "phrases": [
+      "In this context, the word means ...",
+      "The word «X» is closest in meaning to ...",
+      "What does «X» suggest here?"
+     ],
+     "mistakes": [
+      "Choosing the most common dictionary meaning.",
+      "Ignoring the contrast with the next clause."
+     ],
+     "model_answer": "Text: «The room was hot, and the air was stale.» The contrast with «hot» suggests stale means not fresh, not the dictionary sense of «no longer legally valid».",
+     "source": "كتاب التلاميذ والتقييم - مهارات القراءة والفهم",
+     "tags": [
+      "reading",
+      "vocabulary"
+     ]
+    }
+   ],
+   "skill_questions": [
+    {
+     "id": "sk-w-email-q1",
+     "entry_id": "sk-w-email",
+     "type": "writing",
+     "q": "Which closing matches «Dear Sir/Madam»?",
+     "options": [
+      "See you soon",
+      "Yours sincerely",
+      "Best wishes",
+      "Yours faithfully"
+     ],
+     "answer": 3,
+     "explain": "An unnamed recipient takes Yours faithfully; a named one takes Yours sincerely.",
+     "explain_ar": "لو مش عارف الاسم بنستخدم Yours faithfully، ولو عارف الاسم بنستخدم Yours sincerely.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-w-email-q2",
+     "entry_id": "sk-w-email",
+     "type": "writing",
+     "q": "What should the first line of a formal email do?",
+     "options": [
+      "State the purpose of writing",
+      "Describe the weather",
+      "Ask about the reader's family",
+      "List all questions at once"
+     ],
+     "answer": 0,
+     "explain": "The purpose comes first so the reader knows why they are reading.",
+     "explain_ar": "الغرض لازم يبقى في أول سطر عشان القارئ يعرف سبب الرسالة فورًا.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-w-opinion-q1",
+     "entry_id": "sk-w-opinion",
+     "type": "writing",
+     "q": "What does a headline in an opinion article do?",
+     "options": [
+      "Signals the writer's position briefly",
+      "Summarises the whole article",
+      "Lists the examples",
+      "Gives the word count"
+     ],
+     "answer": 0,
+     "explain": "The headline signals the position; the body proves it.",
+     "explain_ar": "العنوان بيشير للموقف باختصار، والجسم هو اللي بيثبته.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-w-opinion-q2",
+     "entry_id": "sk-w-opinion",
+     "type": "writing",
+     "q": "Where should a concession appear?",
+     "options": [
+      "In the headline",
+      "Before the closing, answered by the writer",
+      "Nowhere in an opinion article",
+      "In place of the evidence"
+     ],
+     "answer": 1,
+     "explain": "A concession is given and then answered, which strengthens the position.",
+     "explain_ar": "التنازل بيتقال وبعدين الكاتب بيرد عليه، وده بيقوي الموقف.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-w-report-q1",
+     "entry_id": "sk-w-report",
+     "type": "writing",
+     "q": "Which tone suits a formal report?",
+     "options": [
+      "Personal and emotional",
+      "Impersonal and factual",
+      "Humorous",
+      "Conversational"
+     ],
+     "answer": 1,
+     "explain": "Reports avoid personal feeling and stay factual.",
+     "explain_ar": "التقرير بأسلوب غير شخصي ومبني على الحقائق، مش عواطف ولا هزار.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-w-report-q2",
+     "entry_id": "sk-w-report",
+     "type": "writing",
+     "q": "How many realistic recommendations does the report task ask for?",
+     "options": [
+      "Four",
+      "One",
+      "Two",
+      "None"
+     ],
+     "answer": 2,
+     "explain": "The task requires two realistic recommendations.",
+     "explain_ar": "المهمة بتطلب توصيتين واقعيتين.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-w-review-q1",
+     "entry_id": "sk-w-review",
+     "type": "writing",
+     "q": "A review that lists only benefits is ............",
+     "options": [
+      "formal",
+      "objective",
+      "unbalanced",
+      "persuasive"
+     ],
+     "answer": 2,
+     "explain": "A review must weigh benefits and drawbacks.",
+     "explain_ar": "المراجعة لازم توازن بين المزايا والعيوب، فلو فيها مزايا بس تبقى غير متوازنة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-w-review-q2",
+     "entry_id": "sk-w-review",
+     "type": "writing",
+     "q": "What must the closing of the review do?",
+     "options": [
+      "Quote the developer",
+      "Repeat the price",
+      "List the features again",
+      "Give a recommendation and say who it suits"
+     ],
+     "answer": 3,
+     "explain": "The task requires a recommendation and the suitable audience.",
+     "explain_ar": "المطلوب توصية واضحة وبيان مين يناسب التطبيق.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-w-description-q1",
+     "entry_id": "sk-w-description",
+     "type": "writing",
+     "q": "What separates analysis from description?",
+     "options": [
+      "Analysis uses longer words",
+      "Analysis lists more details",
+      "Analysis explains significance",
+      "Analysis avoids place names"
+     ],
+     "answer": 2,
+     "explain": "Analysis explains why the place matters, not just what it looks like.",
+     "explain_ar": "التحليل بيفسر الأهمية، والوصف بيسرد الشكل والتفاصيل بس.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-w-description-q2",
+     "entry_id": "sk-w-description",
+     "type": "writing",
+     "q": "How many prepositional phrases of place and time are required?",
+     "options": [
+      "None",
+      "One",
+      "Five",
+      "At least three"
+     ],
+     "answer": 3,
+     "explain": "The task asks for at least three.",
+     "explain_ar": "المهمة بتطلب ثلاث عبارات على الأقل.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-w-biography-q1",
+     "entry_id": "sk-w-biography",
+     "type": "writing",
+     "q": "Which tense carries the main events of a biography?",
+     "options": [
+      "Present continuous",
+      "Past simple",
+      "Future perfect",
+      "Present simple"
+     ],
+     "answer": 1,
+     "explain": "Finished events in a life take the past simple.",
+     "explain_ar": "أحداث حياة الشخص اللي خلصت بتاخد الماضي البسيط.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-w-biography-q2",
+     "entry_id": "sk-w-biography",
+     "type": "writing",
+     "q": "How is the achievement linked to the present?",
+     "options": [
+      "By repeating the date",
+      "With the future tense",
+      "With the present perfect or a present-tense closing sentence",
+      "By using a question"
+     ],
+     "answer": 2,
+     "explain": "Present perfect and present-tense closings link past work to now.",
+     "explain_ar": "المضارع التام أو جملة ختامية في الحاضر بيربطوا الإنجاز بالوقت الحالي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-e-analytical-q1",
+     "entry_id": "sk-e-analytical",
+     "type": "essay",
+     "q": "What must an analytical essay contain?",
+     "options": [
+      "A list of every option",
+      "A judgement supported by reasons and evidence",
+      "A story from the writer's life",
+      "Only the writer's feelings"
+     ],
+     "answer": 1,
+     "explain": "The essay explains why and reaches a supported judgement.",
+     "explain_ar": "المقال التحليلي لازم يوصل لحكم مدعوم بأسباب وأدلة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-e-analytical-q2",
+     "entry_id": "sk-e-analytical",
+     "type": "essay",
+     "q": "What is wrong with a conclusion that adds a new reason?",
+     "options": [
+      "It repeats the introduction",
+      "It is too short",
+      "It introduces an argument the body never supported",
+      "It uses a linker"
+     ],
+     "answer": 2,
+     "explain": "The conclusion must follow from the body, not add to it.",
+     "explain_ar": "الخاتمة لازم تطلع من صلب الموضوع، وإضافة سبب جديد معناها حجة من غير دليل في الجسم.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-e-discursive-q1",
+     "entry_id": "sk-e-discursive",
+     "type": "essay",
+     "q": "A discursive essay must ............",
+     "options": [
+      "avoid any conclusion",
+      "defend one view only",
+      "weigh more than one view before concluding",
+      "describe a place"
+     ],
+     "answer": 2,
+     "explain": "It presents and weighs views, then concludes.",
+     "explain_ar": "المقال المتوازن بيعرض آراء أكتر من واحد ويوازن بينهم وبعدين يختم.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-e-discursive-q2",
+     "entry_id": "sk-e-discursive",
+     "type": "essay",
+     "q": "Which closing fits a discursive essay?",
+     "options": [
+      "To sum up the story ...",
+      "In my personal experience ...",
+      "Once upon a time ...",
+      "Taking both views into account, the balance favours ..."
+     ],
+     "answer": 3,
+     "explain": "The closing weighs the views and states a position.",
+     "explain_ar": "الخاتمة بتوازن بين الآراء وبتقول موقفًا واضحًا.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-c-ch1-q1",
+     "entry_id": "sk-c-ch1",
+     "type": "criticism",
+     "q": "Why does Malone write to Challenger?",
+     "options": [
+      "To get an interview and prove himself",
+      "To warn him about the expedition",
+      "To sell him a newspaper",
+      "To study his scientific papers"
+     ],
+     "answer": 0,
+     "explain": "He pretends to understand the work to obtain the interview.",
+     "explain_ar": "بيدّعي إنه بيفهم شغل تشالنجر عشان ياخد مقابلة ويثبت نفسه.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-c-ch1-q2",
+     "entry_id": "sk-c-ch1",
+     "type": "criticism",
+     "q": "What does Gladys's idea of courage do in the novel?",
+     "options": [
+      "It ends the expedition",
+      "It starts Malone's journey and is later tested",
+      "It proves Challenger wrong",
+      "It describes the plateau"
+     ],
+     "answer": 1,
+     "explain": "Her definition sets the journey in motion and is tested by real danger.",
+     "explain_ar": "تعريفها للشجاعة هو اللي بدأ الرحلة، والرواية بعدين بتختبره في خطر حقيقي.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-c-ch2-q1",
+     "entry_id": "sk-c-ch2",
+     "type": "criticism",
+     "q": "Which three items form Challenger's evidence?",
+     "options": [
+      "A map, a bone and a journal",
+      "A sketchbook, a damaged photograph and a wing fragment",
+      "Two photographs and a letter",
+      "A rifle, a sketch and a diary"
+     ],
+     "answer": 1,
+     "explain": "The chapter names exactly these three items.",
+     "explain_ar": "الفصل بيسمي التلاتة دول بالظبط: كشكول، صورة تالفة، وجزء جناح.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-c-ch2-q2",
+     "entry_id": "sk-c-ch2",
+     "type": "criticism",
+     "q": "Why does Challenger's rudeness not settle the question?",
+     "options": [
+      "Malone agrees with him",
+      "Rudeness is never mentioned",
+      "Personality does not decide whether the evidence is true",
+      "The evidence is hidden"
+     ],
+     "answer": 2,
+     "explain": "The claim stands or falls on evidence, not on manners.",
+     "explain_ar": "الحكم على الادعاء بيتوقف على الدليل مش على أسلوب الشخص.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-c-ch3-q1",
+     "entry_id": "sk-c-ch3",
+     "type": "criticism",
+     "q": "Why does Summerlee join the expedition?",
+     "options": [
+      "To write a book",
+      "To become famous",
+      "To test the claims with his own eyes",
+      "To stop Challenger"
+     ],
+     "answer": 2,
+     "explain": "He is a sceptic who only accepts evidence he sees.",
+     "explain_ar": "سمرلي متشكك ومبيقبلش غير الدليل اللي يشوفه بنفسه.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-c-ch3-q2",
+     "entry_id": "sk-c-ch3",
+     "type": "criticism",
+     "q": "What does Challenger's blank sheet of paper show?",
+     "options": [
+      "He wants to end the plan",
+      "He has forgotten the address",
+      "He cannot write",
+      "He keeps control of the arrangements"
+     ],
+     "answer": 3,
+     "explain": "The blank paper and his later arrival keep the others waiting on him.",
+     "explain_ar": "الورقة الفاضية وظهوره بنفسه بيخلوا الباقي معتمدين عليه، فهو اللي ماسك الترتيبات.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-c-ch4-q1",
+     "entry_id": "sk-c-ch4",
+     "type": "criticism",
+     "q": "What does Gomez do at the plateau?",
+     "options": [
+      "He guards the camp",
+      "He guides the expedition",
+      "He repairs the canoe",
+      "He destroys the tree bridge"
+     ],
+     "answer": 3,
+     "explain": "He cuts off the only way back.",
+     "explain_ar": "جوميز بيدمّر جسر الشجرة، وبكده بيقطع الطريق الوحيد للرجوع.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-c-ch4-q2",
+     "entry_id": "sk-c-ch4",
+     "type": "criticism",
+     "q": "What does the destroyed bridge turn the plateau into?",
+     "options": [
+      "A trap with no way back",
+      "A safe base",
+      "A museum",
+      "A shortcut home"
+     ],
+     "answer": 0,
+     "explain": "Without the bridge the explorers are trapped.",
+     "explain_ar": "من غير الجسر البعثة بتبقى محبوسة، فالهضبة بتبقى فخ.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-c-ch5-q1",
+     "entry_id": "sk-c-ch5",
+     "type": "criticism",
+     "q": "What settles the argument about the plateau?",
+     "options": [
+      "The iguanodons seen alive",
+      "The damaged supplies",
+      "The blank sheet",
+      "The canoe journey"
+     ],
+     "answer": 0,
+     "explain": "Living animals are evidence no one can dismiss.",
+     "explain_ar": "الحيوانات الحية دليل مفيش حد يقدر يرفضه.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-c-ch5-q2",
+     "entry_id": "sk-c-ch5",
+     "type": "criticism",
+     "q": "What does Summerlee's change show?",
+     "options": [
+      "That he was never a sceptic",
+      "That evidence, not argument, changed his mind",
+      "That Challenger was wrong",
+      "That the expedition failed"
+     ],
+     "answer": 1,
+     "explain": "He changes because he sees the animals himself.",
+     "explain_ar": "سمرلي اتغير لأنه شاف بنفسه، مش لأن حد أقنعه.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-mainidea-q1",
+     "entry_id": "sk-r-mainidea",
+     "type": "reading",
+     "q": "A main-idea answer must ............",
+     "options": [
+      "repeat the first sentence",
+      "cover the whole passage",
+      "name one example",
+      "be the longest option"
+     ],
+     "answer": 1,
+     "explain": "The main idea covers the text as a whole.",
+     "explain_ar": "الإجابة الصح بتغطي النص كله، مش مثال واحد ولا جملة واحدة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-mainidea-q2",
+     "entry_id": "sk-r-mainidea",
+     "type": "reading",
+     "q": "An option that is true but covers one paragraph is ............",
+     "options": [
+      "the writer's purpose",
+      "always the answer",
+      "too narrow to be the main idea",
+      "an inference"
+     ],
+     "answer": 2,
+     "explain": "True but narrow options are the standard trap.",
+     "explain_ar": "الاختيار الصح-بس-ضيق هو الفخ المعتاد في أسئلة الفكرة العامة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-detail-q1",
+     "entry_id": "sk-r-detail",
+     "type": "reading",
+     "q": "How should you match a detail option?",
+     "options": [
+      "By guessing from the title",
+      "By counting repeated words",
+      "By choosing the shortest option",
+      "By meaning, after reading the whole sentence"
+     ],
+     "answer": 3,
+     "explain": "Meaning decides, not repeated vocabulary.",
+     "explain_ar": "المعنى هو اللي يحكم، مش تكرار الكلمات.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-detail-q2",
+     "entry_id": "sk-r-detail",
+     "type": "reading",
+     "q": "Why is an option that copies the passage's words often wrong?",
+     "options": [
+      "It may change the meaning while repeating vocabulary",
+      "It is always shorter",
+      "It is never in the text",
+      "It repeats the question"
+     ],
+     "answer": 0,
+     "explain": "Wrong options are often built from the passage's own vocabulary.",
+     "explain_ar": "الاختيارات الغلط كتير بتتبني من نفس مفردات النص، فالتكرار مش دليل صح.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-inference-q1",
+     "entry_id": "sk-r-inference",
+     "type": "reading",
+     "q": "What makes an inference valid?",
+     "options": [
+      "A line in the text supports it",
+      "It sounds reasonable in general",
+      "It repeats the title",
+      "It is the longest option"
+     ],
+     "answer": 0,
+     "explain": "The inference must be grounded in the passage.",
+     "explain_ar": "الاستنتاج لازم يكون له سند في النص، مش مجرد كلام معقول.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-inference-q2",
+     "entry_id": "sk-r-inference",
+     "type": "reading",
+     "q": "Which option is a trap in inference questions?",
+     "options": [
+      "A statement quoted from the text",
+      "A statement true in real life but unsupported by the text",
+      "A paraphrase of a sentence",
+      "A summary of one paragraph"
+     ],
+     "answer": 1,
+     "explain": "Outside knowledge is the standard trap.",
+     "explain_ar": "المعرفة العامة اللي مش مدعومة بالنص هي الفخ.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-reference-q1",
+     "entry_id": "sk-r-reference",
+     "type": "reading",
+     "q": "What must you check first in a reference question?",
+     "options": [
+      "The paragraph number",
+      "The length of the sentence",
+      "Number: singular or plural",
+      "The title"
+     ],
+     "answer": 2,
+     "explain": "Number agreement rules out many wrong options.",
+     "explain_ar": "العدد (مفرد ولا جمع) بيستبعد كتير من الاختيارات الغلط.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-reference-q2",
+     "entry_id": "sk-r-reference",
+     "type": "reading",
+     "q": "Where should you look for the referent?",
+     "options": [
+      "In the question itself",
+      "In the last line of the text",
+      "In the title",
+      "In the sentence before the pronoun"
+     ],
+     "answer": 3,
+     "explain": "The referent is usually in the preceding sentence.",
+     "explain_ar": "المرجع غالبًا في الجملة اللي قبل الضمير.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-tone-q1",
+     "entry_id": "sk-r-tone",
+     "type": "reading",
+     "q": "Which words carry tone most clearly?",
+     "options": [
+      "Pronouns",
+      "Numbers and dates",
+      "Place names",
+      "Evaluative adjectives and verbs"
+     ],
+     "answer": 3,
+     "explain": "Evaluation words show the writer's attitude.",
+     "explain_ar": "الصفات والأفعال التقييمية هي اللي بتبين موقف الكاتب.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-tone-q2",
+     "entry_id": "sk-r-tone",
+     "type": "reading",
+     "q": "A text full of «failure» and «predictable» has which tone?",
+     "options": [
+      "Critical",
+      "Neutral",
+      "Enthusiastic",
+      "Humorous"
+     ],
+     "answer": 0,
+     "explain": "The judgement words mark a critical attitude.",
+     "explain_ar": "كلمات الحكم زي failure وpredictable بتوري نبرة ناقدة.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-vocab-q1",
+     "entry_id": "sk-r-vocab",
+     "type": "reading",
+     "q": "How do you test a vocabulary option?",
+     "options": [
+      "Put it back into the sentence and check the meaning",
+      "Count its letters",
+      "Choose the most familiar meaning",
+      "Look at the title"
+     ],
+     "answer": 0,
+     "explain": "Substitution shows whether the whole sentence still works.",
+     "explain_ar": "بنحط الاختيار في الجملة ونشوف المعنى كله لسه مظبوط.",
+     "src": "ours",
+     "origin": "practice"
+    },
+    {
+     "id": "sk-r-vocab-q2",
+     "entry_id": "sk-r-vocab",
+     "type": "reading",
+     "q": "What nearby clue often fixes a word's meaning?",
+     "options": [
+      "The paragraph number",
+      "A contrast or a definition in the same sentence",
+      "The font size",
+      "The author's name"
+     ],
+     "answer": 1,
+     "explain": "Definitions and contrasts in the sentence narrow the meaning.",
+     "explain_ar": "التعارض أو التعريف في نفس الجملة بيحدد المعنى.",
+     "src": "ours",
+     "origin": "practice"
     }
    ]
   }

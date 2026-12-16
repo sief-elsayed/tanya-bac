@@ -73,9 +73,16 @@ function startAttempt(sub, lesson) {
   if (!n) return null;
   var r = rec(sub.id, lesson.id);
   var seen = answeredKeys(r);
+  var tf = typeFilterOf(typeFKey('l', sub.id, lesson.id));
+  var idx = [];
+  for (var i = 0; i < n; i++) {
+    if (tf && (bank[i].type || '') !== tf) continue;
+    idx.push(i);
+  }
+  if (!idx.length) return null;
   var unseen = [];
-  for (var i = 0; i < n; i++) { if (seen.indexOf(i) < 0) unseen.push(i); }
-  var target = attemptTarget(n);
+  idx.forEach(function (i) { if (seen.indexOf(i) < 0) unseen.push(i); });
+  var target = attemptTarget(idx.length);
   var picked = shuffle(unseen).slice(0, target);
   if (picked.length < target) {
     var rest = shuffle(seen.filter(function (i) { return picked.indexOf(i) < 0; }));
@@ -103,11 +110,26 @@ function attemptFinished(a) {
   if (!a || !a.qs) return false;
   return a.qs.every(function (qi) { return a.picks[qi] !== undefined && a.picks[qi] !== null; });
 }
-function scopePool(sub, scope) {
+function scopePool(sub, scope, noFilter) {
+  var tf = noFilter ? '' : typeFilterOf(typeFKey('s', sub.id, scope.id));
   var out = [];
-  pickedLessons(sub, scope).forEach(function (l) {
-    questionsOf(l).forEach(function (q, qi) { out.push({ lid: l.id, qi: qi }); });
+  var picked = pickedLessons(sub, scope);
+  picked.forEach(function (l) {
+    questionsOf(l).forEach(function (q, qi) {
+      if (tf && (q.type || '') !== tf) return;
+      out.push({ lid: l.id, qi: qi });
+    });
   });
+  if (picked.length === scopeLessons(sub, scope).length) {
+    virtualGroups(sub).forEach(function (g) {
+      var vl = virtualLesson(sub, g.id);
+      if (!vl) return;
+      vl.questions.forEach(function (q, i) {
+        if (tf && (q.type || '') !== tf) return;
+        out.push({ lid: vl.id, qi: i });
+      });
+    });
+  }
   return out;
 }
 function sectionPool(sub, sec) { return scopePool(sub, sec); }
@@ -183,6 +205,8 @@ function allLessons(sub) {
   return (sub && sub.lessons) || [];
 }
 function lessonById(sub, id) {
+  var vl = virtualLesson(sub, id);
+  if (vl) return vl;
   var l = allLessons(sub).filter(function (x) { return x.id === id; });
   return l.length ? l[0] : null;
 }
@@ -200,6 +224,133 @@ function sectionOfLesson(sub, lid) {
 }
 function questionsOf(lesson) { return (lesson && lesson.questions) || []; }
 function ideasOf(lesson) { return (lesson && lesson.ideas) || []; }
+var TYPE_AR = { grammar: 'جرامر', vocabulary: 'مفردات', reading: 'قراءة', writing: 'كتابة', criticism: 'نقد', essay: 'مقال' };
+var TYPE_ORDER = ['grammar', 'vocabulary', 'reading', 'writing', 'criticism', 'essay'];
+function typeLabel(t) { return t ? (TYPE_AR[t] || String(t)) : ''; }
+function lessonSkillLabel(l) {
+  if (!l) return '';
+  var t = l.skill_ar || typeLabel(l.skill);
+  return t ? String(t) : '';
+}
+function skillBadge(l) {
+  var t = lessonSkillLabel(l);
+  return t ? '<span class="chip skill" dir="auto">' + esc(t) + '</span>' : '';
+}
+function qBadges(l, q) {
+  var a = lessonSkillLabel(l), b = qTypeLabel(q);
+  var html = '';
+  if (a && a !== b) html += '<span class="chip skill" dir="auto">' + esc(a) + '</span>';
+  if (b) html += '<span class="chip skill" dir="auto">' + esc(b) + '</span>';
+  return html;
+}
+function qTypeLabel(q) {
+  if (!q) return '';
+  var t = q.type_ar || typeLabel(q.type);
+  return t ? String(t) : '';
+}
+function qTypeBadge(q) {
+  var t = qTypeLabel(q);
+  return t ? '<span class="chip skill" dir="auto">' + esc(t) + '</span>' : '';
+}
+function typeFKey(kind, a, b) { return kind + ':' + a + (b ? '/' + b : ''); }
+function typeFilterOf(k) { return (PROGRESS.typeF && PROGRESS.typeF[k]) || ''; }
+function setTypeFilter(k, t) {
+  if (!PROGRESS.typeF || typeof PROGRESS.typeF !== 'object') PROGRESS.typeF = {};
+  if (t) PROGRESS.typeF[k] = t; else delete PROGRESS.typeF[k];
+  saveProgress();
+}
+function typeChipsHtml(base, key, qs) {
+  var cnt = {}, total = qs.length;
+  qs.forEach(function (q) { if (q && q.type) cnt[q.type] = (cnt[q.type] || 0) + 1; });
+  var list = TYPE_ORDER.filter(function (t) { return cnt[t]; });
+  if (!list.length) return '';
+  var cur = typeFilterOf(key);
+  var html = '<div class="filters types">';
+  html += '<a class="chip' + (!cur ? ' on' : '') + '" href="' + base + '/t/0">كل الأنواع <span class="cnt">(' + ar(total) + ')</span></a>';
+  list.forEach(function (t) {
+    html += '<a class="chip' + (cur === t ? ' on' : '') + '" href="' + base + '/t/' + encodeURIComponent(t) + '">' +
+      esc(typeLabel(t)) + ' <span class="cnt">(' + ar(cnt[t]) + ')</span></a>';
+  });
+  return html + '</div>';
+}
+function applyType(kind, a, b, t) {
+  var tv = (!t || t === '0') ? '' : decodeURIComponent(t);
+  setTypeFilter(typeFKey(kind, a, kind === 'exam' ? null : b), tv);
+  if (kind === 'l') {
+    var sub = subjectById(a), l = sub ? lessonById(sub, b) : null;
+    if (l) {
+      var r = rec(a, l.id);
+      if (r.attempt && !attemptFinished(r.attempt)) { r.attempt = null; saveProgress(); }
+    }
+  } else if (kind === 's') {
+    var rs = sectionRec(a, b);
+    if (rs.attempt && rs.attempt.items) {
+      var done = rs.attempt.items.every(function (it) {
+        var v = rs.attempt.picks[itemKey(it)];
+        return v !== undefined && v !== null;
+      });
+      if (!done) { rs.attempt = null; saveProgress(); }
+    }
+  }
+}
+function grammarQs(sub) { return (sub && sub.grammar_questions) || []; }
+function grammarQsOfRule(sub, rid) {
+  return grammarQs(sub).filter(function (q) { return q && q.rule_id === rid; });
+}
+function grammarRule(sub, rid) {
+  var all = ideasOf(sub).concat(cumOf(sub));
+  var m = all.filter(function (r) { return r && r.id === rid; });
+  return m.length ? m[0] : null;
+}
+function skillEntries(sub) { return (sub && sub.skills) || []; }
+function skillQsAll(sub) { return (sub && sub.skill_questions) || []; }
+function skillEntryById(sub, id) {
+  var m = skillEntries(sub).filter(function (e) { return e && e.id === id; });
+  return m.length ? m[0] : null;
+}
+function skillEntriesOf(sub, skill) {
+  return skillEntries(sub).filter(function (e) { return e && e.skill === skill; });
+}
+function skillQsOfEntry(sub, id) {
+  return skillQsAll(sub).filter(function (q) { return q && q.entry_id === id; });
+}
+function virtualLesson(sub, lid) {
+  if (!sub || !lid) return null;
+  if (lid.indexOf('gq/') === 0) {
+    var rid = lid.slice(3);
+    var r = grammarRule(sub, rid);
+    var gqs = grammarQsOfRule(sub, rid);
+    if (!r || !gqs.length) return null;
+    return { id: lid, title: r.title_ar || r.title || rid, questions: gqs, skill: 'grammar', skill_ar: 'جرامر', virtual: true };
+  }
+  if (lid.indexOf('sk/') === 0) {
+    var eid = lid.slice(3);
+    var e = skillEntryById(sub, eid);
+    var sqs = skillQsOfEntry(sub, eid);
+    if (!e || !sqs.length) return null;
+    return { id: lid, title: e.title_ar || e.title || eid, questions: sqs, skill: e.skill, virtual: true };
+  }
+  return null;
+}
+function virtualGroups(sub) {
+  var out = [];
+  grammarQs(sub).forEach(function (q) {
+    if (q && q.rule_id && !out.some(function (x) { return x.id === 'gq/' + q.rule_id; })) out.push({ id: 'gq/' + q.rule_id });
+  });
+  skillEntries(sub).forEach(function (e) {
+    if (e && e.id && skillQsOfEntry(sub, e.id).length) out.push({ id: 'sk/' + e.id });
+  });
+  return out;
+}
+function grammarRuleHome(sub, rid) {
+  var inCum = cumOf(sub).some(function (r) { return r.id === rid; });
+  return inCum ? '#/s/' + sub.id + '/cum' : '#/ideas/' + sub.id + '/sk/grammar';
+}
+function virtualHome(sub, lid) {
+  if (lid.indexOf('gq/') === 0) return grammarRuleHome(sub, lid.slice(3));
+  if (lid.indexOf('sk/') === 0) return '#/s/' + sub.id + '/e/' + encodeURIComponent(lid.slice(3));
+  return '#/s/' + sub.id;
+}
 
 function subjectStats(sub) {
   var lessons = allLessons(sub);
@@ -214,6 +365,14 @@ function subjectStats(sub) {
         if (r.answers[k] !== null && r.answers[k] !== undefined) answered++;
       });
     }
+  });
+  totalQ += grammarQs(sub).length + skillQsAll(sub).length;
+  Object.keys(PROGRESS).forEach(function (k) {
+    if (k.indexOf(sub.id + '/gq/') !== 0 && k.indexOf(sub.id + '/sk/') !== 0) return;
+    var gr = PROGRESS[k];
+    if (gr && gr.answers) Object.keys(gr.answers).forEach(function (x) {
+      if (gr.answers[x] !== null && gr.answers[x] !== undefined) answered++;
+    });
   });
   return { lessons: lessons.length, ready: ready, totalQ: totalQ, answered: answered, sections: sectionsOf(sub).length };
 }
@@ -246,12 +405,21 @@ function render() {
   }
   if (p[0] === 's' && p[2] === 'l' && p[4] === 'q') return renderQuestion(p[1], p[3], parseInt(p[5], 10) || 0);
   if (p[0] === 's' && p[2] === 'l' && p[4] === 'r') return renderResult(p[1], p[3]);
+  if (p[0] === 's' && p[2] === 'l' && p[4] === 't') { applyType('l', p[1], p[3], p[5]); return renderLesson(p[1], p[3]); }
   if (p[0] === 's' && p[2] === 'l') return renderLesson(p[1], p[3]);
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'c' && p[5] === 'again') {
     var subC = subjectById(p[1]), secC = sectionById(subC, p[3]);
     if (subC && secC) startSectionAttempt(subC, secC);
     return go('#/s/' + p[1] + '/se/' + p[3] + '/c/q/0');
   }
+  if (p[0] === 'vq') {
+    if (p[4] === 'q') return renderVQ(p[1], p[2], decodeURIComponent(p[3] || ''), parseInt(p[5], 10) || 0);
+    return renderVQ(p[1], p[2], decodeURIComponent(p[3] || ''), 0);
+  }
+  if (p[0] === 's' && p[2] === 'se' && p[4] === 't') { applyType('s', p[1], p[3], p[5]); return renderLessons(p[1], p[3]); }
+  if (p[0] === 's' && p[2] === 't') { applyType('s', p[1], SUBJ_SCOPE, p[3]); return renderLessons(p[1]); }
+  if (p[0] === 's' && p[2] === 'sk' && p[3]) return renderSkillEntries(p[1], p[3]);
+  if (p[0] === 's' && p[2] === 'e' && p[3]) return renderSkillEntry(p[1], decodeURIComponent(p[3]));
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'c' && p[5] === 'q') return renderCumQuestion(p[1], p[3], parseInt(p[6], 10) || 0);
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'c' && p[5] === 'r') return renderCumResult(p[1], p[3]);
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'pick') return renderSecPicker(p[1], p[3]);
@@ -264,6 +432,7 @@ function render() {
   if (p[0] === 's' && p[2] === 'c' && p[3] === 'r') return renderCumResult(p[1], SUBJ_SCOPE);
   if (p[0] === 's' && p[2] === 'pick') return renderSecPicker(p[1], SUBJ_SCOPE);
   if (p[0] === 's' && p[2] === 'cum') return renderCum(p[1]);
+
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'y') { setYearFilter(p[5]); return renderLessons(p[1], p[3]); }
   if (p[0] === 's' && p[2] === 'se') return renderLessons(p[1], p[3]);
   if (p[0] === 's') return renderLessons(p[1]);
@@ -280,6 +449,7 @@ function render() {
   }
   if (p[0] === 'plan') return renderPlan();
   if (p[0] === 'exam') {
+    if (p[1] === 's' && p[2] && p[3] === 't') { applyType('exam', p[2], null, p[4]); return renderExamScopes(p[2]); }
     if (p[1] === 's' && p[2] && p[3] === 'y') { setYearFilter(p[4]); return renderExamScopes(p[2]); }
     if (p[1] === 's' && p[2]) return renderExamScopes(p[2]);
     if (p[1] === 'go' && p[2]) { startExam(p[2], p[3] || null); return go('#/exam/run/q/0'); }
@@ -392,6 +562,11 @@ function cumCardHtml(sub, scope, base, isSubject) {
   var chosenLessons = pickedLessons(sub, scope).length;
   var totalLessons = scopeLessons(sub, scope).length;
   var html = head;
+  var skey = typeFKey('s', sub.id, scope.id);
+  html += typeChipsHtml(base, skey, scopePool(sub, scope, true).map(function (it) {
+    var l = lessonById(sub, it.lid);
+    return l ? questionsOf(l)[it.qi] : null;
+  }).filter(function (q) { return !!q; }));
   html += '<p class="meta">' + metaLine([ar(pool.length) + ' سؤال من ' + pickedWord(chosenLessons) +
     (chosenLessons < totalLessons ? ' (' + fih + ar(totalLessons) + ')' : '')]) + '</p>';
   html += '<p class="note" style="font-size:13px">' +
@@ -444,6 +619,21 @@ function renderSections(sid) {
     if (totalQ) html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
     html += '</div></a>';
   });
+  html += '</div>';
+  var skGroups = TYPE_ORDER.filter(function (t) { return skillEntriesOf(sub, t).length; });
+  if (skGroups.length) {
+    html += '<h2 class="section">مهارات</h2><div class="list">';
+    skGroups.forEach(function (t) {
+      var en = skillEntriesOf(sub, t).length;
+      var qn = skillQsAll(sub).filter(function (q) { return q && q.type === t; }).length;
+      html += '<a class="card lesson" href="#/s/' + esc(sub.id) + '/sk/' + esc(t) + '">';
+      html += '<div class="body"><div class="title">مهارات ' + esc(typeLabel(t)) + '</div>';
+      html += '<div class="meta">' + metaLine([ar(en) + ' مدخل', qn ? ar(qn) + ' سؤال' : 'مفيش أسئلة']) + '</div>';
+      html += '</div></a>';
+    });
+    html += '</div>';
+  }
+  html += '<div class="list">';
   if (cumOf(sub).length) {
     var cumN = cumOf(sub).length;
     var cumYrs = CUM_YEARS.filter(function (y) {
@@ -508,7 +698,7 @@ function renderLessons(sid, secId) {
         if (q && typeof q.answer === 'number' && q.answer === v) right++;
       });
     }
-    var chips = '';
+    var chips = skillBadge(l);
     if (qs.length) {
       chips += '<span class="chip">' + ar(qs.length) + ' سؤال</span>';
       if (answered) chips += '<span class="chip gold">حلّيت ' + ar(answered) + '</span>';
@@ -541,6 +731,8 @@ function renderLesson(sid, lid) {
       (showAr() ? 'إخفاء العربي' : 'عرض العربي') + ' <span class="arbtn-sep">·</span> عربي / English</button></div>';
   }
   if (lesson.unit) html += '<div class="unit" style="margin-top:0">' + esc(lesson.unit) + '</div>';
+  var lsb = skillBadge(lesson);
+  if (lsb) html += '<div class="skillrow">' + lsb + '</div>';
   if (lesson.page) {
     var partTxt = lesson.part ? ('الجزء ' + (lesson.part === 1 ? 'الأول' : 'التاني') + ' · ') : '';
     html += '<p class="note" style="margin:0 4px 10px">الدرس ده في الكتاب: ' + partTxt + 'ص ' + esc(ar(lesson.page)) + '</p>';
@@ -555,8 +747,11 @@ function renderLesson(sid, lid) {
 
   html += '<div class="card"><h2>أهم الأفكار</h2>';
   if (ideas.length) {
+    var ideasAr = Array.isArray(lesson.ideas_ar) ? lesson.ideas_ar : null;
     html += '<ol class="ideas">';
-    ideas.forEach(function (t) { html += '<li dir="auto">' + esc(t) + '</li>'; });
+    ideas.forEach(function (t, i) {
+      html += '<li dir="auto">' + esc(t) + (ideasAr && ideasAr[i] ? '<div class="arline aridea" dir="auto">' + esc(ideasAr[i]) + '</div>' : '') + '</li>';
+    });
     html += '</ol>';
   } else {
     html += '<div class="empty"><div class="big">أفكار الدرس لسه متنزلتش</div>هنحطها هنا لما تتراجع.</div>';
@@ -576,11 +771,15 @@ function renderLesson(sid, lid) {
     var r = rec(sub.id, lesson.id);
     var answered = answeredKeys(r).length;
     var liveAttempt = r.attempt;
-    var target = attemptTarget(qs.length);
+    var lkey = typeFKey('l', sub.id, lesson.id);
+    var ltf = typeFilterOf(lkey);
+    var lq = ltf ? qs.filter(function (q) { return (q.type || '') === ltf; }) : qs;
+    var target = attemptTarget(lq.length);
     html += '<div class="card"><h2>التقييم الأسبوعي</h2>';
-    html += '<p class="meta">' + metaLine([ar(qs.length) + ' سؤال في البنك', 'حلّيت ' + ar(answered) + ' منهم']) + '</p>';
-    if (qs.length < 5) {
-      html += '<p class="note" style="font-size:13px">بنك الدرس فيه ' + ar(qs.length) + ' أسئلة بس دلوقتي، فالمحاولة بتجيبهم كلهم.</p>';
+    html += typeChipsHtml('#/s/' + esc(sub.id) + '/l/' + esc(lesson.id), lkey, qs);
+    html += '<p class="meta">' + metaLine([ar(lq.length) + (ltf ? ' سؤال ' + typeLabel(ltf) : ' سؤال في البنك'), 'حلّيت ' + ar(answered) + ' منهم']) + '</p>';
+    if (lq.length < 5) {
+      html += '<p class="note" style="font-size:13px">' + (ltf ? 'الأسئلة من النوع ده ' : 'بنك الدرس فيه ') + ar(lq.length) + (ltf ? ' سؤال بس دلوقتي، فالمحاولة بتجيبهم كلهم.' : ' أسئلة بس دلوقتي، فالمحاولة بتجيبهم كلهم.') + '</p>';
     } else {
       html += '<p class="note" style="font-size:13px">كل محاولة بتجيب ' + ar(target) + ' أسئلة عشوائية من البنك، وترتيب الاختيارات بيتخلط في كل محاولة.</p>';
     }
@@ -627,10 +826,10 @@ function renderQuestion(sid, lid, pos) {
 
   setTop(true, 'السؤال ' + ar(pos + 1) + ' من ' + ar(a.qs.length), lesson.title);
   var html = '<div class="card">';
-  var originChip = q.origin === 'practice'
-    ? '<span class="chip">تدريب من عندنا</span>'
-    : '<span class="chip gold">سؤال وزاري</span>';
-  html += '<div class="qhead"><span>' + originChip + '</span><span>' + ar(pos + 1) + '/' + ar(a.qs.length) + '</span></div>';
+  var originChip = q.origin === 'ministry'
+    ? '<span class="chip gold">سؤال وزاري</span>'
+    : '<span class="chip">تدريب من عندنا</span>';
+  html += '<div class="qhead"><span>' + originChip + qBadges(lesson, q) + '</span><span>' + ar(pos + 1) + '/' + ar(a.qs.length) + '</span></div>';
   html += '<p class="qtext" dir="auto">' + esc(q.q) + '</p><ul class="opts">';
   order.forEach(function (oi, di) {
     var cls = 'opt';
@@ -721,10 +920,10 @@ function attemptView(o) {
   var hasKey = typeof q.answer === 'number';
   setTop(true, 'السؤال ' + ar(o.pos + 1) + ' من ' + ar(o.total), o.topSub);
   var html = '<div class="card">';
-  var originChip = q.origin === 'practice'
-    ? '<span class="chip">تدريب من عندنا</span>'
-    : '<span class="chip gold">سؤال وزاري</span>';
-  html += '<div class="qhead"><span>' + originChip + '</span><span>' + ar(o.pos + 1) + '/' + ar(o.total) + '</span></div>';
+  var originChip = q.origin === 'ministry'
+    ? '<span class="chip gold">سؤال وزاري</span>'
+    : '<span class="chip">تدريب من عندنا</span>';
+  html += '<div class="qhead"><span>' + originChip + qBadges(o.lesson, q) + '</span><span>' + ar(o.pos + 1) + '/' + ar(o.total) + '</span></div>';
   html += '<p class="qtext" dir="auto">' + esc(q.q) + '</p><ul class="opts">';
   o.order.forEach(function (oi, di) {
     var cls = 'opt';
@@ -785,7 +984,7 @@ function renderCumQuestion(sid, secId, pos) {
   var base = cumBase(sid, secId);
   var scopeName = secId === SUBJ_SCOPE ? sub.name : (sectionTitle(sec) || sub.name);
   attemptView({
-    q: q, pos: pos, total: a.items.length,
+    q: q, pos: pos, total: a.items.length, lesson: lesson,
     banner: 'تدريب تراكمي — أسئلة من كل دروس ' + esc(scopeName),
     topSub: 'تدريب تراكمي · ' + (secId === SUBJ_SCOPE ? sub.name : (sectionTitle(sec) || sub.name)),
     order: (a.orders && a.orders[pos]) || q.options.map(function (_, i) { return i; }),
@@ -1084,7 +1283,7 @@ function renderBoxQuestion(pos) {
   if (!q) { go('#/mistakes'); return; }
   var key = pos;
   attemptView({
-    q: q, pos: pos, total: a.items.length,
+    q: q, pos: pos, total: a.items.length, lesson: l,
     banner: 'صندوق الأخطاء — ' + esc(l.title),
     topSub: 'صندوق الأخطاء',
     order: (a.orders && a.orders[pos]) || q.options.map(function (_, i) { return i; }),
@@ -1135,17 +1334,31 @@ function examHistory() {
   if (!Array.isArray(PROGRESS.exams)) PROGRESS.exams = [];
   return PROGRESS.exams;
 }
-function examPool(sid, secId) {
+function examPool(sid, secId, noFilter) {
   var sub = subjectById(sid);
   if (!sub) return [];
+  var tf = noFilter ? '' : typeFilterOf(typeFKey('exam', sid, null));
   var secObj = secId ? (sectionById(sub, secId) || {}) : null;
   var lessons = secId ? (secObj.lessons || []) : allLessons(sub);
   var scoped = secId ? yearScopedSection(secObj) : (sub.id === 'arabic');
   var out = [];
   lessons.forEach(function (l) {
     if (scoped && !inYear(l)) return;
-    questionsOf(l).forEach(function (q, qi) { out.push({ sid: sid, lid: l.id, qi: qi, q: q, lesson: l }); });
+    questionsOf(l).forEach(function (q, qi) {
+      if (tf && (q.type || '') !== tf) return;
+      out.push({ sid: sid, lid: l.id, qi: qi, q: q, lesson: l });
+    });
   });
+  if (!secId) {
+    virtualGroups(sub).forEach(function (g) {
+      var vl = virtualLesson(sub, g.id);
+      if (!vl) return;
+      vl.questions.forEach(function (q, i) {
+        if (tf && (q.type || '') !== tf) return;
+        out.push({ sid: sid, lid: vl.id, qi: i, q: q, lesson: vl });
+      });
+    });
+  }
   return out;
 }
 function startExam(sid, secId) {
@@ -1216,6 +1429,9 @@ function renderExamScopes(sid) {
   if (!sub) { go('#/exam'); return; }
   setTop(true, 'امتحان — ' + sub.name, 'اختار المدى');
   var html = '<div class="card"><p class="note">الامتحان ' + ar(EXAM_N) + ' سؤال في ' + ar(EXAM_MIN) + ' دقيقة، عشوائي من البنك كله.</p>';
+  var ekey = typeFKey('exam', sid, null);
+  var eRaw = examPool(sid, null, true);
+  html += typeChipsHtml('#/exam/s/' + esc(sid), ekey, eRaw.map(function (x) { return x.q; }));
   var nAll = examPool(sid, null).length;
   html += '<div class="list">';
   html += '<a class="card" href="#/exam/go/' + esc(sid) + '"><div class="body"><div class="name">المادة كلها</div>' +
@@ -1235,7 +1451,7 @@ function renderExamScopes(sid) {
     var n = examPool(sid, sec.id).length;
     html += '<a class="card" href="#/exam/go/' + esc(sid) + '/' + esc(sec.id) + '"><div class="body">' +
       '<div class="name" dir="auto">' + esc(sectionTitle(sec)) + '</div>' +
-      '<div class="meta">' + metaLine([ar(Math.min(EXAM_N, n)) + ' سؤال من ' + ar(n)]) + '</div></div></a>';
+      '<div class="meta">' + metaLine([n ? ar(Math.min(EXAM_N, n)) + ' سؤال من ' + ar(n) : 'مفيش أسئلة بالنوع ده هنا']) + '</div></div></a>';
   });
   html += '</div></div>';
   html += '<div class="btnrow"><a class="btn ghost" href="#/exam">رجوع</a></div>';
@@ -1258,6 +1474,7 @@ function renderExamQuestion(pos) {
   setTop(true, 'السؤال ' + ar(pos + 1) + ' من ' + ar(e.items.length), examScopeLabel(e.sid, e.sec));
   var html = '<div class="card">';
   html += '<div class="qhead"><span class="clock" id="clock">' + fmtClock(examLeftMs()) + '</span>' +
+    (qTypeLabel(q) ? '<span>' + qTypeBadge(q) + '</span>' : '') +
     '<span>' + ar(pos + 1) + '/' + ar(e.items.length) + '</span></div>';
   html += '<p class="qtext" dir="auto">' + esc(q.q) + '</p><ul class="opts">';
   order.forEach(function (oi, di) {
@@ -1560,6 +1777,11 @@ function ruleCard(sub, r, showSub) {
   } else if (!r.body) {
     html += '<p class="note">لسه مفيش تفاصيل للقاعدة دي في المحتوى.</p>';
   }
+  var gqN = sub ? grammarQsOfRule(sub, r.id).length : 0;
+  if (gqN) {
+    html += '<div class="gqrow"><span class="chip">' + ar(gqN) + ' سؤال على القاعدة</span>' +
+      '<a class="btn small" href="#/vq/' + esc(sub.id) + '/gq/' + encodeURIComponent(r.id) + '">حل أسئلة القاعدة</a></div>';
+  }
   html += '</article>';
   return html;
 }
@@ -1608,6 +1830,110 @@ function renderCum(sid) {
   view.innerHTML = html;
   bindRuleToggles();
 }
+function renderVQ(sid, kind, vid, pos) {
+  var sub = subjectById(sid);
+  var lid = kind + '/' + vid;
+  var vl = sub ? virtualLesson(sub, lid) : null;
+  if (!vl) { go(sub ? '#/s/' + sid : '#/'); return; }
+  var bank = vl.questions;
+  var back = virtualHome(sub, lid);
+  var r0 = rec(sub.id, vl.id);
+  if (r0.attempt && attemptFinished(r0.attempt)) r0.attempt = null;
+  var a = attemptOf(sub, vl, true);
+  if (!a) { go(back); return; }
+  if (pos < 0) pos = 0;
+  if (pos >= a.qs.length) { go(back); return; }
+  a.pos = pos;
+  saveProgress();
+  var qi = a.qs[pos], q = bank[qi];
+  var qbase = '#/vq/' + sid + '/' + kind + '/' + encodeURIComponent(vid);
+  attemptView({
+    q: q, pos: pos, total: a.qs.length, lesson: vl,
+    topSub: vl.title,
+    order: (a.orders && a.orders[pos]) || q.options.map(function (_, i) { return i; }),
+    chosen: a.picks[qi],
+    nextHref: pos + 1 < a.qs.length ? qbase + '/q/' + (pos + 1) : back,
+    nextLabel: pos + 1 < a.qs.length ? 'السؤال اللي بعده' : 'خلصت الأسئلة',
+    onPick: function (oi) {
+      var rr = rec(sub.id, vl.id);
+      if (!rr.attempt) return;
+      rr.attempt.picks[qi] = oi;
+      rr.answers[qi] = oi;
+      noteAnswer(sub.id, vl.id, qi, oi, typeof q.answer === 'number' ? q.answer : null);
+      saveProgress();
+      renderVQ(sid, kind, vid, pos);
+    }
+  });
+}
+function renderSkillEntries(sid, skill) {
+  var sub = subjectById(sid);
+  if (!sub) { go('#/'); return; }
+  var list = skillEntriesOf(sub, skill);
+  setTop(true, 'مهارات ' + typeLabel(skill), sub.name);
+  var qn = skillQsAll(sub).filter(function (q) { return q && q.type === skill; }).length;
+  var html = '<div class="card"><p class="note">كل مدخل فيه الهيكل خطوة بخطوة والعبارات الجاهزة والأخطاء الشائعة ومثال إجابة كامل، وأسئلته تحته.</p>';
+  html += '<div class="meta">' + metaLine([ar(list.length) + ' مدخل', qn ? ar(qn) + ' سؤال' : 'مفيش أسئلة']) + '</div>';
+  html += '<div class="filters"><a class="chip" href="#/s/' + esc(sid) + '">رجوع للمادة</a></div></div>';
+  if (!list.length) {
+    html += '<div class="card"><div class="empty"><div class="big">لسه مفيش مداخل هنا</div>المداخل هتظهر أول ما تتنزل.</div></div></div>';
+    view.innerHTML = html;
+    return;
+  }
+  html += '<div class="list">';
+  list.forEach(function (e, i) {
+    var n = skillQsOfEntry(sub, e.id).length;
+    html += '<a class="card lesson" href="#/s/' + esc(sid) + '/e/' + encodeURIComponent(e.id) + '">';
+    html += '<div class="num">' + ar(i + 1) + '</div>';
+    html += '<div class="body"><div class="title" dir="auto">' + esc(e.title) + '</div>';
+    if (e.title_ar) html += '<div class="meta arline" dir="auto" style="font-size:13px">' + esc(e.title_ar) + '</div>';
+    html += '<div class="meta">' + metaLine([n ? ar(n) + ' سؤال' : 'مفيش أسئلة', 'الهيكل والعبارات ومثال إجابة']) + '</div>';
+    html += '</div></a>';
+  });
+  html += '</div>';
+  view.innerHTML = html;
+}
+
+function renderSkillEntry(sid, eid) {
+  var sub = subjectById(sid), e = skillEntryById(sub, eid);
+  if (!sub || !e) { go(sub ? '#/s/' + sid : '#/'); return; }
+  setTop(true, e.title, sub.name + ' — مهارات ' + typeLabel(e.skill));
+  var qs = skillQsOfEntry(sub, eid);
+  var html = '<div class="card">';
+  if (e.title_ar) html += '<div class="arline artitle" dir="auto">' + esc(e.title_ar) + '</div>';
+  html += '<div class="meta">' + metaLine([typeLabel(e.skill), qs.length ? ar(qs.length) + ' سؤال' : 'مفيش أسئلة']) + '</div>';
+  if (e.body) html += '<p dir="auto" style="color:var(--ink);font-size:15px">' + esc(e.body) + '</p>';
+  if (e.body_ar) html += '<p class="arline" dir="auto">' + esc(e.body_ar) + '</p>';
+  if (e.source) html += '<p class="src">المصدر: ' + esc(e.source) + '</p>';
+  html += '</div>';
+  if (e.structure && e.structure.length) {
+    html += '<div class="card"><h2>الهيكل خطوة بخطوة</h2><ol class="ideas">';
+    e.structure.forEach(function (t) { html += '<li dir="auto">' + esc(t) + '</li>'; });
+    html += '</ol></div>';
+  }
+  if (e.phrases && e.phrases.length) {
+    html += '<div class="card"><h2>عبارات جاهزة</h2><ul class="phrases">';
+    e.phrases.forEach(function (t) { html += '<li dir="auto">' + esc(t) + '</li>'; });
+    html += '</ul></div>';
+  }
+  if (e.mistakes && e.mistakes.length) {
+    html += '<div class="card"><h2>أخطاء شائعة</h2><ul class="mistakes">';
+    e.mistakes.forEach(function (t) { html += '<li dir="auto">' + esc(t) + '</li>'; });
+    html += '</ul></div>';
+  }
+  if (e.model_answer) {
+    html += '<div class="card"><h2>مثال إجابة كامل</h2><div class="model" dir="auto">' + esc(e.model_answer) + '</div></div>';
+  }
+  if (qs.length) {
+    var r = rec(sub.id, 'sk/' + eid);
+    var answered = answeredKeys(r).length;
+    html += '<div class="card"><h2>أسئلة المدخل</h2>';
+    html += '<p class="meta">' + metaLine([ar(qs.length) + ' سؤال', answered ? 'حلّيت ' + ar(answered) : 'لسه ما بدأتش']) + '</p>';
+    html += '<div class="btnrow"><a class="btn" href="#/vq/' + esc(sid) + '/sk/' + encodeURIComponent(eid) + '">حل أسئلة المدخل</a></div>';
+    html += '</div>';
+  }
+  view.innerHTML = html;
+}
+
 function renderIdeas(sid, secId, skillId) {
   var sub = sid ? subjectById(sid) : null;
   if (sid && !sub) { go('#/ideas'); return; }

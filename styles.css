@@ -55,6 +55,16 @@ a.card:active{transform:scale(.995)}
 .chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:var(--brand-soft);color:var(--brand);line-height:1.7}
 .chip.gold{background:var(--gold-soft);color:var(--gold)}
 .chip.off{background:#eee7db;color:#7c7266}
+.chip.skill{background:#fff;color:var(--brand);box-shadow:inset 0 0 0 1px rgba(15,76,92,.35)}
+.skillrow{margin:0 4px 8px}
+.btn.small{display:inline-block;width:auto;font-size:13px;padding:8px 14px;border-radius:12px}
+.gqrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.aridea{margin-top:2px}
+.filters.types{margin:8px 0 4px}
+.phrases,.mistakes{margin:6px 18px 0 0;padding:0;font-size:14.5px;line-height:1.8;color:var(--ink)}
+.phrases li,.mistakes li{margin-bottom:4px}
+.mistakes li{color:#8a3b32}
+.model{white-space:pre-wrap;font-size:14.5px;line-height:1.9;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:6px}
 .lesson{display:flex;gap:12px;align-items:flex-start}
 .lesson .num{
   flex:0 0 auto;width:30px;height:30px;border-radius:10px;background:var(--brand-soft);color:var(--brand);
