@@ -287,6 +287,11 @@ function sectionOfLesson(sub, lid) {
 }
 function questionsOf(lesson) { return (lesson && lesson.questions) || []; }
 function ideasOf(lesson) { return (lesson && lesson.ideas) || []; }
+function unitLabel(u) {
+  if (u === null || u === undefined || u === '') return '';
+  var v = String(u);
+  return /^[0-9]+$/.test(v) ? 'الوحدة ' + ar(+v) : v;
+}
 var TYPE_AR = { grammar: 'جرامر', vocabulary: 'مفردات', reading: 'قراءة', writing: 'كتابة', criticism: 'نقد', essay: 'مقال' };
 var TYPE_ORDER = ['grammar', 'vocabulary', 'reading', 'writing', 'criticism', 'essay'];
 function typeLabel(t) { return t ? (TYPE_AR[t] || String(t)) : ''; }
@@ -831,7 +836,7 @@ function renderLessons(sid, secId) {
   lessons.forEach(function (l, i) {
     if (l.unit && l.unit !== lastUnit) {
       lastUnit = l.unit;
-      html += '<div class="unit">' + esc(l.unit) + '</div>';
+      html += '<div class="unit">' + esc(unitLabel(l.unit)) + '</div>';
     }
     var qs = questionsOf(l);
     var r = PROGRESS[recKey(sub.id, l.id)];
@@ -877,7 +882,7 @@ function renderLesson(sid, lid) {
     html += '<div class="btnrow artoggle"><button class="btn ghost' + (showAr() ? ' on' : '') + '" type="button" id="arToggle">' +
       (showAr() ? 'إخفاء العربي' : 'عرض العربي') + ' <span class="arbtn-sep">·</span> عربي / English</button></div>';
   }
-  if (lesson.unit) html += '<div class="unit" style="margin-top:0">' + esc(lesson.unit) + '</div>';
+  if (lesson.unit) html += '<div class="unit" style="margin-top:0">' + esc(unitLabel(lesson.unit)) + '</div>';
   var lsb = skillBadge(lesson);
   if (lsb) html += '<div class="skillrow">' + lsb + '</div>';
   if (lesson.page) {
