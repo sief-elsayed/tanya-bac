@@ -438,7 +438,10 @@ function subjectStats(sub) {
       if (gr.answers[x] !== null && gr.answers[x] !== undefined) answered++;
     });
   });
-  return { lessons: lessons.length, ready: ready, totalQ: totalQ, answered: answered, sections: sectionsOf(sub).length };
+  var secsNow = sectionsOf(sub).filter(function (sec) {
+    return (sec.lessons || []).some(function (l) { return inTerm(sub, l); });
+  }).length;
+  return { lessons: lessons.length, ready: ready, totalQ: totalQ, answered: answered, sections: secsNow };
 }
 
 /* ---------- chrome ---------- */
@@ -736,6 +739,7 @@ function renderSections(sid) {
       '</div></div>';
   }
   if (sub.note && curTerm() === 1) html += '<div class="card"><p class="note" style="font-size:13.5px">' + esc(sub.note) + '</p></div>';
+  if (sub.note_t2 && curTerm() === 2) html += '<div class="card"><p class="note" style="font-size:13.5px" dir="auto">' + esc(sub.note_t2) + '</p></div>';
   if ((curTerm() === 2 || (secs.length && allLessons(sub).length)) && scopePool(sub, subjectScope(sub)).length) {
     html += cumCardHtml(sub, subjectScope(sub), '#/s/' + esc(sub.id), true);
   }
