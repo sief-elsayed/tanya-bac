@@ -444,6 +444,8 @@ function render() {
   }
   if (p[0] === 'ideas') {
     if (p[2] === 'y') { setIdeasYear(p[3]); return renderIdeas(p[1] || null, null, null); }
+    if (p[2] === 'se' && p[3] && p[4] === 'y') { setIdeasYear(p[5]); return renderIdeas(p[1] || null, p[3], null); }
+    if (p[2] === 'sk' && p[3] && p[4] === 'y') { setIdeasYear(p[5]); return renderIdeas(p[1] || null, null, decodeURIComponent(p[3])); }
     if (p[2] === 'sk' && p[3]) { return renderIdeas(p[1] || null, null, decodeURIComponent(p[3])); }
     return renderIdeas(p[1] || null, (p[2] === 'se' && p[3]) ? p[3] : null, null);
   }
@@ -1934,13 +1936,46 @@ function renderSkillEntry(sid, eid) {
   view.innerHTML = html;
 }
 
+function ideaSectionId(sub, r) {
+  if (!sub || !r) return '';
+  var secs = sectionsOf(sub);
+  if (!secs.length) return '';
+  function has(id) {
+    return secs.some(function (x) { return x.id === id; });
+  }
+  var sk = String(r.skill || '');
+  var hay = (sk + ' ' + (r.tags || []).join(' ') + ' ' + String(r.source || '')).toLowerCase();
+  if (sub.id === 'arabic') {
+    if (sk === 'نحو' && has('nahw')) return 'nahw';
+    if (sk === 'بلاغة' && has('balagha')) return 'balagha';
+    if (sk === 'تعبير' && has('tabir')) return 'tabir';
+    if (sk === 'أدب ونصوص' && has('nusus')) return 'nusus';
+    if (has('nusus') && /أدب|نصوص|شعر|نثر/.test(hay)) return 'nusus';
+    if (has('tabir') && /تعبير|إنشاء/.test(hay)) return 'tabir';
+    if (has('balagha') && /بلاغ/.test(hay)) return 'balagha';
+    if (has('units') && /قراءة|الوحدة/.test(hay)) return 'units';
+    if (has('nahw') && /نحو|إملاء/.test(hay)) return 'nahw';
+    return '';
+  }
+  if (sub.id === 'english') {
+    if (sk === 'writing' && has('writing')) return 'writing';
+    if (sk === 'criticism' && has('novel')) return 'novel';
+    if (has('novel') && /novel|chapter|story|الرواية/.test(hay)) return 'novel';
+    if (has('units')) return 'units';
+    return '';
+  }
+  for (var i = 0; i < secs.length; i++) {
+    var t = sectionTitle(secs[i]);
+    if (t && hay.indexOf(t.toLowerCase()) >= 0) return secs[i].id;
+  }
+  return '';
+}
 function renderIdeas(sid, secId, skillId) {
   var sub = sid ? subjectById(sid) : null;
   if (sid && !sub) { go('#/ideas'); return; }
   var skills = sub ? ideaSkills(sub) : [];
   var useSkills = skills.length > 1;
   var years = sub ? ideaYears(sub) : [];
-  if (useSkills && secId) { go('#/ideas/' + sid); return; }
   var items = sid ? ideasOf(sub).map(function (r) { return { sub: sub, rule: r }; }) : allIdeas();
   items = items.filter(function (it) {
     return !YEAR_SECTIONS[it.rule.secId || ''] || inYear(it.rule);
@@ -1953,6 +1988,7 @@ function renderIdeas(sid, secId, skillId) {
       return yearOf(it.rule) === iy;
     });
   }
+  var yearItems = items.slice();
   if (skillId) {
     items = items.filter(function (it) { return it.rule.skill === skillId; });
   }
@@ -1970,9 +2006,7 @@ function renderIdeas(sid, secId, skillId) {
     }).map(function (x) { return x.it; });
   }
   if (sid && secId && sub) {
-    var secObj = sectionById(sub, secId);
-    var secTitle = secObj ? sectionTitle(secObj) : '';
-    items = items.filter(function (it) { return it.rule.sec === secTitle; });
+    items = items.filter(function (it) { return ideaSectionId(sub, it.rule) === secId; });
   }
   setTop(true, 'أهم الأفكار', sid ? (sub ? sub.name : '') : 'كل المواد');
   var hasSrc = items.some(function (it) { return !!it.rule.source; });
@@ -2001,27 +2035,37 @@ function renderIdeas(sid, secId, skillId) {
         html += '<a class="chip' + (skillId === sk ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/sk/' + encodeURIComponent(sk) + '">' + esc(skillLabel(sk)) + ' <span class="cnt">(' + ar(n) + ')</span></a>';
       });
       html += '</div>';
-    } else if (sectionsOf(sub).length) {
-      html += '<div class="filters"><a class="chip' + (!secId ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '">كل الأقسام</a>';
-      sectionsOf(sub).forEach(function (sec) {
-        var n = ideasOf(sub).filter(function (r) { return r.sec === sectionTitle(sec); }).length;
-        html += '<a class="chip' + (secId === sec.id ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/se/' + esc(sec.id) + '">' + esc(sectionTitle(sec)) + ' <span class="cnt">(' + ar(n) + ')</span></a>';
+    }
+  }
+  if (sid && sub && sectionsOf(sub).length) {
+    var secCount = {};
+    yearItems.forEach(function (it) {
+      var k = ideaSectionId(sub, it.rule);
+      if (k) secCount[k] = (secCount[k] || 0) + 1;
+    });
+    var shownSecs = sectionsOf(sub).filter(function (x) { return secCount[x.id]; });
+    if (shownSecs.length > 1) {
+      html += '<div class="filters"><a class="chip' + (!secId ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '">كل الأقسام <span class="cnt">(' + ar(yearItems.length) + ')</span></a>';
+      shownSecs.forEach(function (x) {
+        html += '<a class="chip' + (secId === x.id ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/se/' + esc(x.id) + '">' +
+          esc(sectionTitle(x)) + ' <span class="cnt">(' + ar(secCount[x.id]) + ')</span></a>';
       });
       html += '</div>';
     }
   }
   if (years.length) {
     html += '<div class="filters years">';
-    html += '<a class="chip' + (!iy ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/y/0">كل السنين</a>';
+    var ybase = '#/ideas/' + esc(sid) + (secId ? '/se/' + esc(secId) : (skillId ? '/sk/' + encodeURIComponent(skillId) : ''));
+    html += '<a class="chip' + (!iy ? ' on' : '') + '" href="' + ybase + '/y/0">كل السنين</a>';
     years.forEach(function (y) {
-      html += '<a class="chip' + (iy === y ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/y/' + y + '">' + esc(yearName(y)) + '</a>';
+      html += '<a class="chip' + (iy === y ? ' on' : '') + '" href="' + ybase + '/y/' + y + '">' + esc(yearName(y)) + '</a>';
     });
     html += '</div>';
   }
   html += '</div>';
   if (!items.length) {
-    html += '<div class="card"><div class="empty"><div class="big">' + ((iy || skillId) ? 'مفيش قواعد هنا لسه' : 'لسه مفيش قواعد') + '</div>' +
-      ((iy || skillId) ? 'مفيش مداخل مطابقة للفلتر ده. جرّب «كل السنين» أو «كل المهارات».' : 'أهم أفكار المادة هتظهر هنا أول ما تتضاف.') + '</div></div>';
+    html += '<div class="card"><div class="empty"><div class="big">' + ((iy || skillId || secId) ? 'مفيش قواعد هنا لسه' : 'لسه مفيش قواعد') + '</div>' +
+      ((iy || skillId || secId) ? 'مفيش مداخل مطابقة للفلتر ده. جرّب «كل السنين» أو «كل المهارات» أو «كل الأقسام».' : 'أهم أفكار المادة هتظهر هنا أول ما تتضاف.') + '</div></div>';
     view.innerHTML = html;
     return;
   }
