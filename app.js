@@ -43,7 +43,11 @@ function setTerm(n) {
   saveProgress();
 }
 function termSuffix() { return curTerm() === 2 ? '@t2' : ''; }
-function recKey(sid, lid) { return sid + termSuffix() + '/' + lid; }
+function recKey(sid, lid) {
+  var sub = subjectById(sid);
+  if (sub && lidShared(sub, lid)) return sid + '/' + lid;
+  return sid + termSuffix() + '/' + lid;
+}
 function secKey(sid, secId) { return 'sec:' + sid + termSuffix() + '/' + secId; }
 function termName(n) { return 'الترم ' + ((n || curTerm()) === 1 ? 'الأول' : 'التاني'); }
 function termOfLesson(sub, l) {
@@ -59,7 +63,30 @@ function termOfIdea(sub, r) {
   if (t === 2 || t === '2') return 2;
   return (+sub.term === 2) ? 2 : 1;
 }
-function inIdeaTerm(sub, r) { return termOfIdea(sub, r) === curTerm(); }
+var SHARED_SKILLS = ['reading', 'writing', 'essay'];
+function skillShared(t) { return SHARED_SKILLS.indexOf(String(t || '')) >= 0; }
+function ruleShared(r) {
+  if (!r) return false;
+  var sk = String(r.skill || '');
+  if (sk === 'grammar' || sk === 'grammar_cumulative') return true;
+  return skillShared(sk);
+}
+function lidShared(sub, lid) {
+  lid = String(lid || '');
+  if (lid.indexOf('gq/') === 0) return true;
+  if (lid.indexOf('sk/') === 0) {
+    var e = sub ? skillEntryById(sub, lid.slice(3)) : null;
+    return !!(e && skillShared(e.skill));
+  }
+  return false;
+}
+function sharedQsOf(sub) {
+  var n = grammarQs(sub).length;
+  skillQsAll(sub).forEach(function (q) { if (q && skillShared(q.type)) n++; });
+  return n;
+}
+function sharedIdeasOf(sub) { return ideasOf(sub).filter(function (r) { return ruleShared(r); }); }
+function inIdeaTerm(sub, r) { return ruleShared(r) || termOfIdea(sub, r) === curTerm(); }
 function rec(sid, lid) {
   var k = recKey(sid, lid);
   if (!PROGRESS[k] || typeof PROGRESS[k] !== 'object') PROGRESS[k] = {};
@@ -402,7 +429,7 @@ function subjectStats(sub) {
       });
     }
   });
-  if (curTerm() === 1) totalQ += grammarQs(sub).length + skillQsAll(sub).length;
+  totalQ += grammarQs(sub).length + skillQsAll(sub).filter(function (q) { return curTerm() === 1 || skillShared(q && q.type); }).length;
   var gpfx = sub.id + termSuffix();
   Object.keys(PROGRESS).forEach(function (k) {
     if (k.indexOf(gpfx + '/gq/') !== 0 && k.indexOf(gpfx + '/sk/') !== 0) return;
@@ -515,8 +542,8 @@ function termStats(sub, t) {
       });
     }
   });
-  var ide = ideasOf(sub).filter(function (r) { return termOfIdea(sub, r) === t; }).length;
-  return { lessons: ls.length, totalQ: q, answered: done, ideas: ide };
+  var ide = ideasOf(sub).filter(function (r) { return ruleShared(r) || termOfIdea(sub, r) === t; }).length;
+  return { lessons: ls.length, totalQ: q, answered: done, ideas: ide, sharedQ: sharedQsOf(sub) };
 }
 function renderSubjectsTerm2() {
   setTop(false);
@@ -533,6 +560,7 @@ function renderSubjectsTerm2() {
     var bits = [];
     if (st.lessons) bits.push(ar(st.lessons) + ' درس');
     if (st.totalQ) bits.push(ar(st.totalQ) + ' سؤال');
+    if (st.sharedQ) bits.push(ar(st.sharedQ) + ' سؤال قواعد ومهارات (مشترك)');
     if (st.ideas) bits.push(ar(st.ideas) + ' فكرة');
     if (!bits.length) bits.push('قريب');
     html += '<a class="card subject" href="#/s/' + esc(sub.id) + '">';
@@ -601,14 +629,15 @@ function renderSubjects() {
     if (st.totalQ) html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
     html += '</div></a>';
   });
-  var t2q = 0, t2l = 0;
+  var t2q = 0, t2l = 0, t2s = 0;
   (DATA.subjects || []).forEach(function (sub) {
     var s2 = termStats(sub, 2);
-    t2q += s2.totalQ; t2l += s2.lessons;
+    t2q += s2.totalQ; t2l += s2.lessons; t2s += s2.sharedQ;
   });
   html += '<a class="card subject" href="#/term/2"><div class="glyph">🌙</div><div class="body">' +
     '<div class="name">الترم الثاني</div>' +
-    '<div class="meta">' + metaLine([(t2l || t2q) ? (ar(t2l) + ' درس · ' + ar(t2q) + ' سؤال') : 'قريب', 'مواد الترم التاني لوحدها']) + '</div></div></a>';
+    '<div class="meta">' + metaLine([(t2l || t2q) ? (ar(t2l) + ' درس · ' + ar(t2q) + ' سؤال')
+      : (t2s ? ar(t2s) + ' سؤال قواعد ومهارات جاهز' : 'قريب'), 'مواد الترم التاني لوحدها']) + '</div></div></a>';
   html += '</div>';
 
   var pl = planGet();
@@ -689,17 +718,25 @@ function renderSections(sid) {
     return (sec.lessons || []).some(function (l) { return inTerm(sub, l); });
   });
   var html = '';
+  var skGroups = (curTerm() === 1 ? TYPE_ORDER : TYPE_ORDER.filter(skillShared))
+    .filter(function (t) { return skillEntriesOf(sub, t).length; });
+  var sharedHere = !!(skGroups.length || cumOf(sub).length);
   if (!secs.length) {
-    html += '<div class="card"><div class="empty"><div class="big">' + (curTerm() === 2 ? 'الترم التاني — قريب' : 'المحتوى لسه مش جاهز') + '</div>' +
-      (curTerm() === 2
-        ? 'محتوى ' + esc(sub.name) + ' للترم التاني لسه مش متنزل. هتلاقي هنا دروسه وأسئلته وأفكاره أول ما يوصل.'
-        : 'مفيش أقسام متضافة للمادة دي لحد دلوقتي.') + '</div></div>';
-    html += '<div class="card"><div class="btnrow"><a class="btn ghost" href="#/term/1">رجوع للترم الأول</a></div></div>';
-    view.innerHTML = html;
-    return;
+    if (curTerm() !== 2 || !sharedHere) {
+      html += '<div class="card"><div class="empty"><div class="big">' + (curTerm() === 2 ? 'الترم التاني — قريب' : 'المحتوى لسه مش جاهز') + '</div>' +
+        (curTerm() === 2
+          ? 'محتوى ' + esc(sub.name) + ' للترم التاني لسه مش متنزل. هتلاقي هنا دروسه وأسئلته وأفكاره أول ما يوصل.'
+          : 'مفيش أقسام متضافة للمادة دي لحد دلوقتي.') + '</div></div>';
+      html += '<div class="card"><div class="btnrow"><a class="btn ghost" href="#/term/1">رجوع للترم الأول</a></div></div>';
+      view.innerHTML = html;
+      return;
+    }
+    html += '<div class="card"><div class="empty"><div class="big">دروس الترم التاني — قريب</div>' +
+      'دروس ' + esc(sub.name) + ' للترم التاني لسه مش متنزلة. اللي تحت ده محتوى مشترك بين الترمين: قواعد الكتاب والقواعد التراكمية والمهارات.' +
+      '</div></div>';
   }
-  if (sub.note) html += '<div class="card"><p class="note" style="font-size:13.5px">' + esc(sub.note) + '</p></div>';
-  if (secs.length && allLessons(sub).length && curTerm() === 1) {
+  if (sub.note && curTerm() === 1) html += '<div class="card"><p class="note" style="font-size:13.5px">' + esc(sub.note) + '</p></div>';
+  if ((curTerm() === 2 || (secs.length && allLessons(sub).length)) && scopePool(sub, subjectScope(sub)).length) {
     html += cumCardHtml(sub, subjectScope(sub), '#/s/' + esc(sub.id), true);
   }
   html += '<div class="list">';
@@ -726,7 +763,6 @@ function renderSections(sid) {
     html += '</div></a>';
   });
   html += '</div>';
-  var skGroups = curTerm() === 1 ? TYPE_ORDER.filter(function (t) { return skillEntriesOf(sub, t).length; }) : [];
   if (skGroups.length) {
     html += '<h2 class="section">مهارات</h2><div class="list">';
     skGroups.forEach(function (t) {
@@ -740,7 +776,7 @@ function renderSections(sid) {
     html += '</div>';
   }
   html += '<div class="list">';
-  if (cumOf(sub).length && curTerm() === 1) {
+  if (cumOf(sub).length) {
     var cumN = cumOf(sub).length;
     var cumYrs = CUM_YEARS.filter(function (y) {
       return cumOf(sub).some(function (r) { return r.year === y; });
@@ -1287,7 +1323,11 @@ function mistakesStore() {
   if (!PROGRESS.mistakes || typeof PROGRESS.mistakes !== 'object') PROGRESS.mistakes = {};
   return PROGRESS.mistakes;
 }
-function mk(sid, lid, qi) { return sid + termSuffix() + '|' + lid + '|' + qi; }
+function mk(sid, lid, qi) {
+  var sub = subjectById(sid);
+  var pre = (sub && lidShared(sub, lid)) ? sid : sid + termSuffix();
+  return pre + '|' + lid + '|' + qi;
+}
 function addMistake(sid, lid, qi) { mistakesStore()[mk(sid, lid, qi)] = Date.now(); }
 function removeMistake(sid, lid, qi) { delete mistakesStore()[mk(sid, lid, qi)]; }
 function noteAnswer(sid, lid, qi, chosen, answer) {
@@ -1302,10 +1342,10 @@ function mistakeList(sidFilter) {
     var keyTerm = 1, at = sidRaw.indexOf('@t');
     var sid = sidRaw;
     if (at >= 0) { sid = sidRaw.slice(0, at); keyTerm = +sidRaw.slice(at + 2) || 1; }
-    if (keyTerm !== curTerm()) return;
     if (sidFilter && sid !== sidFilter) return;
     var sub = subjectById(sid);
     if (!sub) return;
+    if (keyTerm !== curTerm() && !lidShared(sub, lid)) return;
     var l = lessonById(sub, lid);
     if (!l) return;
     var secOfIt = sectionOfLesson(sub, lid);
@@ -1460,8 +1500,9 @@ function examPool(sid, secId, noFilter) {
       out.push({ sid: sid, lid: l.id, qi: qi, q: q, lesson: l });
     });
   });
-  if (!secId && curTerm() === 1) {
+  if (!secId) {
     virtualGroups(sub).forEach(function (g) {
+      if (curTerm() === 2 && !lidShared(sub, g.id)) return;
       var vl = virtualLesson(sub, g.id);
       if (!vl) return;
       vl.questions.forEach(function (q, i) {
@@ -1513,6 +1554,7 @@ function renderExamHome() {
   html += '<div class="list">';
   (DATA.subjects || []).forEach(function (sub) {
     var n = examPool(sub.id, null).length;
+    if (!n) return;
     html += '<a class="card subject" href="#/exam/s/' + esc(sub.id) + '"><div class="body">' +
       '<div class="name" dir="auto">' + esc(sub.name) + '</div>' +
       '<div class="meta">' + metaLine([ar(n) + ' سؤال متاح', 'امتحان ' + ar(Math.min(EXAM_N, n)) + ' سؤال']) + '</div></div></a>';
@@ -2006,6 +2048,12 @@ function renderSkillEntries(sid, skill) {
   if (!sub) { go('#/'); return; }
   var list = skillEntriesOf(sub, skill);
   setTop(true, 'مهارات ' + typeLabel(skill), sub.name);
+  if (curTerm() === 2 && !skillShared(skill)) {
+    view.innerHTML = '<div class="card"><div class="empty"><div class="big">مهارات ' + esc(typeLabel(skill)) + ' — ترم أول</div>' +
+      'المهارات دي في منهج الترم الأول بس. مهارات القراءة والكتابة والمقال موجودة في الترمين.' +
+      '</div></div><div class="card"><div class="btnrow"><a class="btn ghost" href="#/s/' + esc(sid) + '">رجوع للمادة</a></div></div>';
+    return;
+  }
   var qn = skillQsAll(sub).filter(function (q) { return q && q.type === skill; }).length;
   var html = '<div class="card"><p class="note">كل مدخل فيه الهيكل خطوة بخطوة والعبارات الجاهزة والأخطاء الشائعة ومثال إجابة كامل، وأسئلته تحته.</p>';
   html += '<div class="meta">' + metaLine([ar(list.length) + ' مدخل', qn ? ar(qn) + ' سؤال' : 'مفيش أسئلة']) + '</div>';
@@ -2033,6 +2081,12 @@ function renderSkillEntry(sid, eid) {
   var sub = subjectById(sid), e = skillEntryById(sub, eid);
   if (!sub || !e) { go(sub ? '#/s/' + sid : '#/'); return; }
   setTop(true, e.title, sub.name + ' — مهارات ' + typeLabel(e.skill));
+  if (curTerm() === 2 && !skillShared(e.skill)) {
+    view.innerHTML = '<div class="card"><div class="empty"><div class="big">المدخل ده في الترم الأول</div>' +
+      'المدخل ده من مهارات الترم الأول. مهارات القراءة والكتابة والمقال موجودة في الترمين.' +
+      '</div></div><div class="card"><div class="btnrow"><a class="btn ghost" href="#/s/' + esc(sid) + '">رجوع للمادة</a></div></div>';
+    return;
+  }
   var qs = skillQsOfEntry(sub, eid);
   var html = '<div class="card">';
   if (e.title_ar) html += '<div class="arline artitle" dir="auto">' + esc(e.title_ar) + '</div>';
@@ -2108,6 +2162,10 @@ function renderIdeas(sid, secId, skillId) {
   var sub = sid ? subjectById(sid) : null;
   if (sid && !sub) { go('#/ideas'); return; }
   var skills = sub ? ideaSkills(sub) : [];
+  var skillCnt = {};
+  if (sub) ideasOf(sub).forEach(function (r) {
+    if (r.skill && inIdeaTerm(sub, r)) skillCnt[r.skill] = (skillCnt[r.skill] || 0) + 1;
+  });
   var useSkills = skills.length > 1;
   var secDriven = !!(sub && sub.id === 'arabic' && sectionsOf(sub).length);
   var showSkills = useSkills && !(secDriven && !skillId);
@@ -2178,7 +2236,7 @@ function renderIdeas(sid, secId, skillId) {
     if (showSkills) {
       html += '<div class="filters"><a class="chip' + (!skillId ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '">كل المهارات</a>';
       skills.forEach(function (sk) {
-        var n = ideasOf(sub).filter(function (r) { return r.skill === sk; }).length;
+        var n = skillCnt[sk] || 0;
         html += '<a class="chip' + (skillId === sk ? ' on' : '') + '" href="#/ideas/' + esc(sid) + '/sk/' + encodeURIComponent(sk) + '">' + esc(skillLabel(sk)) + ' <span class="cnt">(' + ar(n) + ')</span></a>';
       });
       html += '</div>';
@@ -2225,7 +2283,7 @@ function renderIdeas(sid, secId, skillId) {
       g = it.sub.name;
     } else if (showSkills && it.rule.skill) {
       g = skillLabel(it.rule.skill);
-      gN = ideasOf(sub).filter(function (r) { return r.skill === it.rule.skill; }).length;
+      gN = skillCnt[it.rule.skill] || 0;
     } else if (sectionsOf(sub).length) {
       var sId = ideaSectionId(sub, it.rule);
       var sObj = sId ? sectionById(sub, sId) : null;
