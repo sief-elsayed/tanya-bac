@@ -120,7 +120,7 @@ function scopePool(sub, scope, noFilter) {
       out.push({ lid: l.id, qi: qi });
     });
   });
-  if (picked.length === scopeLessons(sub, scope).length) {
+  if (scope.id === SUBJ_SCOPE && picked.length === scopeLessons(sub, scope).length) {
     virtualGroups(sub).forEach(function (g) {
       var vl = virtualLesson(sub, g.id);
       if (!vl) return;
