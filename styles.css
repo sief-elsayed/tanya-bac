@@ -190,3 +190,15 @@ body.hide-ar .arline { display: none !important; }
 .arbtn-sep { opacity: .5; }
 .subunit { font-size: 13.5px; font-weight: 700; color: var(--muted, #777); margin: 14px 4px 4px; }
 .subunit .cnt { font-weight: 500; opacity: .8; }
+
+/* lesson audio (اسمع الشرح) */
+.audio{padding:10px 12px}
+.audio .arow{display:flex;align-items:center;gap:10px}
+.audio .abtn{flex:0 0 auto;border:0;background:var(--brand);color:#fff;border-radius:12px;padding:8px 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.audio .atime{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.audio .arates{display:flex;gap:6px;margin-top:8px}
+.audio .rate{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:3px 10px;font:inherit;font-size:12.5px;cursor:pointer}
+.audio .rate.on{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.audio.playing{position:fixed;left:8px;right:8px;bottom:8px;z-index:60;margin:0;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 8px 26px rgba(23,36,44,.22)}
+.audio.playing .arates{margin:0}
+body.audio-playing{padding-bottom:104px}

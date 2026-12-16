@@ -467,6 +467,7 @@ function go(hash) { location.hash = hash; }
 
 function render() {
   if (!DATA) return;
+  if (CUR_AUDIO) { try { CUR_AUDIO.pause(); } catch (e) {} CUR_AUDIO = null; }
   applyArPref();
   stopExamClock();
   var p = parts();
@@ -870,6 +871,77 @@ function renderLessons(sid, secId) {
   view.innerHTML = html;
 }
 
+/* ---------- lesson audio (اسمع الشرح) ---------- */
+var AUDIO_RATE_KEY = 'bacAudioRate';
+var CUR_AUDIO = null;
+function audioRate() {
+  var v = 1;
+  try { v = parseFloat(sessionStorage.getItem(AUDIO_RATE_KEY) || '1'); } catch (e) {}
+  return (v === 1.25 || v === 1.5) ? v : 1;
+}
+function setAudioRate(r) { try { sessionStorage.setItem(AUDIO_RATE_KEY, String(r)); } catch (e) {} }
+function audioFor(lesson) {
+  var m = (DATA.meta && DATA.meta.audio) || {};
+  return (lesson && m[lesson.id]) || '';
+}
+function audioCardHtml(lesson) {
+  var src = audioFor(lesson);
+  if (!src) return '';
+  var r = audioRate();
+  var rates = [[1, '1×'], [1.25, '1.25×'], [1.5, '1.5×']];
+  var html = '<div class="card audio" id="acard"><div class="arow">' +
+    '<button class="abtn" id="aplay" type="button">▶ اسمع الشرح</button>' +
+    '<span class="atime" id="atime" dir="ltr">0:00</span></div><div class="arates" id="arates">';
+  rates.forEach(function (x) {
+    html += '<button class="rate' + (r === x[0] ? ' on' : '') + '" data-rate="' + x[0] + '" type="button">' + x[1] + '</button>';
+  });
+  html += '</div><audio id="alesson" preload="metadata" src="' + esc(src) + '"></audio></div>';
+  return html;
+}
+function bindAudio() {
+  var a = document.getElementById('alesson');
+  if (!a) return;
+  CUR_AUDIO = a;
+  var card = document.getElementById('acard');
+  var btn = document.getElementById('aplay');
+  var time = document.getElementById('atime');
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    t = Math.round(t);
+    var m = Math.floor(t / 60), sec = t % 60;
+    return m + ':' + (sec < 10 ? '0' + sec : String(sec));
+  }
+  function label() {
+    btn.textContent = a.paused ? '▶ اسمع الشرح' : '⏸ وقف مؤقت';
+    card.classList.toggle('playing', !a.paused);
+    document.body.classList.toggle('audio-playing', !a.paused);
+  }
+  function clock() { time.textContent = fmt(a.currentTime) + ' / ' + fmt(a.duration); }
+  a.playbackRate = audioRate();
+  btn.addEventListener('click', function () {
+    if (a.paused) { a.play().catch(function () {}); } else { a.pause(); }
+    label();
+  });
+  a.addEventListener('timeupdate', clock);
+  a.addEventListener('loadedmetadata', clock);
+  a.addEventListener('durationchange', clock);
+  a.addEventListener('play', label);
+  a.addEventListener('pause', label);
+  a.addEventListener('ended', function () { label(); });
+  Array.prototype.forEach.call(document.querySelectorAll('#arates .rate'), function (b) {
+    b.addEventListener('click', function () {
+      var v = parseFloat(b.getAttribute('data-rate')) || 1;
+      setAudioRate(v);
+      a.playbackRate = v;
+      Array.prototype.forEach.call(document.querySelectorAll('#arates .rate'), function (x) {
+        x.classList.toggle('on', x === b);
+      });
+    });
+  });
+  label();
+  clock();
+}
+
 function renderLesson(sid, lid) {
   var sub = subjectById(sid), lesson = lessonById(sub, lid);
   if (!sub || !lesson) { go('#/'); return; }
@@ -889,6 +961,8 @@ function renderLesson(sid, lid) {
     var partTxt = lesson.part ? ('الجزء ' + (lesson.part === 1 ? 'الأول' : 'التاني') + ' · ') : '';
     html += '<p class="note" style="margin:0 4px 10px">الدرس ده في الكتاب: ' + partTxt + 'ص ' + esc(ar(lesson.page)) + '</p>';
   }
+
+  html += audioCardHtml(lesson);
 
   if (lesson.summary || lesson.summary_ar) {
     html += '<div class="card"><h2>خلاصة الدرس</h2>';
@@ -953,6 +1027,7 @@ function renderLesson(sid, lid) {
     html += '<a class="btn ghost" style="margin-top:4px" href="' + esc(lesson.video.url) + '" target="_blank" rel="noopener noreferrer">شوف الفيديو: ' + esc(vt) + esc(vc) + '</a>';
   }
   view.innerHTML = html;
+  bindAudio();
   var arBtn = document.getElementById('arToggle');
   if (arBtn) arBtn.addEventListener('click', function () { setShowAr(!showAr()); render(); });
 }
