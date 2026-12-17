@@ -544,6 +544,8 @@ function upHash() {
       return sec ? '#/s/' + p[1] + '/se/' + sec.id : '#/s/' + p[1];
     }
     if (p[2] === 'c' && p[3]) return '#/s/' + p[1] + '/cum';
+    /* inside a section drill or the section picker the parent is the section */
+    if (p[2] === 'se' && p[3] && p[4]) return '#/s/' + p[1] + '/se/' + p[3];
     if (p[2] === 'e' && p[3] && sub) {
       var ent = skillEntryById(sub, decodeURIComponent(p[3]));
       return ent && ent.skill ? '#/s/' + p[1] + '/sk/' + encodeURIComponent(ent.skill) : '#/s/' + p[1];
