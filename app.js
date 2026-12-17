@@ -557,7 +557,7 @@ function upHash() {
     return subV ? virtualHome(subV, p[2] + '/' + decodeURIComponent(p[3])) : '#/';
   }
   if (p[0] === 'mistakes') return p.length > 1 ? '#/mistakes' : '#/';
-  if (p[0] === 'exam') return (p[1] && p[1] !== 'run') ? '#/exam' : '#/';
+  if (p[0] === 'exam') return p[1] ? '#/exam' : '#/';
   return '#/';
 }
 /* opened straight on a lesson or a question? put the home screen underneath it
