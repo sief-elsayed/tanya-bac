@@ -17,6 +17,45 @@ var topSub = document.getElementById('topSub');
 var backBtn = document.getElementById('backBtn');
 var netbar = document.getElementById('netbar');
 
+/* ---------- motion: entrance, navigation, tap ---------- */
+var RMQ = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+function reducedMotion() { return !!(RMQ && RMQ.matches); }
+var bootEl = document.getElementById('boot');
+var BOOT_T0 = Date.now();
+var PAINTED = false;
+
+function fadeIn() {
+  if (!view || reducedMotion()) return;
+  view.classList.remove('enter');
+  void view.offsetWidth; /* restart the animation on every navigation */
+  view.classList.add('enter');
+}
+function dropBoot() {
+  if (!bootEl) return;
+  var el = bootEl; bootEl = null;
+  el.classList.add('out');
+  var kill = function () { if (el.parentNode) el.parentNode.removeChild(el); };
+  if (reducedMotion()) return kill();
+  var gone = false;
+  var fin = function () { if (gone) return; gone = true; kill(); };
+  el.addEventListener('transitionend', fin);
+  setTimeout(fin, 420); /* fallback if the transition never reports */
+}
+function hideBoot() {
+  if (!bootEl) return;
+  var wait = Math.max(0, 240 - (Date.now() - BOOT_T0));
+  setTimeout(dropBoot, wait);
+}
+function entered() {
+  if (PAINTED) return;
+  PAINTED = true;
+  if (bootEl) hideBoot(); else fadeIn();
+}
+/* if the content is slow, let the overlay go and show the placeholders instead */
+setTimeout(function () { hideBoot(); }, 850);
+/* iOS only fires :active when the page listens for touch */
+document.addEventListener('touchstart', function () {}, { passive: true });
+
 function esc(s) {
   return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
     return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -551,7 +590,7 @@ function render() {
   }
   return renderSubjects();
 }
-window.addEventListener('hashchange', function () { render(); window.scrollTo(0, 0); });
+window.addEventListener('hashchange', function () { render(); window.scrollTo(0, 0); fadeIn(); });
 
 /* ---------- screens ---------- */
 function termStats(sub, t) {
@@ -2484,6 +2523,7 @@ function boot() {
       DATA = json;
       try { localStorage.setItem(K_DATA, JSON.stringify(json)); } catch (e) {}
       render();
+      entered();
     })
     .catch(function () {
       var cached = null;
@@ -2492,8 +2532,10 @@ function boot() {
         DATA = JSON.parse(cached);
         offlineCopy = true;
         render();
+        entered();
       } else {
         view.innerHTML = '<div class="card"><div class="empty"><div class="big">محتاج نت أول مرة</div>افتح التطبيق والنت شغال مرة واحدة، وبعدها هيشتغل من غير نت.</div></div>';
+        entered();
       }
     });
 }
