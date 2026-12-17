@@ -46,9 +46,14 @@ function termSuffix() { return curTerm() === 2 ? '@t2' : ''; }
 function recKey(sid, lid) {
   var sub = subjectById(sid);
   if (sub && lidShared(sub, lid)) return sid + '/' + lid;
+  if (sub && secShared(sectionOfLesson(sub, lid))) return sid + '/' + lid;
   return sid + termSuffix() + '/' + lid;
 }
-function secKey(sid, secId) { return 'sec:' + sid + termSuffix() + '/' + secId; }
+function secKey(sid, secId) {
+  var sub = subjectById(sid);
+  if (sub && secShared(sectionById(sub, secId))) return 'sec:' + sid + '/' + secId;
+  return 'sec:' + sid + termSuffix() + '/' + secId;
+}
 function termName(n) { return 'الترم ' + ((n || curTerm()) === 1 ? 'الأول' : 'التاني'); }
 function termOfLesson(sub, l) {
   var t = l && l.term;
@@ -56,7 +61,13 @@ function termOfLesson(sub, l) {
   if (t === 2 || t === '2') return 2;
   return (+sub.term === 2) ? 2 : 1;
 }
-function inTerm(sub, l) { return termOfLesson(sub, l) === curTerm(); }
+function secShared(sec) { return !!(sec && sec.shared); }
+function lessonShared(sub, l) {
+  if (!l) return false;
+  if (l.shared) return true;
+  return secShared(sectionOfLesson(sub, l.id));
+}
+function inTerm(sub, l) { return lessonShared(sub, l) || termOfLesson(sub, l) === curTerm(); }
 function termOfIdea(sub, r) {
   var t = r && r.term;
   if (t === 1 || t === '1') return 1;
@@ -86,7 +97,7 @@ function sharedQsOf(sub) {
   return n;
 }
 function sharedIdeasOf(sub) { return ideasOf(sub).filter(function (r) { return ruleShared(r); }); }
-function inIdeaTerm(sub, r) { return ruleShared(r) || termOfIdea(sub, r) === curTerm(); }
+function inIdeaTerm(sub, r) { return ruleShared(r) || !!(r && r.shared) || termOfIdea(sub, r) === curTerm(); }
 function rec(sid, lid) {
   var k = recKey(sid, lid);
   if (!PROGRESS[k] || typeof PROGRESS[k] !== 'object') PROGRESS[k] = {};
@@ -260,7 +271,7 @@ function lessonsOfTerm(sub, t) {
   var out = [];
   if (secs.length) secs.forEach(function (sec) { (sec.lessons || []).forEach(function (l) { out.push(l); }); });
   else out = (sub && sub.lessons) || [];
-  return out.filter(function (l) { return termOfLesson(sub, l) === t; });
+  return out.filter(function (l) { return termOfLesson(sub, l) === t || (t === 2 && lessonShared(sub, l)); });
 }
 function hasTermContent(sub, t) {
   if (lessonsOfTerm(sub, t).length) return true;
@@ -541,18 +552,25 @@ window.addEventListener('hashchange', function () { render(); window.scrollTo(0,
 /* ---------- screens ---------- */
 function termStats(sub, t) {
   var ls = lessonsOfTerm(sub, t);
-  var q = 0, done = 0;
+  var own = 0, ownQ = 0, shL = 0, shQ = 0, done = 0;
   ls.forEach(function (l) {
-    q += questionsOf(l).length;
-    var r = PROGRESS[sub.id + (t === 2 ? '@t2' : '') + '/' + l.id];
+    var n = questionsOf(l).length;
+    if (t === 2 && lessonShared(sub, l)) { shL++; shQ += n; }
+    else { own++; ownQ += n; }
+    var r = PROGRESS[recKey(sub.id, l.id)];
     if (r && r.answers) {
       Object.keys(r.answers).forEach(function (k) {
         if (r.answers[k] !== null && r.answers[k] !== undefined) done++;
       });
     }
   });
-  var ide = ideasOf(sub).filter(function (r) { return ruleShared(r) || termOfIdea(sub, r) === t; }).length;
-  return { lessons: ls.length, totalQ: q, answered: done, ideas: ide, sharedQ: sharedQsOf(sub) };
+  var ide = 0, shIde = 0;
+  ideasOf(sub).forEach(function (r) {
+    if (ruleShared(r) || !!(r && r.shared)) shIde++;
+    else if (termOfIdea(sub, r) === t) ide++;
+  });
+  return { lessons: own, totalQ: ownQ, answered: done, ideas: ide, sharedIdeas: shIde,
+           sharedLessons: shL, sharedLessonQ: shQ, sharedQ: sharedQsOf(sub) };
 }
 function renderSubjectsTerm2() {
   setTop(false);
@@ -565,12 +583,14 @@ function renderSubjectsTerm2() {
   html += '<h2 class="section">مواد الترم التاني</h2><div class="list">';
   (DATA.subjects || []).forEach(function (sub) {
     var st = termStats(sub, 2);
-    if (st.lessons || st.totalQ || st.ideas) any = true;
+    if (st.lessons || st.totalQ || st.ideas || st.sharedLessons || st.sharedIdeas) any = true;
     var bits = [];
     if (st.lessons) bits.push(ar(st.lessons) + ' درس');
     if (st.totalQ) bits.push(ar(st.totalQ) + ' سؤال');
+    if (st.sharedLessons) bits.push(ar(st.sharedLessons) + ' درس و' + ar(st.sharedLessonQ) + ' سؤال تراكمي (مشترك)');
     if (st.sharedQ) bits.push(ar(st.sharedQ) + ' سؤال قواعد ومهارات (مشترك)');
     if (st.ideas) bits.push(ar(st.ideas) + ' فكرة');
+    if (st.sharedIdeas) bits.push(ar(st.sharedIdeas) + ' فكرة تراكمية');
     if (!bits.length) bits.push('قريب');
     html += '<a class="card subject" href="#/s/' + esc(sub.id) + '">';
     html += '<div class="glyph">' + esc(GLYPHS[sub.id] || sub.name.slice(0, 1)) + '</div>';
@@ -726,6 +746,10 @@ function renderSections(sid) {
   var secs = sectionsOf(sub).filter(function (sec) {
     return (sec.lessons || []).some(function (l) { return inTerm(sub, l); });
   });
+  if (curTerm() === 2) {
+    secs = secs.filter(function (sec) { return !secShared(sec); })
+               .concat(secs.filter(function (sec) { return secShared(sec); }));
+  }
   var html = '';
   var skGroups = (curTerm() === 1 ? TYPE_ORDER : TYPE_ORDER.filter(skillShared))
     .filter(function (t) { return skillEntriesOf(sub, t).length; });
@@ -767,6 +791,7 @@ function renderSections(sid) {
     html += '<a class="card lesson" href="#/s/' + esc(sub.id) + '/se/' + esc(sec.id) + '">';
     html += '<div class="num">' + ar(i + 1) + '</div>';
     html += '<div class="body"><div class="title" dir="auto">' + esc(sectionTitle(sec) || sec.id) + '</div>';
+    if (secShared(sec) && curTerm() === 2) html += '<div class="meta" style="font-size:12.5px;color:var(--muted)">تراكمي — نفس دروس الترم الأول، مش محتوى جديد</div>';
     if (sec.summary) html += '<div class="meta" style="font-size:12.5px;color:var(--muted)" dir="auto">' + esc(sec.summary) + '</div>';
     html += '<div class="meta">' + meta + '</div>';
     if (totalQ) html += '<div class="bar"><i style="width:' + pct + '%"></i></div>';
@@ -1409,7 +1434,7 @@ function mistakesStore() {
 }
 function mk(sid, lid, qi) {
   var sub = subjectById(sid);
-  var pre = (sub && lidShared(sub, lid)) ? sid : sid + termSuffix();
+  var pre = (sub && (lidShared(sub, lid) || secShared(sectionOfLesson(sub, lid)))) ? sid : sid + termSuffix();
   return pre + '|' + lid + '|' + qi;
 }
 function addMistake(sid, lid, qi) { mistakesStore()[mk(sid, lid, qi)] = Date.now(); }
@@ -1860,7 +1885,7 @@ function planClear() {
 function planLessons() {
   var out = [];
   (DATA.subjects || []).forEach(function (sub) {
-    lessonsOfTerm(sub, curTerm()).forEach(function (l) {
+    lessonsOfTerm(sub, curTerm()).filter(function (l) { return !(curTerm() === 2 && lessonShared(sub, l)); }).forEach(function (l) {
       var bank = questionsOf(l).length;
       if (!bank) return;
       var r = PROGRESS[recKey(sub.id, l.id)];
