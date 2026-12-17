@@ -253,7 +253,11 @@ function subjectById(id) {
   return s.length ? s[0] : null;
 }
 function sectionsOf(sub) { return (sub && sub.sections) || []; }
-function sectionTitle(sec) { return (sec && (sec.title || sec.name)) || ''; }
+function sectionTitle(sec) {
+  var t = (sec && (sec.title || sec.name)) || '';
+  if (t && secShared(sec)) return t + ' (تراكمي)';
+  return t;
+}
 function allLessons(sub) {
   var secs = sectionsOf(sub);
   var out = [];
