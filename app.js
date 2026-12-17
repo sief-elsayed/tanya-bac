@@ -538,9 +538,12 @@ function upHash() {
     var sub = subjectById(p[1]);
     if (p[2] === 'l' && p[3] && sub) {
       if (p[3].indexOf('gq/') === 0 || p[3].indexOf('sk/') === 0) return virtualHome(sub, p[3]);
+      /* inside a question, a result or a filter the parent is the lesson itself */
+      if (p[4]) return '#/s/' + p[1] + '/l/' + p[3];
       var sec = sectionOfLesson(sub, p[3]);
       return sec ? '#/s/' + p[1] + '/se/' + sec.id : '#/s/' + p[1];
     }
+    if (p[2] === 'c' && p[3]) return '#/s/' + p[1] + '/cum';
     if (p[2] === 'e' && p[3] && sub) {
       var ent = skillEntryById(sub, decodeURIComponent(p[3]));
       return ent && ent.skill ? '#/s/' + p[1] + '/sk/' + encodeURIComponent(ent.skill) : '#/s/' + p[1];
