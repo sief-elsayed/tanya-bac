@@ -242,3 +242,11 @@ a.card:active{ transform:scale(.985); filter:brightness(.985); }
   a.card,.btn,.opt,.chip,.back{ transition:none !important; }
   a.card:active,.btn:active,.opt:active,.chip:active,.back:active{ transform:none; filter:none; }
 }
+.homebtn{
+  flex:0 0 auto;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand);cursor:pointer;display:grid;place-items:center;padding:0;
+  margin-inline-start:auto;
+}
+.homebtn:active{transform:scale(.96);filter:brightness(.97)}
+.topbar-titles{flex:1 1 auto}
+@media (prefers-reduced-motion: reduce){ .homebtn:active{transform:none;filter:none} }

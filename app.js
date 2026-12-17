@@ -511,13 +511,60 @@ function setTop(show, title, sub) {
   topSub.textContent = sub || '';
   topTitle.dir = 'auto'; topSub.dir = 'auto';
 }
-backBtn.addEventListener('click', function () { history.back(); });
+backBtn.addEventListener('click', function () {
+  var up = upHash();
+  if (up) { go(up); return; }
+  history.back();
+});
+var homeBtn = document.getElementById('homeBtn');
+if (homeBtn) homeBtn.addEventListener('click', function () { go('#/'); });
 
 /* ---------- routing ---------- */
 function parts() {
   return location.hash.replace(/^#/, '').split('/').filter(Boolean);
 }
 function go(hash) { location.hash = hash; }
+/* action routes (again / go / leave) must not leave a history entry behind,
+   otherwise the back button lands on the action and the app bounces forward again */
+function replaceGo(hash) {
+  var h = String(hash || '').replace(/^#/, '');
+  try { location.replace('#' + h); } catch (e) { location.hash = h; }
+}
+/* one level up from wherever the student is: the parent screen, always */
+function upHash() {
+  var p = parts();
+  if (!p.length) return null;
+  if (p[0] === 's' && p[1]) {
+    var sub = subjectById(p[1]);
+    if (p[2] === 'l' && p[3] && sub) {
+      if (p[3].indexOf('gq/') === 0 || p[3].indexOf('sk/') === 0) return virtualHome(sub, p[3]);
+      var sec = sectionOfLesson(sub, p[3]);
+      return sec ? '#/s/' + p[1] + '/se/' + sec.id : '#/s/' + p[1];
+    }
+    if (p[2] === 'e' && p[3] && sub) {
+      var ent = skillEntryById(sub, decodeURIComponent(p[3]));
+      return ent && ent.skill ? '#/s/' + p[1] + '/sk/' + encodeURIComponent(ent.skill) : '#/s/' + p[1];
+    }
+    return '#/';
+  }
+  if (p[0] === 'vq' && p[1] && p[2] && p[3]) {
+    var subV = subjectById(p[1]);
+    return subV ? virtualHome(subV, p[2] + '/' + decodeURIComponent(p[3])) : '#/';
+  }
+  if (p[0] === 'mistakes') return p.length > 1 ? '#/mistakes' : '#/';
+  if (p[0] === 'exam') return (p[1] && p[1] !== 'run') ? '#/exam' : '#/';
+  return '#/';
+}
+/* opened straight on a lesson or a question? put the home screen underneath it
+   in the history so the phone's back button leaves the screen instead of the app */
+function seedHomeEntry() {
+  var h = location.hash;
+  if (!h || h === '#' || h === '#/') return;
+  try {
+    history.replaceState(null, '', location.pathname + location.search);
+    history.pushState(null, '', h);
+  } catch (e) {}
+}
 
 function render() {
   if (!DATA) return;
@@ -528,7 +575,7 @@ function render() {
   if (p[0] === 's' && p[2] === 'l' && p[4] === 'again') {
     var subA = subjectById(p[1]), lesA = lessonById(subA, p[3]);
     if (subA && lesA) startAttempt(subA, lesA);
-    return go('#/s/' + p[1] + '/l/' + p[3] + '/q/0');
+    return replaceGo('#/s/' + p[1] + '/l/' + p[3] + '/q/0');
   }
   if (p[0] === 's' && p[2] === 'l' && p[4] === 'q') return renderQuestion(p[1], p[3], parseInt(p[5], 10) || 0);
   if (p[0] === 's' && p[2] === 'l' && p[4] === 'r') return renderResult(p[1], p[3]);
@@ -537,7 +584,7 @@ function render() {
   if (p[0] === 's' && p[2] === 'se' && p[4] === 'c' && p[5] === 'again') {
     var subC = subjectById(p[1]), secC = sectionById(subC, p[3]);
     if (subC && secC) startSectionAttempt(subC, secC);
-    return go('#/s/' + p[1] + '/se/' + p[3] + '/c/q/0');
+    return replaceGo('#/s/' + p[1] + '/se/' + p[3] + '/c/q/0');
   }
   if (p[0] === 'vq') {
     if (p[4] === 'q') return renderVQ(p[1], p[2], decodeURIComponent(p[3] || ''), parseInt(p[5], 10) || 0);
@@ -553,7 +600,7 @@ function render() {
   if (p[0] === 's' && p[2] === 'c' && p[3] === 'again') {
     var subJ = subjectById(p[1]);
     if (subJ) startScopeAttempt(subJ, subjectScope(subJ));
-    return go('#/s/' + p[1] + '/c/q/0');
+    return replaceGo('#/s/' + p[1] + '/c/q/0');
   }
   if (p[0] === 's' && p[2] === 'c' && p[3] === 'q') return renderCumQuestion(p[1], SUBJ_SCOPE, parseInt(p[4], 10) || 0);
   if (p[0] === 's' && p[2] === 'c' && p[3] === 'r') return renderCumResult(p[1], SUBJ_SCOPE);
@@ -564,7 +611,7 @@ function render() {
   if (p[0] === 's' && p[2] === 'se') return renderLessons(p[1], p[3]);
   if (p[0] === 's') return renderLessons(p[1]);
   if (p[0] === 'mistakes') {
-    if (p[1] === 'again') { startBoxAttempt(); return go('#/mistakes/q/0'); }
+    if (p[1] === 'again') { startBoxAttempt(); return replaceGo('#/mistakes/q/0'); }
     if (p[1] === 'q') return renderBoxQuestion(parseInt(p[2], 10) || 0);
     if (p[1] === 'r') return renderBoxResult();
     return renderMistakes();
@@ -582,10 +629,10 @@ function render() {
     if (p[1] === 's' && p[2] && p[3] === 't') { applyType('exam', p[2], null, p[4]); return renderExamScopes(p[2]); }
     if (p[1] === 's' && p[2] && p[3] === 'y') { setYearFilter(p[4]); return renderExamScopes(p[2]); }
     if (p[1] === 's' && p[2]) return renderExamScopes(p[2]);
-    if (p[1] === 'go' && p[2]) { startExam(p[2], p[3] || null); return go('#/exam/run/q/0'); }
+    if (p[1] === 'go' && p[2]) { startExam(p[2], p[3] || null); return replaceGo('#/exam/run/q/0'); }
     if (p[1] === 'run' && p[2] === 'q') return renderExamQuestion(parseInt(p[3], 10) || 0);
     if (p[1] === 'run' && p[2] === 'r') return renderExamResult();
-    if (p[1] === 'leave') { clearExam(); return go('#/exam'); }
+    if (p[1] === 'leave') { clearExam(); return replaceGo('#/exam'); }
     return renderExamHome();
   }
   return renderSubjects();
@@ -2164,15 +2211,15 @@ function renderVQ(sid, kind, vid, pos) {
   var sub = subjectById(sid);
   var lid = kind + '/' + vid;
   var vl = sub ? virtualLesson(sub, lid) : null;
-  if (!vl) { go(sub ? '#/s/' + sid : '#/'); return; }
+  if (!vl) { replaceGo(sub ? '#/s/' + sid : '#/'); return; }
   var bank = vl.questions;
   var back = virtualHome(sub, lid);
   var r0 = rec(sub.id, vl.id);
   if (r0.attempt && attemptFinished(r0.attempt)) r0.attempt = null;
   var a = attemptOf(sub, vl, true);
-  if (!a) { go(back); return; }
+  if (!a) { replaceGo(back); return; }
   if (pos < 0) pos = 0;
-  if (pos >= a.qs.length) { go(back); return; }
+  if (pos >= a.qs.length) { replaceGo(back); return; }
   a.pos = pos;
   saveProgress();
   var qi = a.qs[pos], q = bank[qi];
@@ -2512,6 +2559,7 @@ window.addEventListener('offline', netState);
 /* ---------- boot ---------- */
 function boot() {
   netState();
+  seedHomeEntry();
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
       navigator.serviceWorker.register('./sw.js').catch(function () {});
