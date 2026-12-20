@@ -1,12 +1,12 @@
-var CACHE = 'bac-shell-v64';
+var CACHE = 'bac-shell-v65';
 var AUDIO_CACHE = 'bac-audio-v1';
 var AUDIO_MAX_FILES = 40;
 var AUDIO_MAX_BYTES = 45 * 1024 * 1024;
 var ASSETS = [
   './',
   './index.html',
-  './styles.css?v=64',
-  './app.js?v=64',
+  './styles.css?v=65',
+  './app.js?v=65',
   './manifest.json',
   './data/content.json',
   './icons/icon-192.png',

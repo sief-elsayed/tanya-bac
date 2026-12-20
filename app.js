@@ -1062,6 +1062,18 @@ function bindAudio() {
   clock();
 }
 
+/* the fixed book rules of a lesson's unit, shown at the end of the lesson */
+function lessonUnitNo(lesson) {
+  if (lesson && lesson.unit) return parseInt(lesson.unit, 10) || null;
+  var m = /unit\s*(\d+)/i.exec((lesson && lesson.title) || '');
+  return m ? parseInt(m[1], 10) : null;
+}
+function bookRulesOfUnit(sub, n) {
+  if (!sub || !n) return [];
+  var pre = 'u' + n + '-';
+  return ideasOf(sub).filter(function (r) { return String(r.id || '').indexOf(pre) === 0; });
+}
+
 function renderLesson(sid, lid) {
   var sub = subjectById(sid), lesson = lessonById(sub, lid);
   if (!sub || !lesson) { go('#/'); return; }
@@ -1146,8 +1158,17 @@ function renderLesson(sid, lid) {
     var vc = lesson.video.channel ? (' — ' + lesson.video.channel) : '';
     html += '<a class="btn ghost" style="margin-top:4px" href="' + esc(lesson.video.url) + '" target="_blank" rel="noopener noreferrer">شوف الفيديو: ' + esc(vt) + esc(vc) + '</a>';
   }
+  var uNo = lessonUnitNo(lesson);
+  var uRules = bookRulesOfUnit(sub, uNo);
+  if (uRules.length) {
+    html += '<h2 class="section">قواعد الوحدة ' + ar(uNo) + ' الثابتة</h2>';
+    html += '<p class="note" style="margin:0 4px 10px;font-size:13px">القواعد الثابتة اللي الوحدة دي بتتقفل بيها، وبتتسأل في الامتحان. دوس على أي قاعدة تتفتح لك بتفاصيلها وأسئلتها.</p>';
+    uRules.forEach(function (r) { html += ruleCard(sub, r, false); });
+    html += '<div class="btnrow"><a class="btn ghost" href="#/ideas/' + esc(sub.id) + '/sk/grammar">كل قواعد المنهج في مكان واحد</a></div>';
+  }
   view.innerHTML = html;
   bindAudio();
+  bindRuleToggles();
   var arBtn = document.getElementById('arToggle');
   if (arBtn) arBtn.addEventListener('click', function () { setShowAr(!showAr()); render(); });
 }
