@@ -358,6 +358,65 @@ function skillBadge(l) {
   var t = lessonSkillLabel(l);
   return t ? '<span class="chip skill" dir="auto">' + esc(t) + '</span>' : '';
 }
+/* ---------- where a question actually comes from ---------- */
+var GRADE_SHORT = { 'الأول': 'أولى', 'الثاني': 'تانية', 'الثالث': 'تالتة' };
+function gradeShort(text) {
+  var m = /الصف\s+(الأول|الثاني|الثالث)\s+(الثانوي|الإعدادي)/.exec(String(text || ''));
+  if (!m) return '';
+  var stage = m[2] === 'الثانوي' ? 'ثانوي' : (m[2] === 'الإعدادي' ? 'إعدادي' : m[2]);
+  return (GRADE_SHORT[m[1]] || m[1]) + ' ' + stage;
+}
+function bookShortName(text) {
+  var t = String(text || '');
+  if (t.indexOf('نحو') > -1 || t.indexOf('النحو') > -1) return 'نحو';
+  if (t.indexOf('بلاغة') > -1 || t.indexOf('البلاغة') > -1) return 'بلاغة';
+  if (t.indexOf('الإنجليزية') > -1 || t.indexOf('الانجليزية') > -1) return 'إنجليزي';
+  if (t.indexOf('كتاب التلاميذ') > -1) return 'كتاب التلاميذ';
+  if (t.indexOf('اللغة العربية') > -1 || t.indexOf('عربي') > -1) return 'عربي';
+  return 'كتاب الوزارة';
+}
+/* a question counts as book-sourced only when the data records a book AND a page */
+function bookOf(q) {
+  if (!q || q.origin === 'ministry') return null;
+  var page = (q.page !== undefined && q.page !== null && q.page !== '') ? String(q.page) : '';
+  var src = String(q.src || '');
+  var source = String(q.source || '');
+  var parts = source.split('—').map(function (s) { return s.trim(); }).filter(Boolean);
+  if (!page && parts.length > 1) {
+    var m = /^ص\s*([0-9\u0660-\u0669]+(?:\s*-\s*[0-9\u0660-\u0669]+)?)$/.exec(parts[parts.length - 1]);
+    if (m) page = m[1];
+  }
+  if (!page) return null;
+  var book = '';
+  var paren = /\(([^)]+)\)/.exec(src);
+  if (paren) book = paren[1];
+  else if (src && src !== 'ministry') book = src;
+  else if (parts.length) book = parts[0];
+  if (!book) return null;
+  book = book.replace(/\s*-\s*ص\s*[0-9\u0660-\u0669]+\s*$/, '').trim();
+  if (!book) return null;
+  var grade = gradeShort(book);
+  return {
+    page: page,
+    label: bookShortName(book) + (grade ? ' ' + grade : '') + ' · ص' + page,
+    full: book + ' — ص' + page
+  };
+}
+function originChipHtml(q) {
+  if (q && q.origin === 'ministry') return '<span class="chip gold">سؤال وزاري</span>';
+  var b = bookOf(q);
+  if (b) return '<span class="chip book">' + esc(b.label) + '</span>';
+  return '<span class="chip">تدريب من عندنا</span>';
+}
+function srcLineHtml(q) {
+  var line = (q && q.source) ? String(q.source) : '';
+  if (!line) {
+    var b = bookOf(q);
+    if (b) line = b.full;
+  }
+  return line ? '<div class="src">' + esc(line) + '</div>' : '';
+}
+
 function qBadges(l, q) {
   var a = lessonSkillLabel(l), b = qTypeLabel(q);
   var html = '';
@@ -1194,9 +1253,7 @@ function renderQuestion(sid, lid, pos) {
 
   setTop(true, 'السؤال ' + ar(pos + 1) + ' من ' + ar(a.qs.length), lesson.title);
   var html = '<div class="card">';
-  var originChip = q.origin === 'ministry'
-    ? '<span class="chip gold">سؤال وزاري</span>'
-    : '<span class="chip">تدريب من عندنا</span>';
+  var originChip = originChipHtml(q);
   html += '<div class="qhead"><span>' + originChip + qBadges(lesson, q) + '</span><span>' + ar(pos + 1) + '/' + ar(a.qs.length) + '</span></div>';
   html += '<p class="qtext" dir="auto">' + esc(q.q) + '</p><ul class="opts">';
   order.forEach(function (oi, di) {
@@ -1222,7 +1279,7 @@ function renderQuestion(sid, lid, pos) {
     }
     if (q.explain) html += '<p dir="auto">' + esc(q.explain) + '</p>';
     if (q.explain_ar) html += '<p class="arline arexplain" dir="auto">' + esc(q.explain_ar) + '</p>';
-    if (q.source) html += '<div class="src">' + esc(q.source) + '</div>';
+    html += srcLineHtml(q);
     html += '</div>';
     var next = pos + 1 < a.qs.length ? ('#/s/' + sid + '/l/' + lid + '/q/' + (pos + 1)) : ('#/s/' + sid + '/l/' + lid + '/r');
     html += '<div class="btnrow"><a class="btn" href="' + next + '">' + (pos + 1 < a.qs.length ? 'السؤال اللي بعده' : 'شوف نتيجتك') + '</a></div>';
@@ -1288,9 +1345,7 @@ function attemptView(o) {
   var hasKey = typeof q.answer === 'number';
   setTop(true, 'السؤال ' + ar(o.pos + 1) + ' من ' + ar(o.total), o.topSub);
   var html = '<div class="card">';
-  var originChip = q.origin === 'ministry'
-    ? '<span class="chip gold">سؤال وزاري</span>'
-    : '<span class="chip">تدريب من عندنا</span>';
+  var originChip = originChipHtml(q);
   html += '<div class="qhead"><span>' + originChip + qBadges(o.lesson, q) + '</span><span>' + ar(o.pos + 1) + '/' + ar(o.total) + '</span></div>';
   html += '<p class="qtext" dir="auto">' + esc(q.q) + '</p><ul class="opts">';
   o.order.forEach(function (oi, di) {
@@ -1315,7 +1370,7 @@ function attemptView(o) {
     }
     if (q.explain) html += '<p dir="auto">' + esc(q.explain) + '</p>';
     if (q.explain_ar) html += '<p class="arline arexplain" dir="auto">' + esc(q.explain_ar) + '</p>';
-    if (q.source) html += '<div class="src">' + esc(q.source) + '</div>';
+    html += srcLineHtml(q);
     html += '</div>';
     html += '<div class="btnrow"><a class="btn" href="' + o.nextHref + '">' + o.nextLabel + '</a></div>';
   }
@@ -1957,7 +2012,7 @@ function renderExamResult() {
     if (hasKey) html += '<div class="verdict ' + (ok ? 'ok' : 'bad') + '">الصح: <span dir="auto">' + esc(q.options[q.answer]) + '</span></div>';
     if (q.explain) html += '<p dir="auto">' + esc(q.explain) + '</p>';
     if (q.explain_ar) html += '<p class="arline arexplain" dir="auto">' + esc(q.explain_ar) + '</p>';
-    if (q.source) html += '<div class="src">' + esc(q.source) + '</div>';
+    html += srcLineHtml(q);
     html += '</div></div>';
   });
   html += '<div class="btnrow"><a class="btn" href="#/exam/s/' + esc(last.sid) + '">امتحان تاني</a></div>';
