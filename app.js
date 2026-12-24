@@ -996,7 +996,7 @@ function renderLessons(sid, secId) {
   var html = '';
   if (scoped) {
     html += '<div class="card">' + yearChipsHtml('#/s/' + esc(sub.id) + '/se/' + esc(sec.id), '', yearsOfLessons(sec.lessons)) +
-      '<p class="note">النحو والبلاغة تراكمي من التأسيس وأولى وتانية وتالتة ثانوي. اختار السنة اللي عايز تراجعها.</p></div>';
+      '<p class="note">' + yearScopeNote(sec) + '</p></div>';
   }
   if (!lessons.length) {
     html += '<div class="card"><div class="empty"><div class="big">' + (scoped && yearFilter() ? 'مفيش محتوى للسنة دي لسه' : 'المحتوى لسه مش جاهز') + '</div>' +
@@ -1486,6 +1486,13 @@ function yearName(n) {
   var y = YEARS.filter(function (x) { return x.n === +n; });
   return y.length ? y[0].t : '';
 }
+function yearLabel(n) { return +n === -1 ? 'التأسيس' : yearName(n); }
+function yearListAr(ys) { return (ys || []).map(yearLabel).join(' و'); }
+function yearScopeNote(sec) {
+  var ys = yearsOfLessons(sec && sec.lessons);
+  if (!ys.length) return 'القسم ده تراكمي. اختار السنة اللي عايز تراجعها.';
+  return 'القسم ده تراكمي — فيه دروس من ' + yearListAr(ys) + '. اختار السنة اللي عايز تراجعها.';
+}
 function yearScopedSection(sec) { return !!(sec && YEAR_SECTIONS[sec.id]); }
 function yearsOfLessons(lessons) {
   var out = [];
@@ -1878,7 +1885,7 @@ function renderExamScopes(sid) {
     });
     examYears.sort(function (a, b) { return a - b; });
     html += '</div><div class="card">' + yearChipsHtml('#/exam/s/' + esc(sid), '', examYears) +
-      '<p class="note">النحو والبلاغة تراكمي من التأسيس وأولى وتانية وتالتة ثانوي، والامتحان بياخد من السنة المختارة.</p></div><div class="list">';
+      '<p class="note">دروس النحو والبلاغة تراكمية، والامتحان بياخد من السنة المختارة. السنين اللي فيها دروس: ' + examYears.map(yearLabel).join(' · ') + '.</p></div><div class="list">';
   }
   sectionsOf(sub).forEach(function (sec) {
     var n = examPool(sid, sec.id).length;
@@ -2457,6 +2464,7 @@ function renderIdeas(sid, secId, skillId) {
     return !YEAR_SECTIONS[it.rule.secId || ''] || inYear(it.rule);
   });
   var iy = ideasYear();
+  if (iy && years.indexOf(iy) < 0) { PROGRESS.ideasYear = 0; saveProgress(); iy = 0; }
   if (years.length && iy) {
     items = items.filter(function (it) {
       var y = it.rule.year;
@@ -2549,10 +2557,10 @@ function renderIdeas(sid, secId, skillId) {
   }
   html += '</div>';
   if (!items.length) {
-    html += '<div class="card"><div class="empty"><div class="big">' + (curTerm() === 2 && !iy && !skillId && !secId ? 'الترم التاني — قريب' : ((iy || skillId || secId) ? 'مفيش قواعد هنا لسه' : 'لسه مفيش قواعد')) + '</div>' +
+    html += '<div class="card"><div class="empty"><div class="big">' + (curTerm() === 2 && !iy && !skillId && !secId ? 'الترم التاني — قريب' : ((iy || skillId || secId) ? 'مفيش قواعد مطابقة للفلتر ده' : 'لسه مفيش قواعد')) + '</div>' +
       (curTerm() === 2 && !iy && !skillId && !secId
         ? 'أهم أفكار ' + esc(sub ? sub.name : '') + ' للترم التاني لسه مش متنزلة. هتظهر هنا أول ما توصل.'
-        : ((iy || skillId || secId) ? 'مفيش مداخل مطابقة للفلتر ده. جرّب «كل السنين» أو «كل المهارات» أو «كل الأقسام».' : 'أهم أفكار المادة هتظهر هنا أول ما تتضاف.')) + '</div></div>';
+        : ((iy || skillId || secId) ? 'الفلتر اللي مختاره مش لاقي حاجة. جرّب «كل السنين» أو «كل المهارات» أو «كل الأقسام».' : 'أهم أفكار المادة هتظهر هنا أول ما تتضاف.')) + '</div></div>';
     view.innerHTML = html;
     return;
   }
