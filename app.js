@@ -370,9 +370,9 @@ function bookShortName(text) {
   var t = String(text || '');
   if (t.indexOf('نحو') > -1 || t.indexOf('النحو') > -1) return 'نحو';
   if (t.indexOf('بلاغة') > -1 || t.indexOf('البلاغة') > -1) return 'بلاغة';
+  if (t.indexOf('الأداءات والتقييمات') > -1) return 'كتاب التقييمات';
   if (t.indexOf('الإنجليزية') > -1 || t.indexOf('الانجليزية') > -1) return 'إنجليزي';
   if (t.indexOf('كتاب التلاميذ') > -1) return 'كتاب التلاميذ';
-  if (t.indexOf('الأداءات والتقييمات') > -1) return 'كتاب التقييمات';
   if (t.indexOf('اللغة العربية') > -1 || t.indexOf('عربي') > -1) return 'عربي';
   return 'كتاب الوزارة';
 }
