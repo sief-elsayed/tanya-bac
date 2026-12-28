@@ -1,4 +1,4 @@
-var CACHE = 'bac-shell-v102';
+var CACHE = 'bac-shell-v103';
 var AUDIO_CACHE = 'bac-audio-v1';
 var AUDIO_MAX_FILES = 40;
 var AUDIO_MAX_BYTES = 45 * 1024 * 1024;
