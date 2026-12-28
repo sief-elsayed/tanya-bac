@@ -151,6 +151,32 @@ function shuffle(list) {
   }
   return a;
 }
+/* Stored answers are keyed by position in the lesson's bank. When content changes,
+   a stored position can fall outside the bank or point at a different question, so
+   drop anything that no longer lines up rather than leaving a question marked as
+   answered that the student never answered. */
+function sanitizeProgress() {
+  var changed = false;
+  ((DATA && DATA.subjects) || []).forEach(function (sub) {
+    allLessons(sub).forEach(function (l) {
+      var n = questionsOf(l).length;
+      var r = PROGRESS[recKey(sub.id, l.id)];
+      if (!r || typeof r !== 'object') return;
+      if (r.answers && typeof r.answers === 'object') {
+        Object.keys(r.answers).forEach(function (k) {
+          var i = +k;
+          if (!(i >= 0 && i < n) || isNaN(i)) { delete r.answers[k]; changed = true; }
+        });
+      }
+      if (r.attempt && r.attempt.qs && r.attempt.qs.some(function (i) { return !(i >= 0 && i < n); })) {
+        r.attempt = null;
+        changed = true;
+      }
+    });
+  });
+  if (changed) saveProgress();
+  return changed;
+}
 function answeredKeys(r) {
   var out = [];
   Object.keys((r && r.answers) || {}).forEach(function (k) {
@@ -2660,6 +2686,7 @@ function boot() {
     .then(function (json) {
       DATA = json;
       try { localStorage.setItem(K_DATA, JSON.stringify(json)); } catch (e) {}
+      sanitizeProgress();
       render();
       entered();
     })
@@ -2669,6 +2696,7 @@ function boot() {
       if (cached) {
         DATA = JSON.parse(cached);
         offlineCopy = true;
+        sanitizeProgress();
         render();
         entered();
       } else {
